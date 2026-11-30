@@ -8,13 +8,6 @@
   font: inherit;
 }
 
-.product-description nav {
-  display: block;
-  margin-block-end: 1rem;
-  padding: 0;
-  border: 0;
-}
-
 .product-description ul,
 .product-description ol {
   margin: 0 0 1rem;
