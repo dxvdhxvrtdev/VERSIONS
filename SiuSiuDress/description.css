@@ -1,0 +1,50 @@
+.product-description {
+  margin-block-start: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+.product-description h2 {
+  margin: 0 0 1rem;
+  font: inherit;
+}
+
+.product-description nav {
+  display: block;
+  margin-block-end: 1rem;
+  padding: 0;
+  border: 0;
+}
+
+.product-description ul,
+.product-description ol {
+  margin: 0 0 1rem;
+}
+
+.product-description .triangle-list {
+  list-style: none;
+  padding: 0;
+  margin-block-end: 2rem;
+}
+
+.product-description .dash-list {
+  list-style-type: '-  ';
+  padding-inline-start: 1em;
+}
+
+.product-description ol {
+  padding-inline-start: 1.5em;
+}
+
+.product-description li + li {
+  margin-top: 0;
+}
+
+.product-description .spaced-list li + li {
+  margin-top: 1rem;
+}
+
+.product-description .description-divider {
+  overflow: hidden;
+  white-space: nowrap;
+  margin-block: 1rem;
+}
