@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dynamic Folds · User guide</title>
+  <meta name="description" content="Try Dynamic Folds on a stocking and watch the fabric crease as the knee bends. The effect changes how light falls on the surface while keeping the garment’s silhouette intact.">
+  <link rel="stylesheet" href="../../guide.css">
+  <link rel="stylesheet" href="../manual.css">
+</head>
+<body id="top">
+  <main>
+    <nav class="languages" aria-label="Language">
+      <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
+      <a href="../ja/" lang="ja" hreflang="ja">日本語</a>
+      <a href="../ko/" lang="ko" hreflang="ko">한국어</a>
+      <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+    </nav>
+    <header>
+      <p class="eyebrow">User guide <span>·</span> Unity / VRChat</p>
+      <h1>Dynamic Folds</h1>
+      <p class="intro">Try Dynamic Folds on a stocking and watch the fabric crease as the knee bends. The effect changes how light falls on the surface while keeping the garment’s silhouette intact.</p>
+    </header>
+    <div class="layout">
+      <nav class="contents" aria-label="Contents">
+        <ol>
+          <li><a href="#start">Your first folds</a></li>
+          <li><a href="#modes">Normal map modes</a></li>
+          <li><a href="#tuning">Fabric and response</a></li>
+          <li><a href="#areas">Areas and masks</a></li>
+          <li><a href="#save">Saving and batch generation</a></li>
+          <li><a href="#test">Testing in motion</a></li>
+          <li><a href="#help">Troubleshooting</a></li>
+        </ol>
+      </nav>
+      <article>
+        <section id="start">
+          <h2><span aria-hidden="true">01</span>Your first folds</h2>
+          <ol>
+            <li>Open a PC avatar project with the VRChat Avatar SDK in Unity 2022.3.22f1 (Built-in). Install the shader your garment uses, such as a compatible version of lilToon or Poiyomi. Import the entire <code>.unitypackage</code> and wait for compilation to finish.</li>
+            <li>Open a regular scene and exit Play Mode and Prefab Mode. In the <strong>Project</strong> window, find this prefab. <code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code> Drag it into the <strong>Hierarchy</strong> as a direct child of the avatar root with the Humanoid Animator. Select the new instance.</li>
+            <li>Drag the stocking object with a <code>SkinnedMeshRenderer</code> from the <strong>Hierarchy</strong> into the mesh list. You can also press <strong>Pick</strong> and click the stocking in the <strong>Scene</strong> view. Press <code>Esc</code> to cancel picking.</li>
+            <li>Click the stocking row. Under <strong>Normal Map Mode</strong>, choose <strong>Original + Generated Folds</strong>. If the mesh has several materials, check only the slots you want under <strong>Materials</strong>.</li>
+            <li>Return the avatar to a neutral pose. Press <strong>Generate Normals</strong>. When a check mark appears beside the row, use the ‹ › arrows in the preview to select a knee and watch it bend. Save the scene.</li>
+          </ol>
+          <p class="tip">Start with <strong>Standard 1K</strong>. Pause the animation with the knee bent to inspect the folds from the side and back.</p>
+        </section>
+        <section id="modes">
+          <h2><span aria-hidden="true">02</span>Normal map modes</h2>
+          <dl>
+            <dt><strong>Original + Generated Folds</strong></dt>
+            <dd>Adds new folds while preserving fabric texture. Start here to keep the weave and seams visible.</dd>
+            <dt><strong>Generated Folds Only</strong></dt>
+            <dd>Shows only the new folds on the generated material. Try this if the original creases overlap the new ones.</dd>
+            <dt><strong>Animate Existing Folds</strong></dt>
+            <dd>Animates folds already drawn in the source normal map. Enable the map on the original material and set its strength above zero. Set <strong>Rest strength</strong> to 0.25 for a quarter of the relief at rest and <strong>Bent strength</strong> to 1 for the original depth at full bend.</dd>
+          </dl>
+        </section>
+        <section id="tuning">
+          <h2><span aria-hidden="true">03</span>Fabric and response</h2>
+          <ul>
+            <li>In the first two modes, <strong>Fabric type</strong> controls spacing and depth. <strong>Fold pattern</strong> determines the shape. Try <strong>Tight Knit</strong> for close-fitting stockings.</li>
+            <li>Lower <strong>Fold strength</strong> if the creases look too deep. Reduce <strong>Fold area size</strong> to keep them closer to the knee. Increase <strong>Sensitivity</strong> to make them appear earlier in the bend.</li>
+            <li><strong>Fabric stretch &amp; gather</strong> changes the brightness where fabric stretches or bunches up. It also affects opacity on transparent materials. Compare the results under the same light.</li>
+          </ul>
+        </section>
+        <section id="areas">
+          <h2><span aria-hidden="true">04</span>Areas and masks</h2>
+          <ul>
+            <li>After generation, open <strong>Edit Fold Area</strong> or <strong>Areas</strong>. Drag horizontally to rotate. Click an area to toggle it. Green areas are selected. Red, locked areas are unavailable. Click <strong>Apply</strong>. This selection applies to the whole Garment Patch.</li>
+            <li>To adjust only the knee, choose it with the preview arrows after generating folds. Change its settings and press <strong>Save for Current Area</strong>. Use <strong>L⇄R</strong> to save both sides together. Generate normals again.</li>
+            <li>To protect a rigid buckle, select the mesh in either mode that generates folds. Open <strong>Paint mask</strong> and paint over the buckle with <strong>Brush</strong> (<code>B</code>). Use <strong>Erase</strong> (<code>E</code>) to remove protection. Click <strong>Save &amp; Close</strong> and generate normals again in the Inspector.</li>
+          </ul>
+        </section>
+        <section id="save">
+          <h2><span aria-hidden="true">05</span>Saving and batch generation</h2>
+          <dl>
+            <dt>One mesh</dt>
+            <dd>An asterisk marks pending edits. Select the row and press <strong>Generate Normals</strong>, or click its red arrow. A successful generation saves the edits. Use <strong>Save settings for current mesh</strong> to store settings without generating.</dd>
+            <dt>Several meshes</dt>
+            <dd><strong>Apply for all meshes</strong> copies the profile and relief while preserving each mesh’s mask and material selection. Click the selected row again to deselect it. Now <strong>Generate Normals</strong> processes saved rows and skips those with an asterisk.</dd>
+            <dt>Files</dt>
+            <dd><strong>Generated</strong> opens the output folder. Clicking × on a row removes it from the list. The avatar keeps its original mesh and materials. Save your scene after making changes.</dd>
+          </dl>
+        </section>
+        <section id="test">
+          <h2><span aria-hidden="true">06</span>Testing in motion</h2>
+          <ol>
+            <li>Press <strong>Play Test</strong>. In the <strong>Scene</strong> view, select a joint dot and use <strong>Rotate</strong> to bend the leg. Toggle <strong>Show folds</strong> while holding the same pose to compare the result.</li>
+            <li>Click <strong>Reset pose</strong> to return to the starting pose, then <strong>Stop</strong> to exit. If you adjusted the settings or garment fit, generate normals again in the neutral pose.</li>
+            <li>Keep the Dynamic Folds component enabled and check the avatar with <strong>Build &amp; Test</strong> in the VRChat SDK. During the build, the SDK or NDMF applies the result to a copy of the avatar. There is no need to assign the files in <code>Generated</code> manually.</li>
+          </ol>
+        </section>
+        <section id="help">
+          <h2><span aria-hidden="true">07</span>Troubleshooting</h2>
+          <dl>
+            <dt>Missing controls</dt>
+            <dd>Select the Garment Patch instance in your scene. Check that it sits under an avatar with a valid Humanoid Animator. For a preview, select a mesh row and generate normals.</dd>
+            <dt>Locked area or no visible folds</dt>
+            <dd>Check the material slot, mask and bone weights. The fabric needs to deform at the joint. A section that follows a single bone rigidly may show no folds. Animating existing folds requires an active normal map with visible relief.</dd>
+            <dt>Generation error</dt>
+            <dd>Read the row message and open <strong>Compatibility &amp; Mesh Options</strong>. Check the shader, mesh readability and UV0. If you see a UV overlap warning, enable <strong>Auto-fix overlapping layout</strong> for the generated copy and try again.</dd>
+            <dt>Diagnostic report</dt>
+            <dd>Click the gear beside ⓘ and select <strong>Preview Report</strong>. Check the contents, then press <strong>Save JSON locally</strong>. The report stays on your computer until you choose to share it.</dd>
+          </dl>
+        </section>
+        <footer><a href="#top">↑ Back to top</a></footer>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

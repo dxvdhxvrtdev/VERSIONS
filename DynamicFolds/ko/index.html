@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dynamic Folds · 사용 가이드</title>
+  <meta name="description" content="스타킹을 예로 들어 무릎을 굽힐 때 주름이 생기도록 설정하고 움직임을 확인해 봅니다. Dynamic Folds는 빛이 표면에 반사되는 방식을 바꿔 주름을 표현하므로 옷의 실루엣은 그대로 유지됩니다.">
+  <link rel="stylesheet" href="../../guide.css">
+  <link rel="stylesheet" href="../manual.css">
+</head>
+<body id="top">
+  <main>
+    <nav class="languages" aria-label="언어">
+      <a href="../en/" lang="en" hreflang="en">English</a>
+      <a href="../ja/" lang="ja" hreflang="ja">日本語</a>
+      <a href="../ko/" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+      <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+    </nav>
+    <header>
+      <p class="eyebrow">사용 가이드 <span>·</span> Unity / VRChat</p>
+      <h1>Dynamic Folds</h1>
+      <p class="intro">스타킹을 예로 들어 무릎을 굽힐 때 주름이 생기도록 설정하고 움직임을 확인해 봅니다. Dynamic Folds는 빛이 표면에 반사되는 방식을 바꿔 주름을 표현하므로 옷의 실루엣은 그대로 유지됩니다.</p>
+    </header>
+    <div class="layout">
+      <nav class="contents" aria-label="목차">
+        <ol>
+          <li><a href="#start">첫 주름 만들기</a></li>
+          <li><a href="#modes">노멀 맵 모드</a></li>
+          <li><a href="#tuning">원단과 주름 반응</a></li>
+          <li><a href="#areas">영역과 마스크</a></li>
+          <li><a href="#save">저장과 일괄 생성</a></li>
+          <li><a href="#test">움직임 확인</a></li>
+          <li><a href="#help">문제 해결</a></li>
+        </ol>
+      </nav>
+      <article>
+        <section id="start">
+          <h2><span aria-hidden="true">01</span>첫 주름 만들기</h2>
+          <ol>
+            <li>Unity 2022.3.22f1(Built-in)에서 VRChat Avatar SDK가 설치된 PC용 아바타 프로젝트를 엽니다. 의상에 맞는 셰이더(지원되는 버전의 lilToon 또는 Poiyomi 등)를 설치합니다. <code>.unitypackage</code> 파일의 모든 항목을 임포트하고 컴파일이 끝날 때까지 기다립니다.</li>
+            <li>Play Mode와 Prefab Mode를 종료하고 일반 씬을 엽니다. <strong>Project</strong> 창에서 다음 프리팹을 찾습니다. <code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code> <strong>Hierarchy</strong>에서 Humanoid Animator가 있는 아바타 루트 바로 아래에 프리팹을 드래그한 후 추가한 오브젝트를 선택합니다.</li>
+            <li><strong>Hierarchy</strong>에서 <code>SkinnedMeshRenderer</code>가 있는 스타킹 오브젝트를 메시 목록으로 드래그합니다. <strong>선택</strong> 버튼을 누른 후 <strong>Scene</strong> 뷰에서 스타킹을 클릭해도 됩니다. <code>Esc</code>를 누르면 선택을 취소할 수 있습니다.</li>
+            <li>스타킹 행을 클릭합니다. <strong>노멀 맵 모드</strong>에서 <strong>원본 노멀 + 생성한 주름</strong>을 선택합니다. 메시의 머티리얼이 여러 개라면 <strong>머티리얼</strong>에서 주름을 적용할 슬롯만 체크합니다.</li>
+            <li>아바타를 기본 자세로 되돌리고 <strong>노멀 생성</strong> 버튼을 누릅니다. 행 옆에 체크 표시가 나타나면 미리보기의 ‹ › 화살표로 무릎을 선택하고 굽힐 때 생기는 주름을 확인합니다. 씬을 저장합니다.</li>
+          </ol>
+          <p class="tip">처음에는 <strong>표준 1K</strong>로 시작하세요. 무릎을 굽힌 상태에서 애니메이션을 일시 정지하고 옆과 뒤에서 주름을 살펴보세요.</p>
+        </section>
+        <section id="modes">
+          <h2><span aria-hidden="true">02</span>노멀 맵 모드</h2>
+          <dl>
+            <dt><strong>원본 노멀 + 생성한 주름</strong></dt>
+            <dd>옷감의 질감을 유지하면서 새 주름을 추가합니다. 직물의 짜임과 봉제선을 살리고 싶을 때 먼저 시도해 보세요.</dd>
+            <dt><strong>생성한 주름만 사용</strong></dt>
+            <dd>생성된 머티리얼에 새 주름만 표시합니다. 원래 있던 주름과 새 주름이 겹쳐 보일 때 유용합니다.</dd>
+            <dt><strong>기존 주름 애니메이션</strong></dt>
+            <dd>원본 노멀 맵에 그려진 주름을 움직입니다. 원본 머티리얼에서 노멀 맵을 활성화하고 강도를 0보다 높게 설정합니다. <strong>기본 강도</strong>를 0.25로 설정하면 기본 자세에서 원래 깊이의 25%가 남습니다. <strong>굽힘 강도</strong>를 1로 설정하면 완전히 굽혔을 때 원래 깊이로 돌아옵니다.</dd>
+          </dl>
+        </section>
+        <section id="tuning">
+          <h2><span aria-hidden="true">03</span>원단과 주름 반응</h2>
+          <ul>
+            <li>처음 두 모드에서는 <strong>원단 종류</strong>로 주름의 간격과 깊이를, <strong>주름 패턴</strong>으로 모양을 조절합니다. 몸에 밀착되는 스타킹에는 <strong>타이트 니트</strong>를 사용해 보세요.</li>
+            <li>주름이 너무 깊으면 <strong>주름 강도</strong>를 낮추세요. 주름을 무릎 가까이에 모으려면 <strong>주름 영역 크기</strong>를 줄이세요. 조금만 굽혀도 주름이 생기게 하려면 <strong>감도</strong>를 높이세요.</li>
+            <li><strong>원단 신축 명암</strong>을 켜면 원단이 늘어나거나 모인 부분의 밝기가 달라집니다. 투명한 머티리얼은 불투명도도 바뀌므로 같은 조명에서 비교하세요.</li>
+          </ul>
+        </section>
+        <section id="areas">
+          <h2><span aria-hidden="true">04</span>영역과 마스크</h2>
+          <ul>
+            <li>생성 후 <strong>주름 영역 편집</strong> 또는 <strong>영역</strong> 버튼을 누릅니다. 좌우로 드래그해 아바타를 회전하고 원하는 부위를 클릭해 선택하거나 해제합니다. 녹색은 선택된 영역이고 빨간 자물쇠는 선택할 수 없는 영역입니다. <strong>Apply</strong>를 누르면 이 Garment Patch 전체에 적용됩니다.</li>
+            <li>무릎만 조절하려면 주름을 생성한 뒤 미리보기의 화살표로 무릎을 선택합니다. 설정을 바꾸고 <strong>현재 영역에 저장</strong> 버튼을 누릅니다. 양쪽을 함께 저장하려면 <strong>L⇄R</strong>을 켭니다. 마지막으로 노멀을 다시 생성합니다.</li>
+            <li>딱딱한 버클처럼 주름을 제외할 부분이 있으면 새 주름을 만드는 두 모드 중 하나에서 메시를 선택합니다. <strong>마스크 칠하기</strong>를 열고 <strong>브러시</strong>(<code>B</code>)로 버클을 칠합니다. <strong>지우기</strong>(<code>E</code>)로 보호를 해제할 수 있습니다. <strong>저장 후 닫기</strong>를 누르고 인스펙터에서 노멀을 다시 생성합니다.</li>
+          </ul>
+        </section>
+        <section id="save">
+          <h2><span aria-hidden="true">05</span>저장과 일괄 생성</h2>
+          <dl>
+            <dt>메시 한 개</dt>
+            <dd>별표는 저장되지 않은 변경 사항이 있다는 뜻입니다. 해당 행을 선택하고 <strong>노멀 생성</strong> 버튼을 누르거나 행의 빨간 화살표를 클릭합니다. 생성에 성공하면 변경 사항이 저장됩니다. 설정만 저장하려면 <strong>현재 메시 설정 저장</strong> 버튼을 누릅니다.</dd>
+            <dt>메시 여러 개</dt>
+            <dd><strong>모든 메시에 적용</strong> 버튼은 각 메시의 마스크와 머티리얼 선택을 유지하면서 프로필과 입체감 설정을 복사합니다. 선택한 행을 다시 클릭해 선택을 해제하고 <strong>노멀 생성</strong> 버튼을 누르면 별표가 있는 행을 제외한 나머지 행을 일괄 처리합니다.</dd>
+            <dt>결과 파일</dt>
+            <dd><strong>생성됨</strong> 버튼으로 결과 폴더를 엽니다. 행의 ×를 누르면 목록에서 해당 메시가 빠집니다. 아바타의 원본 메시와 머티리얼은 그대로 유지됩니다. 설정이 끝나면 씬을 저장합니다.</dd>
+          </dl>
+        </section>
+        <section id="test">
+          <h2><span aria-hidden="true">06</span>움직임 확인</h2>
+          <ol>
+            <li><strong>플레이 테스트</strong> 버튼을 누릅니다. <strong>Scene</strong> 뷰에서 관절을 나타내는 점을 선택하고 <strong>Rotate</strong>로 다리를 굽힙니다. 자세를 유지한 채 <strong>Show folds</strong>를 켰다 껐다 하며 비교합니다.</li>
+            <li><strong>Reset pose</strong>를 눌러 처음 자세로 돌아간 뒤 <strong>Stop</strong>으로 종료합니다. 설정이나 의상의 핏을 바꿨다면 기본 자세에서 노멀을 다시 생성합니다.</li>
+            <li>Dynamic Folds 컴포넌트를 켠 상태에서 VRChat SDK의 <strong>Build &amp; Test</strong>로 아바타를 확인합니다. 빌드할 때 SDK 또는 NDMF가 아바타 복사본에 결과를 적용하므로 <code>Generated</code> 폴더의 파일을 직접 할당할 필요가 없습니다.</li>
+          </ol>
+        </section>
+        <section id="help">
+          <h2><span aria-hidden="true">07</span>문제 해결</h2>
+          <dl>
+            <dt>설정이 보이지 않아요</dt>
+            <dd>씬에서 Garment Patch 인스턴스를 선택합니다. 유효한 Humanoid Animator가 있는 아바타의 자식인지 확인합니다. 미리보기를 보려면 메시 행을 선택하고 노멀을 생성하세요.</dd>
+            <dt>영역이 잠겨 있거나 주름이 보이지 않아요</dt>
+            <dd>머티리얼 슬롯, 마스크, 본 웨이트를 확인합니다. 원단이 본 하나만 따라 움직이고 관절 부위에서 변형되지 않으면 주름이 생기지 않을 수 있습니다. 기존 주름을 움직이려면 굴곡이 있는 노멀 맵을 활성화하세요.</dd>
+            <dt>생성 중 오류가 발생해요</dt>
+            <dd>행에 표시된 메시지를 읽고 <strong>호환성 및 메시 옵션</strong>을 엽니다. 셰이더, 메시 읽기 설정, UV0을 확인합니다. UV 겹침 경고가 표시되면 <strong>겹치는 UV 자동 수정</strong>을 켜고 다시 생성합니다. 수정은 복사본에 적용됩니다.</dd>
+            <dt>진단 보고서가 필요해요</dt>
+            <dd>ⓘ 옆의 톱니바퀴를 누르고 <strong>보고서 미리보기</strong>를 선택합니다. 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong> 버튼을 누릅니다. 보고서는 컴퓨터에 저장되며 자동으로 전송되지 않습니다.</dd>
+          </dl>
+        </section>
+        <footer><a href="#top">↑ 맨 위로</a></footer>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

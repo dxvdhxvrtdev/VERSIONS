@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dynamic Folds · 使い方ガイド</title>
+  <meta name="description" content="ストッキングを例に、ひざを曲げたときにシワが現れるように設定し、動きを確認します。Dynamic Folds は光の当たり方で布の凹凸を表現するため、衣装のシルエットは変わりません。">
+  <link rel="stylesheet" href="../../guide.css">
+  <link rel="stylesheet" href="../manual.css">
+</head>
+<body id="top">
+  <main>
+    <nav class="languages" aria-label="言語">
+      <a href="../en/" lang="en" hreflang="en">English</a>
+      <a href="../ja/" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+      <a href="../ko/" lang="ko" hreflang="ko">한국어</a>
+      <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+    </nav>
+    <header>
+      <p class="eyebrow">使い方ガイド <span>·</span> Unity / VRChat</p>
+      <h1>Dynamic Folds</h1>
+      <p class="intro">ストッキングを例に、ひざを曲げたときにシワが現れるように設定し、動きを確認します。Dynamic Folds は光の当たり方で布の凹凸を表現するため、衣装のシルエットは変わりません。</p>
+    </header>
+    <div class="layout">
+      <nav class="contents" aria-label="目次">
+        <ol>
+          <li><a href="#start">最初のシワを作る</a></li>
+          <li><a href="#modes">法線マップのモード</a></li>
+          <li><a href="#tuning">生地の質感と反応</a></li>
+          <li><a href="#areas">領域とマスク</a></li>
+          <li><a href="#save">設定の保存と一括生成</a></li>
+          <li><a href="#test">動作確認</a></li>
+          <li><a href="#help">困ったときは</a></li>
+        </ol>
+      </nav>
+      <article>
+        <section id="start">
+          <h2><span aria-hidden="true">01</span>最初のシワを作る</h2>
+          <ol>
+            <li>Unity 2022.3.22f1（Built-in）で、VRChat Avatar SDK を導入した PC 向けプロジェクトを開きます。衣装に合うシェーダー（対応バージョンの lilToon や Poiyomi など）を入れてから、<code>.unitypackage</code> の全項目をインポートし、コンパイルが終わるまで待ちます。</li>
+            <li>Play Mode と Prefab Mode を終了し、通常のシーンを開きます。<strong>Project</strong> で次のプレハブを探します。<code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code> <strong>Hierarchy</strong> で、Humanoid の Animator があるアバターのルート直下にドラッグし、追加したオブジェクトを選びます。</li>
+            <li><code>SkinnedMeshRenderer</code> が付いたストッキングのオブジェクトを <strong>Hierarchy</strong> からメッシュ一覧にドラッグします。「<strong>選択</strong>」を押して <strong>Scene</strong> ビューで衣装をクリックする方法もあります。<code>Esc</code> で選択を中止できます。</li>
+            <li>ストッキングの行をクリックし、「<strong>法線マップのモード</strong>」で「<strong>元の法線＋生成したシワ</strong>」を選びます。複数のマテリアルがある場合は「<strong>マテリアル</strong>」でシワを付けたいスロットだけにチェックを入れます。</li>
+            <li>アバターを基本姿勢に戻し、「<strong>法線を生成</strong>」を押します。行にチェックマークが付いたら、プレビューの ‹ › でひざを選び、曲げたときのシワを確認します。シーンを保存します。</li>
+          </ol>
+          <p class="tip">最初は「<strong>標準 1K</strong>」がおすすめです。ひざを曲げたところで一時停止し、横や後ろからシワを確認してみましょう。</p>
+        </section>
+        <section id="modes">
+          <h2><span aria-hidden="true">02</span>法線マップのモード</h2>
+          <dl>
+            <dt><strong>元の法線＋生成したシワ</strong></dt>
+            <dd>生地の質感を残して新しいシワを加えます。織り目や縫い目を残したいときは、まずこのモードを試してください。</dd>
+            <dt><strong>生成したシワのみ</strong></dt>
+            <dd>生成したマテリアルには新しいシワだけを表示します。元のシワと重なって見える場合に便利です。</dd>
+            <dt><strong>既存のシワを動かす</strong></dt>
+            <dd>元の法線マップに描かれているシワを動かします。元のマテリアルで法線マップを有効にし、強さを 0 より大きくします。「<strong>静止時の強さ</strong>」を 0.25 にすると静止時の凹凸が元の 25% になり、「<strong>曲げ時の強さ</strong>」を 1 にすると最大まで曲げたときに元の深さに戻ります。</dd>
+          </dl>
+        </section>
+        <section id="tuning">
+          <h2><span aria-hidden="true">03</span>生地の質感と反応</h2>
+          <ul>
+            <li>最初の 2 つのモードでは、「<strong>生地タイプ</strong>」でシワの間隔と深さを、「<strong>シワパターン</strong>」で形を変えられます。体にフィットするストッキングには「<strong>フィットニット</strong>」を試してみてください。</li>
+            <li>シワが深すぎる場合は「<strong>シワの強さ</strong>」を下げます。ひざの近くに絞りたい場合は「<strong>シワ範囲サイズ</strong>」を小さくします。少し曲げただけでシワを出したい場合は「<strong>感度</strong>」を上げます。</li>
+            <li>「<strong>生地の伸縮シェーディング</strong>」を有効にすると、生地が伸びたり寄ったりした部分の明るさが変わります。透明なマテリアルでは不透明度も変わるので、同じ照明で比較してください。</li>
+          </ul>
+        </section>
+        <section id="areas">
+          <h2><span aria-hidden="true">04</span>領域とマスク</h2>
+          <ul>
+            <li>生成後に「<strong>シワ領域を編集</strong>」または「<strong>領域</strong>」を開きます。左右にドラッグして回転し、各部位をクリックしてオン・オフを切り替えます。緑は選択中、赤い鍵マークは選択できない領域です。<strong>Apply</strong> を押すと、この Garment Patch 全体に適用されます。</li>
+            <li>ひざだけを調整するには、シワを生成した後、プレビューの矢印でひざを選びます。設定を調整し、「<strong>現在の領域に保存</strong>」を押します。左右をまとめて保存するには <strong>L⇄R</strong> をオンにします。最後に法線を再生成します。</li>
+            <li>バックルなどの硬い部分を保護するには、新しいシワを生成するモードでメッシュを選び、「<strong>マスクを描く</strong>」を開きます。「<strong>ブラシ</strong>」（<code>B</code>）で保護したい部分を塗ります。「<strong>消す</strong>」（<code>E</code>）で保護を解除できます。「<strong>保存して閉じる</strong>」を押し、インスペクターで法線を再生成します。</li>
+          </ul>
+        </section>
+        <section id="save">
+          <h2><span aria-hidden="true">05</span>設定の保存と一括生成</h2>
+          <dl>
+            <dt>1 つのメッシュ</dt>
+            <dd>星印は未保存の変更があることを示します。行を選んで「<strong>法線を生成</strong>」を押すか、行の赤い矢印をクリックします。生成に成功すると変更が保存されます。設定だけを保存するには「<strong>選択中のメッシュに設定を保存</strong>」を使います。</dd>
+            <dt>複数のメッシュ</dt>
+            <dd>「<strong>全メッシュに適用</strong>」は各メッシュのマスクとマテリアルの選択を保ったまま、プロファイルと凹凸の設定をコピーします。選択中の行をもう一度クリックして選択を解除し、「<strong>法線を生成</strong>」を押すと、星印の付いた行を除いて一括生成します。</dd>
+            <dt>生成ファイル</dt>
+            <dd>「<strong>生成済み</strong>」で出力フォルダーを開けます。行の × を押すと一覧から削除できます。アバターの元のメッシュとマテリアルはそのまま残ります。設定後はシーンを保存してください。</dd>
+          </dl>
+        </section>
+        <section id="test">
+          <h2><span aria-hidden="true">06</span>動作確認</h2>
+          <ol>
+            <li>「<strong>プレイテスト</strong>」を押します。<strong>Scene</strong> ビューで関節の点を選び、<strong>Rotate</strong> で脚を曲げます。ポーズを変えずに <strong>Show folds</strong> を切り替えて見比べます。</li>
+            <li><strong>Reset pose</strong> で初期姿勢に戻し、<strong>Stop</strong> で終了します。設定や衣装のフィット感を変えた場合は基本姿勢で法線を再生成します。</li>
+            <li>Dynamic Folds コンポーネントを有効にしたまま、VRChat SDK の <strong>Build &amp; Test</strong> で確認します。ビルド時に SDK または NDMF がアバターのコピーに適用するので、<code>Generated</code> 内のファイルを手動で割り当てる必要はありません。</li>
+          </ol>
+        </section>
+        <section id="help">
+          <h2><span aria-hidden="true">07</span>困ったときは</h2>
+          <dl>
+            <dt>設定が表示されない</dt>
+            <dd>シーン上の Garment Patch を選び、有効な Humanoid Animator を持つアバターの子になっているか確認します。プレビューを見るには、メッシュの行を選んで法線を生成してください。</dd>
+            <dt>領域がロックされる、シワが見えない</dt>
+            <dd>マテリアルのスロット、マスク、ボーンのウェイトを確認します。布が 1 本のボーンに固定されて関節で変形しない場合、シワが出ないことがあります。既存のシワを動かすには、凹凸のある法線マップを有効にしてください。</dd>
+            <dt>生成に失敗する</dt>
+            <dd>行のメッセージを読み、「<strong>互換性・メッシュ設定</strong>」を開きます。シェーダー、メッシュの読み取り設定、UV0 を確認します。UV の重なりに関する警告が出たら「<strong>UV重なりを自動修正</strong>」を有効にして再生成します。修正はコピーに適用されます。</dd>
+            <dt>診断レポートを保存したい</dt>
+            <dd>ⓘ の横の歯車を押し、「<strong>レポートを表示</strong>」を選びます。内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。レポートは PC に保存され、自動送信されません。</dd>
+          </dl>
+        </section>
+        <footer><a href="#top">↑ ページの先頭へ</a></footer>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
