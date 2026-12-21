@@ -5,32 +5,59 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dynamic Folds · 사용 가이드</title>
   <meta name="description" content="스타킹을 예로 들어 무릎을 굽힐 때 주름이 생기도록 설정하고 움직임을 확인해 봅니다. Dynamic Folds는 빛이 표면에 반사되는 방식을 바꿔 주름을 표현하므로 옷의 실루엣은 그대로 유지됩니다.">
-  <link rel="stylesheet" href="../../guide.css">
+  <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../guide.js" defer></script>
   <link rel="stylesheet" href="../manual.css">
 </head>
 <body id="top">
+  <header class="mast">
+    <div class="wrap toolbar">
+      <div class="signature"><span class="prism"></span>dxvd hxvrt</div>
+      <span class="guide-label">사용 가이드</span>
+      <nav class="languages" aria-label="언어">
+        <a href="../en/" lang="en" hreflang="en">English</a>
+        <a href="../ja/" lang="ja" hreflang="ja">日本語</a>
+        <a href="../ko/" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+        <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+      </nav>
+      <button class="theme" type="button" aria-label="테마 전환" title="테마 전환" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 2a10 10 0 0 0 0 20z"/></svg></button>
+    </div>
+  </header>
   <main>
-    <nav class="languages" aria-label="언어">
-      <a href="../en/" lang="en" hreflang="en">English</a>
-      <a href="../ja/" lang="ja" hreflang="ja">日本語</a>
-      <a href="../ko/" lang="ko" hreflang="ko" aria-current="page">한국어</a>
-      <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
-    </nav>
-    <header>
-      <p class="eyebrow">사용 가이드 <span>·</span> Unity / VRChat</p>
-      <h1>Dynamic Folds</h1>
-      <p class="intro">스타킹을 예로 들어 무릎을 굽힐 때 주름이 생기도록 설정하고 움직임을 확인해 봅니다. Dynamic Folds는 빛이 표면에 반사되는 방식을 바꿔 주름을 표현하므로 옷의 실루엣은 그대로 유지됩니다.</p>
-    </header>
-    <div class="layout">
+    <div class="hero wrap">
+      <div class="lead">
+        <p class="overline"><span>Unity</span> / <span>VRChat</span></p>
+        <h1><img class="wordmark" src="../assets/wordmark.png" width="933" height="160" alt="Dynamic Folds"></h1>
+        <p class="intro">스타킹을 예로 들어 무릎을 굽힐 때 주름이 생기도록 설정하고 움직임을 확인해 봅니다. Dynamic Folds는 빛이 표면에 반사되는 방식을 바꿔 주름을 표현하므로 옷의 실루엣은 그대로 유지됩니다.</p>
+        <div class="actions">
+          <a class="primary" href="#start">설정 시작 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+          <a class="watch" href="#test"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg> 움직임 보기</a>
+        </div>
+      </div>
+      <figure class="comparison">
+        <div class="stage">
+          <img width="1600" height="900" src="../assets/off.webp" alt="주름을 끈 무릎" fetchpriority="high">
+          <img width="1600" height="900" class="with" src="../assets/on.webp" alt="주름을 켠 무릎" fetchpriority="high">
+          <span class="arc" aria-hidden="true"></span>
+          <span class="tag off">OFF</span><span class="tag on">ON</span>
+          <span class="divider" aria-hidden="true"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></span>
+          <input type="range" min="0" max="100" value="41" aria-label="무릎 주름 비교" aria-describedby="hint" hidden>
+        </div>
+        <figcaption id="hint"><span class="cross"></span><span class="drag-hint" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg> 드래그하여 비교</span><span class="cross"></span></figcaption>
+      </figure>
+    </div>
+    <div class="layout wrap">
       <nav class="contents" aria-label="목차">
-        <ol>
-          <li><a href="#start">첫 주름 만들기</a></li>
-          <li><a href="#modes">노멀 맵 모드</a></li>
-          <li><a href="#tuning">원단과 주름 반응</a></li>
-          <li><a href="#areas">영역과 마스크</a></li>
-          <li><a href="#save">저장과 일괄 생성</a></li>
-          <li><a href="#test">움직임 확인</a></li>
-          <li><a href="#help">문제 해결</a></li>
+        <div class="toc-title"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg> 목차</div>
+        <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="sections" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg> <span>목차</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ol id="sections">
+            <li><a href="#start"><span>01</span>첫 주름 만들기<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#modes"><span>02</span>노멀 맵 모드<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#tuning"><span>03</span>원단과 주름 반응<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#areas"><span>04</span>영역과 마스크<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#save"><span>05</span>저장과 일괄 생성<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#test"><span>06</span>움직임 확인<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#help"><span>07</span>문제 해결<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
         </ol>
       </nav>
       <article>
@@ -38,12 +65,12 @@
           <h2><span aria-hidden="true">01</span>첫 주름 만들기</h2>
           <ol>
             <li>Unity 2022.3.22f1(Built-in)에서 VRChat Avatar SDK가 설치된 PC용 아바타 프로젝트를 엽니다. 의상에 맞는 셰이더(지원되는 버전의 lilToon 또는 Poiyomi 등)를 설치합니다. <code>.unitypackage</code> 파일의 모든 항목을 임포트하고 컴파일이 끝날 때까지 기다립니다.</li>
-            <li>Play Mode와 Prefab Mode를 종료하고 일반 씬을 엽니다. <strong>Project</strong> 창에서 다음 프리팹을 찾습니다. <code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code> <strong>Hierarchy</strong>에서 Humanoid Animator가 있는 아바타 루트 바로 아래에 프리팹을 드래그한 후 추가한 오브젝트를 선택합니다.</li>
+            <li>Play Mode와 Prefab Mode를 종료하고 일반 씬을 엽니다. <strong>Project</strong> 창에서 다음 프리팹을 찾습니다. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="프리팹 경로 복사" title="프리팹 경로 복사" data-done="복사됨" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong>에서 Humanoid Animator가 있는 아바타 루트 바로 아래에 프리팹을 드래그한 후 추가한 오브젝트를 선택합니다.</li>
             <li><strong>Hierarchy</strong>에서 <code>SkinnedMeshRenderer</code>가 있는 스타킹 오브젝트를 메시 목록으로 드래그합니다. <strong>선택</strong> 버튼을 누른 후 <strong>Scene</strong> 뷰에서 스타킹을 클릭해도 됩니다. <code>Esc</code>를 누르면 선택을 취소할 수 있습니다.</li>
             <li>스타킹 행을 클릭합니다. <strong>노멀 맵 모드</strong>에서 <strong>원본 노멀 + 생성한 주름</strong>을 선택합니다. 메시의 머티리얼이 여러 개라면 <strong>머티리얼</strong>에서 주름을 적용할 슬롯만 체크합니다.</li>
             <li>아바타를 기본 자세로 되돌리고 <strong>노멀 생성</strong> 버튼을 누릅니다. 행 옆에 체크 표시가 나타나면 미리보기의 ‹ › 화살표로 무릎을 선택하고 굽힐 때 생기는 주름을 확인합니다. 씬을 저장합니다.</li>
           </ol>
-          <p class="tip">처음에는 <strong>표준 1K</strong>로 시작하세요. 무릎을 굽힌 상태에서 애니메이션을 일시 정지하고 옆과 뒤에서 주름을 살펴보세요.</p>
+          <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>처음에는 <strong>표준 1K</strong>로 시작하세요. 무릎을 굽힌 상태에서 애니메이션을 일시 정지하고 옆과 뒤에서 주름을 살펴보세요.</span></p>
         </section>
         <section id="modes">
           <h2><span aria-hidden="true">02</span>노멀 맵 모드</h2>
@@ -71,6 +98,10 @@
             <li>무릎만 조절하려면 주름을 생성한 뒤 미리보기의 화살표로 무릎을 선택합니다. 설정을 바꾸고 <strong>현재 영역에 저장</strong> 버튼을 누릅니다. 양쪽을 함께 저장하려면 <strong>L⇄R</strong>을 켭니다. 마지막으로 노멀을 다시 생성합니다.</li>
             <li>딱딱한 버클처럼 주름을 제외할 부분이 있으면 새 주름을 만드는 두 모드 중 하나에서 메시를 선택합니다. <strong>마스크 칠하기</strong>를 열고 <strong>브러시</strong>(<code>B</code>)로 버클을 칠합니다. <strong>지우기</strong>(<code>E</code>)로 보호를 해제할 수 있습니다. <strong>저장 후 닫기</strong>를 누르고 인스펙터에서 노멀을 다시 생성합니다.</li>
           </ul>
+          <figure class="example">
+            <img loading="lazy" decoding="async" src="../assets/area.webp" width="1300" height="617" alt="Unity 미리보기의 팔꿈치 영역">
+            <figcaption><span class="cross"></span>Unity 미리보기의 팔꿈치 영역</figcaption>
+          </figure>
         </section>
         <section id="save">
           <h2><span aria-hidden="true">05</span>저장과 일괄 생성</h2>
@@ -85,6 +116,10 @@
         </section>
         <section id="test">
           <h2><span aria-hidden="true">06</span>움직임 확인</h2>
+          <figure class="example" id="demo">
+            <video width="1280" height="720" controls playsinline muted loop preload="none" poster="../assets/elbow.jpg" aria-label="팔꿈치를 굽힐 때 생기는 소매 주름" src="../assets/elbow.mp4"></video>
+            <figcaption><span class="cross"></span>팔꿈치를 굽힐 때 생기는 소매 주름</figcaption>
+          </figure>
           <ol>
             <li><strong>플레이 테스트</strong> 버튼을 누릅니다. <strong>Scene</strong> 뷰에서 관절을 나타내는 점을 선택하고 <strong>Rotate</strong>로 다리를 굽힙니다. 자세를 유지한 채 <strong>Show folds</strong>를 켰다 껐다 하며 비교합니다.</li>
             <li><strong>Reset pose</strong>를 눌러 처음 자세로 돌아간 뒤 <strong>Stop</strong>으로 종료합니다. 설정이나 의상의 핏을 바꿨다면 기본 자세에서 노멀을 다시 생성합니다.</li>
@@ -93,18 +128,24 @@
         </section>
         <section id="help">
           <h2><span aria-hidden="true">07</span>문제 해결</h2>
-          <dl>
-            <dt>설정이 보이지 않아요</dt>
-            <dd>씬에서 Garment Patch 인스턴스를 선택합니다. 유효한 Humanoid Animator가 있는 아바타의 자식인지 확인합니다. 미리보기를 보려면 메시 행을 선택하고 노멀을 생성하세요.</dd>
-            <dt>영역이 잠겨 있거나 주름이 보이지 않아요</dt>
-            <dd>머티리얼 슬롯, 마스크, 본 웨이트를 확인합니다. 원단이 본 하나만 따라 움직이고 관절 부위에서 변형되지 않으면 주름이 생기지 않을 수 있습니다. 기존 주름을 움직이려면 굴곡이 있는 노멀 맵을 활성화하세요.</dd>
-            <dt>생성 중 오류가 발생해요</dt>
-            <dd>행에 표시된 메시지를 읽고 <strong>호환성 및 메시 옵션</strong>을 엽니다. 셰이더, 메시 읽기 설정, UV0을 확인합니다. UV 겹침 경고가 표시되면 <strong>겹치는 UV 자동 수정</strong>을 켜고 다시 생성합니다. 수정은 복사본에 적용됩니다.</dd>
-            <dt>진단 보고서가 필요해요</dt>
-            <dd>ⓘ 옆의 톱니바퀴를 누르고 <strong>보고서 미리보기</strong>를 선택합니다. 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong> 버튼을 누릅니다. 보고서는 컴퓨터에 저장되며 자동으로 전송되지 않습니다.</dd>
-          </dl>
+          <details>
+            <summary>설정이 보이지 않아요</summary>
+            <p>씬에서 Garment Patch 인스턴스를 선택합니다. 유효한 Humanoid Animator가 있는 아바타의 자식인지 확인합니다. 미리보기를 보려면 메시 행을 선택하고 노멀을 생성하세요.</p>
+          </details>
+          <details>
+            <summary>영역이 잠겨 있거나 주름이 보이지 않아요</summary>
+            <p>머티리얼 슬롯, 마스크, 본 웨이트를 확인합니다. 원단이 본 하나만 따라 움직이고 관절 부위에서 변형되지 않으면 주름이 생기지 않을 수 있습니다. 기존 주름을 움직이려면 굴곡이 있는 노멀 맵을 활성화하세요.</p>
+          </details>
+          <details>
+            <summary>생성 중 오류가 발생해요</summary>
+            <p>행에 표시된 메시지를 읽고 <strong>호환성 및 메시 옵션</strong>을 엽니다. 셰이더, 메시 읽기 설정, UV0을 확인합니다. UV 겹침 경고가 표시되면 <strong>겹치는 UV 자동 수정</strong>을 켜고 다시 생성합니다. 수정은 복사본에 적용됩니다.</p>
+          </details>
+          <details>
+            <summary>진단 보고서가 필요해요</summary>
+            <p>ⓘ 옆의 톱니바퀴를 누르고 <strong>보고서 미리보기</strong>를 선택합니다. 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong> 버튼을 누릅니다. 보고서는 컴퓨터에 저장되며 자동으로 전송되지 않습니다.</p>
+          </details>
         </section>
-        <footer><a href="#top">↑ 맨 위로</a></footer>
+        <footer><span class="prism"></span><a href="#top">맨 위로 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></footer>
       </article>
     </div>
   </main>

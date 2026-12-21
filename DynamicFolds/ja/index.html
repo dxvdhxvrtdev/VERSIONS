@@ -5,32 +5,59 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dynamic Folds · 使い方ガイド</title>
   <meta name="description" content="ストッキングを例に、ひざを曲げたときにシワが現れるように設定し、動きを確認します。Dynamic Folds は光の当たり方で布の凹凸を表現するため、衣装のシルエットは変わりません。">
-  <link rel="stylesheet" href="../../guide.css">
+  <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../guide.js" defer></script>
   <link rel="stylesheet" href="../manual.css">
 </head>
 <body id="top">
+  <header class="mast">
+    <div class="wrap toolbar">
+      <div class="signature"><span class="prism"></span>dxvd hxvrt</div>
+      <span class="guide-label">使い方ガイド</span>
+      <nav class="languages" aria-label="言語">
+        <a href="../en/" lang="en" hreflang="en">English</a>
+        <a href="../ja/" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+        <a href="../ko/" lang="ko" hreflang="ko">한국어</a>
+        <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+      </nav>
+      <button class="theme" type="button" aria-label="テーマを切り替える" title="テーマを切り替える" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 2a10 10 0 0 0 0 20z"/></svg></button>
+    </div>
+  </header>
   <main>
-    <nav class="languages" aria-label="言語">
-      <a href="../en/" lang="en" hreflang="en">English</a>
-      <a href="../ja/" lang="ja" hreflang="ja" aria-current="page">日本語</a>
-      <a href="../ko/" lang="ko" hreflang="ko">한국어</a>
-      <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
-    </nav>
-    <header>
-      <p class="eyebrow">使い方ガイド <span>·</span> Unity / VRChat</p>
-      <h1>Dynamic Folds</h1>
-      <p class="intro">ストッキングを例に、ひざを曲げたときにシワが現れるように設定し、動きを確認します。Dynamic Folds は光の当たり方で布の凹凸を表現するため、衣装のシルエットは変わりません。</p>
-    </header>
-    <div class="layout">
+    <div class="hero wrap">
+      <div class="lead">
+        <p class="overline"><span>Unity</span> / <span>VRChat</span></p>
+        <h1><img class="wordmark" src="../assets/wordmark.png" width="933" height="160" alt="Dynamic Folds"></h1>
+        <p class="intro">ストッキングを例に、ひざを曲げたときにシワが現れるように設定し、動きを確認します。Dynamic Folds は光の当たり方で布の凹凸を表現するため、衣装のシルエットは変わりません。</p>
+        <div class="actions">
+          <a class="primary" href="#start">設定を始める <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+          <a class="watch" href="#test"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg> 動きを見る</a>
+        </div>
+      </div>
+      <figure class="comparison">
+        <div class="stage">
+          <img width="1600" height="900" src="../assets/off.webp" alt="シワなしのひざ" fetchpriority="high">
+          <img width="1600" height="900" class="with" src="../assets/on.webp" alt="シワありのひざ" fetchpriority="high">
+          <span class="arc" aria-hidden="true"></span>
+          <span class="tag off">OFF</span><span class="tag on">ON</span>
+          <span class="divider" aria-hidden="true"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></span>
+          <input type="range" min="0" max="100" value="41" aria-label="ひざのシワを比較" aria-describedby="hint" hidden>
+        </div>
+        <figcaption id="hint"><span class="cross"></span><span class="drag-hint" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg> ドラッグして比較</span><span class="cross"></span></figcaption>
+      </figure>
+    </div>
+    <div class="layout wrap">
       <nav class="contents" aria-label="目次">
-        <ol>
-          <li><a href="#start">最初のシワを作る</a></li>
-          <li><a href="#modes">法線マップのモード</a></li>
-          <li><a href="#tuning">生地の質感と反応</a></li>
-          <li><a href="#areas">領域とマスク</a></li>
-          <li><a href="#save">設定の保存と一括生成</a></li>
-          <li><a href="#test">動作確認</a></li>
-          <li><a href="#help">困ったときは</a></li>
+        <div class="toc-title"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg> 目次</div>
+        <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="sections" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg> <span>目次</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ol id="sections">
+            <li><a href="#start"><span>01</span>最初のシワを作る<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#modes"><span>02</span>法線マップのモード<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#tuning"><span>03</span>生地の質感と反応<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#areas"><span>04</span>領域とマスク<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#save"><span>05</span>設定の保存と一括生成<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#test"><span>06</span>動作確認<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#help"><span>07</span>困ったときは<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
         </ol>
       </nav>
       <article>
@@ -38,12 +65,12 @@
           <h2><span aria-hidden="true">01</span>最初のシワを作る</h2>
           <ol>
             <li>Unity 2022.3.22f1（Built-in）で、VRChat Avatar SDK を導入した PC 向けプロジェクトを開きます。衣装に合うシェーダー（対応バージョンの lilToon や Poiyomi など）を入れてから、<code>.unitypackage</code> の全項目をインポートし、コンパイルが終わるまで待ちます。</li>
-            <li>Play Mode と Prefab Mode を終了し、通常のシーンを開きます。<strong>Project</strong> で次のプレハブを探します。<code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code> <strong>Hierarchy</strong> で、Humanoid の Animator があるアバターのルート直下にドラッグし、追加したオブジェクトを選びます。</li>
+            <li>Play Mode と Prefab Mode を終了し、通常のシーンを開きます。<strong>Project</strong> で次のプレハブを探します。<div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="プレハブのパスをコピー" title="プレハブのパスをコピー" data-done="コピーしました" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong> で、Humanoid の Animator があるアバターのルート直下にドラッグし、追加したオブジェクトを選びます。</li>
             <li><code>SkinnedMeshRenderer</code> が付いたストッキングのオブジェクトを <strong>Hierarchy</strong> からメッシュ一覧にドラッグします。「<strong>選択</strong>」を押して <strong>Scene</strong> ビューで衣装をクリックする方法もあります。<code>Esc</code> で選択を中止できます。</li>
             <li>ストッキングの行をクリックし、「<strong>法線マップのモード</strong>」で「<strong>元の法線＋生成したシワ</strong>」を選びます。複数のマテリアルがある場合は「<strong>マテリアル</strong>」でシワを付けたいスロットだけにチェックを入れます。</li>
             <li>アバターを基本姿勢に戻し、「<strong>法線を生成</strong>」を押します。行にチェックマークが付いたら、プレビューの ‹ › でひざを選び、曲げたときのシワを確認します。シーンを保存します。</li>
           </ol>
-          <p class="tip">最初は「<strong>標準 1K</strong>」がおすすめです。ひざを曲げたところで一時停止し、横や後ろからシワを確認してみましょう。</p>
+          <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>最初は「<strong>標準 1K</strong>」がおすすめです。ひざを曲げたところで一時停止し、横や後ろからシワを確認してみましょう。</span></p>
         </section>
         <section id="modes">
           <h2><span aria-hidden="true">02</span>法線マップのモード</h2>
@@ -71,6 +98,10 @@
             <li>ひざだけを調整するには、シワを生成した後、プレビューの矢印でひざを選びます。設定を調整し、「<strong>現在の領域に保存</strong>」を押します。左右をまとめて保存するには <strong>L⇄R</strong> をオンにします。最後に法線を再生成します。</li>
             <li>バックルなどの硬い部分を保護するには、新しいシワを生成するモードでメッシュを選び、「<strong>マスクを描く</strong>」を開きます。「<strong>ブラシ</strong>」（<code>B</code>）で保護したい部分を塗ります。「<strong>消す</strong>」（<code>E</code>）で保護を解除できます。「<strong>保存して閉じる</strong>」を押し、インスペクターで法線を再生成します。</li>
           </ul>
+          <figure class="example">
+            <img loading="lazy" decoding="async" src="../assets/area.webp" width="1300" height="617" alt="Unity のプレビューで表示したひじの領域">
+            <figcaption><span class="cross"></span>Unity のプレビューで表示したひじの領域</figcaption>
+          </figure>
         </section>
         <section id="save">
           <h2><span aria-hidden="true">05</span>設定の保存と一括生成</h2>
@@ -85,6 +116,10 @@
         </section>
         <section id="test">
           <h2><span aria-hidden="true">06</span>動作確認</h2>
+          <figure class="example" id="demo">
+            <video width="1280" height="720" controls playsinline muted loop preload="none" poster="../assets/elbow.jpg" aria-label="ひじを曲げたときの袖のシワ" src="../assets/elbow.mp4"></video>
+            <figcaption><span class="cross"></span>ひじを曲げたときの袖のシワ</figcaption>
+          </figure>
           <ol>
             <li>「<strong>プレイテスト</strong>」を押します。<strong>Scene</strong> ビューで関節の点を選び、<strong>Rotate</strong> で脚を曲げます。ポーズを変えずに <strong>Show folds</strong> を切り替えて見比べます。</li>
             <li><strong>Reset pose</strong> で初期姿勢に戻し、<strong>Stop</strong> で終了します。設定や衣装のフィット感を変えた場合は基本姿勢で法線を再生成します。</li>
@@ -93,18 +128,24 @@
         </section>
         <section id="help">
           <h2><span aria-hidden="true">07</span>困ったときは</h2>
-          <dl>
-            <dt>設定が表示されない</dt>
-            <dd>シーン上の Garment Patch を選び、有効な Humanoid Animator を持つアバターの子になっているか確認します。プレビューを見るには、メッシュの行を選んで法線を生成してください。</dd>
-            <dt>領域がロックされる、シワが見えない</dt>
-            <dd>マテリアルのスロット、マスク、ボーンのウェイトを確認します。布が 1 本のボーンに固定されて関節で変形しない場合、シワが出ないことがあります。既存のシワを動かすには、凹凸のある法線マップを有効にしてください。</dd>
-            <dt>生成に失敗する</dt>
-            <dd>行のメッセージを読み、「<strong>互換性・メッシュ設定</strong>」を開きます。シェーダー、メッシュの読み取り設定、UV0 を確認します。UV の重なりに関する警告が出たら「<strong>UV重なりを自動修正</strong>」を有効にして再生成します。修正はコピーに適用されます。</dd>
-            <dt>診断レポートを保存したい</dt>
-            <dd>ⓘ の横の歯車を押し、「<strong>レポートを表示</strong>」を選びます。内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。レポートは PC に保存され、自動送信されません。</dd>
-          </dl>
+          <details>
+            <summary>設定が表示されない</summary>
+            <p>シーン上の Garment Patch を選び、有効な Humanoid Animator を持つアバターの子になっているか確認します。プレビューを見るには、メッシュの行を選んで法線を生成してください。</p>
+          </details>
+          <details>
+            <summary>領域がロックされる、シワが見えない</summary>
+            <p>マテリアルのスロット、マスク、ボーンのウェイトを確認します。布が 1 本のボーンに固定されて関節で変形しない場合、シワが出ないことがあります。既存のシワを動かすには、凹凸のある法線マップを有効にしてください。</p>
+          </details>
+          <details>
+            <summary>生成に失敗する</summary>
+            <p>行のメッセージを読み、「<strong>互換性・メッシュ設定</strong>」を開きます。シェーダー、メッシュの読み取り設定、UV0 を確認します。UV の重なりに関する警告が出たら「<strong>UV重なりを自動修正</strong>」を有効にして再生成します。修正はコピーに適用されます。</p>
+          </details>
+          <details>
+            <summary>診断レポートを保存したい</summary>
+            <p>ⓘ の横の歯車を押し、「<strong>レポートを表示</strong>」を選びます。内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。レポートは PC に保存され、自動送信されません。</p>
+          </details>
         </section>
-        <footer><a href="#top">↑ ページの先頭へ</a></footer>
+        <footer><span class="prism"></span><a href="#top">ページの先頭へ <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></footer>
       </article>
     </div>
   </main>

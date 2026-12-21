@@ -5,32 +5,59 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dynamic Folds · User guide</title>
   <meta name="description" content="Try Dynamic Folds on a stocking and watch the fabric crease as the knee bends. The effect changes how light falls on the surface while keeping the garment’s silhouette intact.">
-  <link rel="stylesheet" href="../../guide.css">
+  <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../guide.js" defer></script>
   <link rel="stylesheet" href="../manual.css">
 </head>
 <body id="top">
+  <header class="mast">
+    <div class="wrap toolbar">
+      <div class="signature"><span class="prism"></span>dxvd hxvrt</div>
+      <span class="guide-label">User guide</span>
+      <nav class="languages" aria-label="Language">
+        <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="../ja/" lang="ja" hreflang="ja">日本語</a>
+        <a href="../ko/" lang="ko" hreflang="ko">한국어</a>
+        <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
+      </nav>
+      <button class="theme" type="button" aria-label="Switch theme" title="Switch theme" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 2a10 10 0 0 0 0 20z"/></svg></button>
+    </div>
+  </header>
   <main>
-    <nav class="languages" aria-label="Language">
-      <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
-      <a href="../ja/" lang="ja" hreflang="ja">日本語</a>
-      <a href="../ko/" lang="ko" hreflang="ko">한국어</a>
-      <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
-    </nav>
-    <header>
-      <p class="eyebrow">User guide <span>·</span> Unity / VRChat</p>
-      <h1>Dynamic Folds</h1>
-      <p class="intro">Try Dynamic Folds on a stocking and watch the fabric crease as the knee bends. The effect changes how light falls on the surface while keeping the garment’s silhouette intact.</p>
-    </header>
-    <div class="layout">
+    <div class="hero wrap">
+      <div class="lead">
+        <p class="overline"><span>Unity</span> / <span>VRChat</span></p>
+        <h1><img class="wordmark" src="../assets/wordmark.png" width="933" height="160" alt="Dynamic Folds"></h1>
+        <p class="intro">Try Dynamic Folds on a stocking and watch the fabric crease as the knee bends. The effect changes how light falls on the surface while keeping the garment’s silhouette intact.</p>
+        <div class="actions">
+          <a class="primary" href="#start">Get started <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+          <a class="watch" href="#test"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg> See it in motion</a>
+        </div>
+      </div>
+      <figure class="comparison">
+        <div class="stage">
+          <img width="1600" height="900" src="../assets/off.webp" alt="Knee without folds" fetchpriority="high">
+          <img width="1600" height="900" class="with" src="../assets/on.webp" alt="Knee with folds" fetchpriority="high">
+          <span class="arc" aria-hidden="true"></span>
+          <span class="tag off">OFF</span><span class="tag on">ON</span>
+          <span class="divider" aria-hidden="true"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></span>
+          <input type="range" min="0" max="100" value="41" aria-label="Compare knee folds" aria-describedby="hint" hidden>
+        </div>
+        <figcaption id="hint"><span class="cross"></span><span class="drag-hint" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg> Drag to compare</span><span class="cross"></span></figcaption>
+      </figure>
+    </div>
+    <div class="layout wrap">
       <nav class="contents" aria-label="Contents">
-        <ol>
-          <li><a href="#start">Your first folds</a></li>
-          <li><a href="#modes">Normal map modes</a></li>
-          <li><a href="#tuning">Fabric and response</a></li>
-          <li><a href="#areas">Areas and masks</a></li>
-          <li><a href="#save">Saving and batch generation</a></li>
-          <li><a href="#test">Testing in motion</a></li>
-          <li><a href="#help">Troubleshooting</a></li>
+        <div class="toc-title"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg> Contents</div>
+        <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="sections" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg> <span>Contents</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ol id="sections">
+            <li><a href="#start"><span>01</span>Your first folds<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#modes"><span>02</span>Normal map modes<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#tuning"><span>03</span>Fabric and response<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#areas"><span>04</span>Areas and masks<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#save"><span>05</span>Saving and batch generation<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#test"><span>06</span>Testing in motion<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#help"><span>07</span>Troubleshooting<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
         </ol>
       </nav>
       <article>
@@ -38,12 +65,12 @@
           <h2><span aria-hidden="true">01</span>Your first folds</h2>
           <ol>
             <li>Open a PC avatar project with the VRChat Avatar SDK in Unity 2022.3.22f1 (Built-in). Install the shader your garment uses, such as a compatible version of lilToon or Poiyomi. Import the entire <code>.unitypackage</code> and wait for compilation to finish.</li>
-            <li>Open a regular scene and exit Play Mode and Prefab Mode. In the <strong>Project</strong> window, find this prefab. <code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code> Drag it into the <strong>Hierarchy</strong> as a direct child of the avatar root with the Humanoid Animator. Select the new instance.</li>
+            <li>Open a regular scene and exit Play Mode and Prefab Mode. In the <strong>Project</strong> window, find this prefab. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="Copy prefab path" title="Copy prefab path" data-done="Copied" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> Drag it into the <strong>Hierarchy</strong> as a direct child of the avatar root with the Humanoid Animator. Select the new instance.</li>
             <li>Drag the stocking object with a <code>SkinnedMeshRenderer</code> from the <strong>Hierarchy</strong> into the mesh list. You can also press <strong>Pick</strong> and click the stocking in the <strong>Scene</strong> view. Press <code>Esc</code> to cancel picking.</li>
             <li>Click the stocking row. Under <strong>Normal Map Mode</strong>, choose <strong>Original + Generated Folds</strong>. If the mesh has several materials, check only the slots you want under <strong>Materials</strong>.</li>
             <li>Return the avatar to a neutral pose. Press <strong>Generate Normals</strong>. When a check mark appears beside the row, use the ‹ › arrows in the preview to select a knee and watch it bend. Save the scene.</li>
           </ol>
-          <p class="tip">Start with <strong>Standard 1K</strong>. Pause the animation with the knee bent to inspect the folds from the side and back.</p>
+          <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>Start with <strong>Standard 1K</strong>. Pause the animation with the knee bent to inspect the folds from the side and back.</span></p>
         </section>
         <section id="modes">
           <h2><span aria-hidden="true">02</span>Normal map modes</h2>
@@ -71,6 +98,10 @@
             <li>To adjust only the knee, choose it with the preview arrows after generating folds. Change its settings and press <strong>Save for Current Area</strong>. Use <strong>L⇄R</strong> to save both sides together. Generate normals again.</li>
             <li>To protect a rigid buckle, select the mesh in either mode that generates folds. Open <strong>Paint mask</strong> and paint over the buckle with <strong>Brush</strong> (<code>B</code>). Use <strong>Erase</strong> (<code>E</code>) to remove protection. Click <strong>Save &amp; Close</strong> and generate normals again in the Inspector.</li>
           </ul>
+          <figure class="example">
+            <img loading="lazy" decoding="async" src="../assets/area.webp" width="1300" height="617" alt="Elbow area in the Unity preview">
+            <figcaption><span class="cross"></span>Elbow area in the Unity preview</figcaption>
+          </figure>
         </section>
         <section id="save">
           <h2><span aria-hidden="true">05</span>Saving and batch generation</h2>
@@ -85,6 +116,10 @@
         </section>
         <section id="test">
           <h2><span aria-hidden="true">06</span>Testing in motion</h2>
+          <figure class="example" id="demo">
+            <video width="1280" height="720" controls playsinline muted loop preload="none" poster="../assets/elbow.jpg" aria-label="Folds on a sleeve as the elbow bends" src="../assets/elbow.mp4"></video>
+            <figcaption><span class="cross"></span>Folds on a sleeve as the elbow bends</figcaption>
+          </figure>
           <ol>
             <li>Press <strong>Play Test</strong>. In the <strong>Scene</strong> view, select a joint dot and use <strong>Rotate</strong> to bend the leg. Toggle <strong>Show folds</strong> while holding the same pose to compare the result.</li>
             <li>Click <strong>Reset pose</strong> to return to the starting pose, then <strong>Stop</strong> to exit. If you adjusted the settings or garment fit, generate normals again in the neutral pose.</li>
@@ -93,18 +128,24 @@
         </section>
         <section id="help">
           <h2><span aria-hidden="true">07</span>Troubleshooting</h2>
-          <dl>
-            <dt>Missing controls</dt>
-            <dd>Select the Garment Patch instance in your scene. Check that it sits under an avatar with a valid Humanoid Animator. For a preview, select a mesh row and generate normals.</dd>
-            <dt>Locked area or no visible folds</dt>
-            <dd>Check the material slot, mask and bone weights. The fabric needs to deform at the joint. A section that follows a single bone rigidly may show no folds. Animating existing folds requires an active normal map with visible relief.</dd>
-            <dt>Generation error</dt>
-            <dd>Read the row message and open <strong>Compatibility &amp; Mesh Options</strong>. Check the shader, mesh readability and UV0. If you see a UV overlap warning, enable <strong>Auto-fix overlapping layout</strong> for the generated copy and try again.</dd>
-            <dt>Diagnostic report</dt>
-            <dd>Click the gear beside ⓘ and select <strong>Preview Report</strong>. Check the contents, then press <strong>Save JSON locally</strong>. The report stays on your computer until you choose to share it.</dd>
-          </dl>
+          <details>
+            <summary>Missing controls</summary>
+            <p>Select the Garment Patch instance in your scene. Check that it sits under an avatar with a valid Humanoid Animator. For a preview, select a mesh row and generate normals.</p>
+          </details>
+          <details>
+            <summary>Locked area or no visible folds</summary>
+            <p>Check the material slot, mask and bone weights. The fabric needs to deform at the joint. A section that follows a single bone rigidly may show no folds. Animating existing folds requires an active normal map with visible relief.</p>
+          </details>
+          <details>
+            <summary>Generation error</summary>
+            <p>Read the row message and open <strong>Compatibility &amp; Mesh Options</strong>. Check the shader, mesh readability and UV0. If you see a UV overlap warning, enable <strong>Auto-fix overlapping layout</strong> for the generated copy and try again.</p>
+          </details>
+          <details>
+            <summary>Diagnostic report</summary>
+            <p>Click the gear beside ⓘ and select <strong>Preview Report</strong>. Check the contents, then press <strong>Save JSON locally</strong>. The report stays on your computer until you choose to share it.</p>
+          </details>
         </section>
-        <footer><a href="#top">↑ Back to top</a></footer>
+        <footer><span class="prism"></span><a href="#top">Back to top <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></footer>
       </article>
     </div>
   </main>
