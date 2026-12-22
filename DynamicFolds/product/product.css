@@ -23,3 +23,9 @@ article a:hover, .actions a:hover u { text-decoration-color: var(--accent); }
   .lead .overline { font-size: .72rem; gap: .4rem; letter-spacing: .04em; }
   .lead .overline::before { width: 1.25rem; }
 }
+
+#roadmap h3 {font-size:1.15em;color:var(--ink);margin:1.25em 0 .45em;line-height:1.3}
+#roadmap li+li{margin-top:.45em}
+#roadmap .remark{color:var(--muted);font-size:.9em}
+#roadmap .tip p{margin-top:.5em}
+#roadmap .tip span{color:var(--accent)}
