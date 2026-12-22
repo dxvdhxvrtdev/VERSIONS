@@ -1,4 +1,17 @@
 .platform { margin-top: .9rem; font-weight: 680; }
+.pricing { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); padding-block: 1.5rem; }
+.pricing div { display: flex; flex-direction: column; justify-content: space-between; gap: .45rem; }
+.pricing div + div { border-left: 1px solid var(--line); padding-left: 2rem; }
+.pricing dt { font-size: 1rem; font-weight: 550; color: var(--text); }
+.pricing dd { padding: 0; font-size: 1.9rem; font-weight: 740; line-height: 1.15; letter-spacing: -.025em; }
+.pricing div:first-child dd { text-decoration: underline .12em var(--accent); text-underline-offset: .15em; }
+@media (max-width: 57rem) {
+  .pricing { display: block; padding-block: .6rem; }
+  .pricing div { flex-direction: row; align-items: center; padding-block: .85rem; }
+  .pricing div + div { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
+  .pricing dt { font-size: .94rem; }
+  .pricing dd { font-size: 1.35rem; white-space: nowrap; }
+}
 article :is(p, ol, ul, figure) + p { margin-top: 1.15em; }
 article p + ol { margin-top: 1.4em; }
 article code { overflow-wrap: anywhere; }
