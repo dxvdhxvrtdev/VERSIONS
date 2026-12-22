@@ -41,3 +41,12 @@
   .toolbar .guide-label { display: none; }
   .support table { font-size: .9rem; }
 }
+.shader-list { display: grid; gap: 1rem; line-height: 1.75; }
+@media (min-width: 48rem) {
+  .shader-list { grid-template-columns: 1.15fr 1fr; }
+  .shader-list > strong { grid-column: 1/-1; }
+}
+@media (max-width: 36rem) {
+  .support th, .support td { display: block; width: auto; }
+  .support th { padding-bottom: 0; color: var(--muted); }
+}
