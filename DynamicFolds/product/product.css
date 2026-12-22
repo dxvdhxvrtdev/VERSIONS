@@ -5,3 +5,8 @@ article code { overflow-wrap: anywhere; }
 article a:hover, .actions a:hover u { text-decoration-color: var(--accent); }
 .actions u { text-underline-offset: .24em; }
 #strength-preview { scroll-margin-block-start: 5rem; }
+.overline { gap: .55rem; white-space: nowrap; }
+@media (max-width: 25rem) {
+  .lead .overline { font-size: .72rem; gap: .4rem; letter-spacing: .04em; }
+  .lead .overline::before { width: 1.25rem; }
+}
