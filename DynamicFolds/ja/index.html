@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="../assets/heart.png">
   <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../wordmark.js?v=764998777416" defer></script>
-  <script src="../guide.js?v=090cc5cdeb1b" defer></script>
+  <script src="../guide.js?v=7e8358ff5b6c" defer></script>
   <script src="../compare.js?v=64424fb0ae72" defer></script>
   <script src="../find.js?v=07f31c7072a2" defer></script>
   <link rel="stylesheet" href="../manual.css?v=thanks1">
@@ -70,7 +70,7 @@
           <button type="button" class="play-take" aria-label="再生" data-play="再生" data-pause="一時停止"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14"/></svg><span>再生</span></button>
         </figcaption>
         <div role="status" hidden>プレビューを読み込めません。もう一度お試しください。</div>
-        <p class="asset-credit">撮影に使用したストッキング · <a href="https://booth.pm/en/items/6407457">487+Style Stockings — AdamEve桜 <span aria-hidden="true">↗</span></a><br>ぜひこのアセットをチェックしてみてください。Dynamic Folds との相性は抜群で、とてもおすすめです！</p>
+        <p class="asset-credit">撮影に使用したストッキング · <a href="https://booth.pm/en/items/6407457">487+Style Stockings — AdamEve桜 <span aria-hidden="true">↗</span></a><br>膝を曲げたときのシワの変化がよく分かるストッキングです。</p>
       </figure>
     </div>
     <div class="layout wrap">
@@ -97,7 +97,7 @@
           <h2><span aria-hidden="true">01</span>シワを付けてみる</h2>
           <p><strong>Dynamic Folds 1.0.0</strong> は Windows PC 版 VRChat 向けです。Unity の Built-in Render Pipeline を使用します。作業前にアバターのプロジェクトをバックアップしてください。</p>
           <ol>
-            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> から <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> の Avatars プロジェクトを開きます。衣装の指定に合わせて <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> または <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> を導入します。アバターや衣装に <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> が必要な場合は、先に導入してください。動作確認に使用したバージョンは <a href="#dependencies" class="lookup">導入時の注意点</a> にあります。</li>
+            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> から <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> の Avatars プロジェクトを開きます。衣装の指定に合わせて <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> または <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> を導入します。アバターや衣装に <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> が必要な場合は、先に導入してください。動作確認に使用したバージョンは「<a href="#dependencies" class="lookup">1.0.0 の導入に必要なもの</a>」でご確認ください。</li>
             <li>VRChat SDK の初期設定が終わったら、Unity の <strong>Assets → Import Package → Custom Package…</strong> で <code>dxvd_hxvrt_dynamic_folds.unitypackage</code> を選びます。すべての項目にチェックを入れてインポートし、コンパイルが終わるまで待ちます。</li>
             <li>Play Mode と Prefab Mode を終了し、通常のシーンを開きます。<strong>Project</strong> で次のプレハブを探します。<div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="プレハブのパスをコピー" title="プレハブのパスをコピー" data-done="コピーしました" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong> で、Humanoid の Animator があるアバターのルート直下にドラッグし、追加したオブジェクトを選びます。</li>
             <li>衣装のうち、<code>SkinnedMeshRenderer</code> が付いたオブジェクト（ここではストッキング）を <strong>Hierarchy</strong> からメッシュ一覧にドラッグします。「<strong>選択</strong>」を押して <strong>Scene</strong> ビューで衣装をクリックする方法もあります。<code>Esc</code> で選択を中止できます。</li>
@@ -107,7 +107,7 @@
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>最初は「<strong>標準 1K</strong>」がおすすめです。膝を曲げたところで一時停止し、横や後ろからシワを確認してみましょう。</span></p>
           <details class="entry" id="dependencies" data-names="What to install for 1.0.0|1.0.0 の導入に必要なもの|1.0.0 설치에 필요한 패키지|Что установить для 1.0.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
             <summary><span>1.0.0 の導入に必要なもの</span></summary>
-            <p>Unity 2022.3.22f1 と VRChat SDK Base・Avatars 3.10.7 で動作を確認しました。衣装の指定に合わせてシェーダーを導入してください。確認に使用したのは lilToon 2.4.1 と Poiyomi Toon 10.0.32（ThryEditor 2.74.4）です。両方を使う衣装構成の場合のみ、両方を導入します。Modular Avatar 1.20.1 と NDMF 1.15.4 を併用した場合も確認済みです。Dynamic Folds 単体では SDK 経由で動作します。アバターや衣装がこれらのツールを必要とする場合は、先にパッケージマネージャーから導入してください。外部アセットは同梱していません。</p>
+            <p>Unity 2022.3.22f1 と VRChat SDK Base・Avatars 3.10.7 で動作を確認しました。衣装の指定に合わせてシェーダーを導入してください。確認に使用したのは lilToon 2.4.1 と Poiyomi Toon 10.0.32（ThryEditor 2.74.4）です。衣装に両方のシェーダーが使われている場合は、どちらも導入してください。Modular Avatar 1.20.1 と NDMF 1.15.4 を併用した場合も確認済みです。Dynamic Folds 単体では SDK 経由で動作します。アバターや衣装がこれらのツールを必要とする場合は、先にパッケージマネージャーから導入してください。外部アセットは同梱していません。</p>
           </details>
         </section>
         <section id="inspector">
@@ -219,7 +219,7 @@
           </details>
           <details class="entry" id="scale" data-names="Fold scale|シワの幅|주름 폭|Ширина складок" data-terms="размер ширина масштаб складки crease scale">
             <summary><span>シワの幅</span><code>0.6–1.6</code></summary>
-            <p>一本ずつの幅を変えます。細いニットには0.8、柔らかい袖の幅広いシワには1.2を試します。山が重なる場合は幅か密度を下げます。</p>
+            <p>一本ずつの幅を変えます。薄手のニットには 0.8、柔らかい袖の幅広いシワには1.2を試します。山が重なる場合は幅か密度を下げます。</p>
           </details>
           <details class="entry" id="density" data-names="Density|密度|밀도|Плотность" data-terms="количество частота складок crease density">
             <summary><span>密度</span><code>0.6–1.6</code></summary>
@@ -257,7 +257,7 @@
           <p>生成モードでメッシュを選びます。最初の3項目はブラシと消しゴム、最後の項目は表示設定にあります。</p>
           <details class="entry" id="brush-size" data-names="Size|サイズ|크기|Размер" data-terms="brush size brackets скобки радиус размер кисти radius">
             <summary><span>サイズ</span><code>1–100%</code></summary>
-            <p>3D と UV 上のブラシの大きさです。初期値は11%。縁取りでは小さく、広い面では大きくします。[ と ] で4ポイントずつ変化します。3D では Ctrl＋右ドラッグを左右に動かしても調整できます。</p>
+            <p>3D と UV 上のブラシの大きさです。初期値は11%。縁取りでは小さく、広い面では大きくします。[ と ] で4ポイントずつ変化します。3D ビューでは、Ctrl キーを押しながらマウスの右ボタンで左右にドラッグしても調整できます。</p>
           </details>
           <details class="entry" id="brush-opacity" data-names="Opacity|不透明度|불투명도|Непрозрачность" data-terms="brush opacity непрозрачность кисти">
             <summary><span>不透明度 <small>· ブラシ</small></span><code>5–100%</code></summary>
@@ -265,7 +265,7 @@
           </details>
           <details class="entry" id="hardness" data-names="Hardness|硬さ|경도|Жёсткость" data-terms="brush hardness жесткость края кисти">
             <summary><span>硬さ</span><code>0–100%</code></summary>
-            <p>ブラシの縁のぼかし方です。初期値は45%。小さくすると滑らかに、100%で境界がくっきりします。一面だけなら Tri が便利です。</p>
+            <p>ブラシの縁のぼかし方です。初期値は45%。小さくすると滑らかに、100%で境界がくっきりします。三角形の面を1つだけ選ぶには、T キーで「三角面」を選択します。</p>
           </details>
           <details class="entry" id="overlay-opacity" data-names="Overlay Opacity|オーバーレイの不透明度|오버레이 불투명도|Непрозрачность" data-terms="mask overlay видимость наложения непрозрачность наложения">
             <summary><span>オーバーレイの不透明度 <small>· 表示</small></span><code>10–100%</code></summary>
@@ -290,7 +290,7 @@
           </figure>
           <details class="entry" id="zone-list" data-names="Edit Fold Area|シワ領域を編集|주름 영역 편집|Области складок" data-terms="зоны области живот колени локти плечи лодыжки запястья бедра бока голеностоп туловище upper torso left right hips knees elbows ankles abdomen Edit Fold Area シワ領域を編集 주름 영역 편집 Области складок Knee L 左膝 왼쪽 무릎 Колено Л Knee R 右膝 오른쪽 무릎 Колено П Ankle L 左足首 왼쪽 발목 Лодыжка Л Ankle R 右足首 오른쪽 발목 Лодыжка П Elbow L 左肘 왼쪽 팔꿈치 Локоть Л Elbow R 右肘 오른쪽 팔꿈치 Локоть П Wrist L 左手首 왼쪽 손목 Запястье Л Wrist R 右手首 오른쪽 손목 Запястье П Shoulder L 左肩 왼쪽 어깨 Плечо Л Shoulder R 右肩 오른쪽 어깨 Плечо П Hip L 左股関節 왼쪽 고관절 Бедро Л Hip R 右股関節 오른쪽 고관절 Бедро П Abdomen 腹部 복부 Живот Chest 胸部 가슴 Грудь Flank L 左わき腹 왼쪽 옆구리 Бок Л Flank R 右わき腹 오른쪽 옆구리 Бок П Back 背中 등 Спина">
             <summary><span>シワ領域を編集</span></summary>
-            <p>シルエットから「<strong>シワ領域を編集</strong>」を開きます。左右の膝、足首、ひじ、手首、肩、腰、わき腹と、腹部、胸部、背中の計17部位です。使える部位は衣装と生成データで変わります。</p>
+            <p>シルエットから「<strong>シワ領域を編集</strong>」を開きます。左右の膝、足首、ひじ、手首、肩、股関節まわり、わき腹と、腹部、胸部、背中の計17部位です。使える部位は衣装と生成データで変わります。</p>
             <p>一覧でメッシュを選ぶと、シルエットと「<strong>シワ領域を編集</strong>」ウィンドウには、そのメッシュで使える部位だけが表示されます。無効にした部位は、このウィンドウで再び有効にできます。選択中の行をもう一度クリックすると、全メッシュの表示に戻ります。「<strong>すべて</strong>」と「<strong>全解除</strong>」の対象は、現在の一覧にある部位だけです。複数のメッシュに共通する部位は、まとめてオン・オフが切り替わります。</p>
             <p>アバター上の部位をクリックします。選択できる部位に枠が表示されない場合は、関節付近の丸いマーカーをクリックするか、左上の「<strong>選択中</strong>」を開いて一覧から部位名を選んでください。もう一度クリックすると選択が解除されます。「<strong>適用</strong>」で選択を保存します。</p>
           </details>
@@ -324,7 +324,7 @@
           </details>
           <details class="entry" id="faces" data-names="Faces and UV islands|面と UV アイランド|면과 UV 아일랜드|Грани и UV-острова" data-terms="tri triangle quad island poly полигон треугольник остров заливка P T G Tri 三角面 삼각형 Треуг. Quad 四角面 사각형 Квад Island アイランド 아일랜드 Остров">
             <summary><span>面と UV アイランド</span></summary>
-            <p>T は「<strong>三角面</strong>」で三角面、P は「<strong>四角面</strong>」で対応する隣の面と一組、G は「<strong>アイランド</strong>」で UV アイランド全体を選びます。クリックで保護、Shift＋クリックで解除します。保存前にワイヤーを確認します。</p>
+            <p>T キーで「<strong>三角面</strong>」、P キーで「<strong>四角面</strong>」、G キーで「<strong>アイランド</strong>」を選びます。「四角面」では隣接する面があれば2つの面をまとめて選択でき、「アイランド」では UV アイランド全体を選択できます。クリックで保護、Shift＋クリックで解除します。保存前にワイヤーを確認します。</p>
           </details>
           <details class="entry" id="mask-display" data-names="Viewport Display|表示設定|뷰포트 표시|Отображение" data-terms="wireframe overlay context mask only symmetry Symmetry 対称 대칭 Симметрия Overlay オーバーレイ 오버레이 Наложение Mask マスク 마스크 Маска Show Fold Zones シワ範囲を表示 주름 영역 표시 Показать зоны складок Show Avatar Context アバターを表示 아바타 표시 Показать аватар Wireframe ワイヤーフレーム 와이어프레임 Сетка">
             <summary><span>表示設定</span></summary>
@@ -332,11 +332,11 @@
           </details>
           <details class="entry" id="mask-actions" data-names="Mask Actions|マスク操作|마스크 작업|Операции с маской" data-terms="fill invert smooth clear mask инверсия сглаживание залить очистить маску Fill All 全保護 전체 채우기 Залить всё Clear mask マスクを消去 마스크 지우기 Очистить маску Invert 反転 반전 Инвертировать Smooth 平滑 부드럽게 Сглаж.">
             <summary><span>マスク操作</span></summary>
-            <p>「<strong>全保護</strong>」で全体を保護し、シワを出したい範囲だけ消します。「<strong>マスクを消去</strong>」で全解除、「<strong>反転</strong>」で反転、「<strong>平滑</strong>」でマスク全体の境界を滑らかにします。Ctrl+Z で取り消し、Ctrl+Y でやり直します。</p>
+            <p>「<strong>全保護</strong>」で全体を保護し、シワを出したい範囲だけ消します。「<strong>マスクを消去</strong>」で保護をすべて解除します。「<strong>反転</strong>」で保護する範囲としない範囲を入れ替え、「<strong>平滑</strong>」でマスク全体の境界を滑らかにします。Ctrl+Z で取り消し、Ctrl+Y でやり直します。</p>
           </details>
           <details class="entry" id="save-mask" data-names="Save &amp; Close|保存して閉じる|저장 후 닫기|Сохранить и закрыть" data-terms="ctrl s mask save сохранение маски Save 保存 저장 Сохранить Save &amp; Close 保存して閉じる 저장 후 닫기 Сохранить и закрыть">
             <summary><span>保存して閉じる</span></summary>
-            <p>「<strong>保存</strong>」または Ctrl+S でコンポーネントに保存して編集を続けます。「<strong>保存して閉じる</strong>」なら閉じます。再生成してシーンを保存します。元メッシュの頂点構成が変わったら以前のマスクを消して塗り直します。</p>
+            <p>「<strong>保存</strong>」または Ctrl+S でコンポーネントに保存して編集を続けます。保存して編集を終了するには「<strong>保存して閉じる</strong>」をクリックします。再生成してシーンを保存します。元メッシュの頂点構成が変わったら以前のマスクを消して塗り直します。</p>
           </details>
         </section>
         <section id="save">
@@ -369,7 +369,7 @@
             <figcaption><span class="cross"></span>ひじを曲げたときの袖のシワ</figcaption>
           </figure>
           <ol>
-            <li>「<strong>プレイテスト</strong>」を押します。<strong>Scene</strong> ビューで関節の点を選び、「<strong>回転</strong>」で脚を曲げます。ポーズを変えずに 「<strong>シワを表示</strong>」を切り替えて見比べます。</li>
+            <li>「<strong>プレイテスト</strong>」を押します。<strong>Scene</strong> ビューで、袖を確認する場合はひじ、ストッキングの場合は膝のマーカーを選び、「<strong>回転</strong>」で関節を曲げます。同じポーズのまま「<strong>シワを表示</strong>」のオンとオフを切り替えて比較します。</li>
             <li>「<strong>ポーズをリセット</strong>」で初期姿勢に戻し、「<strong>停止</strong>」で終了します。設定や衣装のフィット感を変えた場合は基本姿勢でノーマルマップを再生成します。</li>
             <li>Dynamic Folds コンポーネントを有効にしたまま、VRChat SDK の <strong>Build &amp; Test</strong> で確認します。ビルド時に SDK または NDMF がアバターのコピーに適用するので、<code>Generated</code> 内のファイルを手動で割り当てる必要はありません。</li>
           </ol>
@@ -401,7 +401,7 @@
           </details>
           <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
             <summary><span>Android / Quest 用にテクスチャを軽量化</span></summary>
-            <p>新しく生成したマップの Android 向けインポート設定を、最大 512 ピクセル、ASTC 6×6 にします。PC では BC5 のままです。変更されるのはテクスチャの設定だけです。1.0.0 は Windows PC で動作を確認しました。Quest 単体やモバイル用シェーダーでの動作は未確認です。</p>
+            <p>新しく生成したマップの Android 向けインポート設定を、最大 512 ピクセル、ASTC 6×6 にします。PC では BC5 のままです。この設定で変わるのはテクスチャのインポート設定だけです。バージョン 1.0.0 は Windows PC 版 VRChat 専用です。Android 版および Quest 単体での利用はサポート対象外です。</p>
           </details>
           <h3 id="maintenance-group-2" data-names="">プロジェクトのファイル</h3>
           <details class="entry" id="generated" data-names="Generated|出力先|결과 폴더|Результаты" data-terms="generated originals папка файлы">
@@ -427,7 +427,7 @@
           </details>
           <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
             <summary><span>レポートを表示</span></summary>
-            <p>歯車アイコンをクリックし、「<strong>レポートを表示</strong>」を選びます。プロジェクトの情報だけを調べる場合は「<strong>環境情報のみ</strong>」、衣装に問題がある場合は対象の Garment Patch を選択します。問題を再現した後、「<strong>プレビュー更新</strong>」で内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。JSON ファイルはお使いの PC に保存されます。サポートに送る前に内容を確認してください。</p>
+            <p>歯車アイコンをクリックし、「<strong>レポートを表示</strong>」を選びます。プロジェクトの情報だけを調べる場合は「<strong>環境情報のみ</strong>」、衣装に問題がある場合は対象の Garment Patch を選択します。問題を再現した後、「<strong>プレビュー更新</strong>」で内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。JSON ファイルはお使いの PC に保存されます。サポートに送る前に内容を確認してください。 <a href="../compatibility/ja/#report"><u>不具合の報告方法 ↗</u></a></p>
           </details>
         </section>
         <section id="help">
@@ -446,7 +446,7 @@
           </details>
           <details id="faq-4">
             <summary>診断レポートを保存したい</summary>
-            <p>ⓘ の横の歯車を押し、「<a class="lookup" href="#diagnostics"><strong>レポートを表示</strong></a>」を選びます。内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。レポートは PC に保存され、自動送信されません。</p>
+            <p>ⓘ の横の歯車を押し、「<a class="lookup" href="#diagnostics"><strong>レポートを表示</strong></a>」を選びます。内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。レポートは PC に保存され、自動送信されません。 <a href="../compatibility/ja/#report"><u>不具合の報告方法 ↗</u></a></p>
           </details>
           <details id="faq-5">
             <summary>マテリアルを差し替えたらシワが消えた</summary>

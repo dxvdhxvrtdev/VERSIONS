@@ -60,6 +60,16 @@
   brandClip.addEventListener('ended', stopBrand);
   reduced.addEventListener('change', stopBrand);
 
+  const translations = document.querySelectorAll('.languages a[hreflang]');
+  function localizeSection() {
+    const target = document.getElementById(location.hash.slice(1));
+    const hash = target?.matches('section, details, #strength-preview, #report, #thanks') ? location.hash : '';
+    translations.forEach(link => { link.hash = hash; });
+  }
+  localizeSection();
+  addEventListener('hashchange', localizeSection);
+  addEventListener('pageshow', localizeSection);
+
   const toc = document.querySelector('.contents');
   if (!toc) return;
   const toggle = toc.querySelector('.toc-toggle');

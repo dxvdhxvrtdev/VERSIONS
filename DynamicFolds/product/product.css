@@ -4,7 +4,9 @@
 .pricing div + div { border-left: 1px solid var(--line); padding-left: 2rem; }
 .pricing dt { font-size: 1rem; font-weight: 550; color: var(--text); }
 .pricing dd { padding: 0; font-size: 1.9rem; font-weight: 740; line-height: 1.15; letter-spacing: -.025em; }
-.pricing div:first-child dd { text-decoration: underline .12em var(--accent); text-underline-offset: .15em; }
+.buy { padding-bottom: 1.5rem; }
+.buy .primary { display: inline-block; font-weight: 680; }
+.pricing [aria-current="true"] dd { text-decoration: underline .12em var(--accent); text-underline-offset: .15em; }
 @media (max-width: 57rem) {
   .pricing { display: block; padding-block: .6rem; }
   .pricing div { flex-direction: row; align-items: center; padding-block: .85rem; }

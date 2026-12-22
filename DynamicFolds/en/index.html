@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="../assets/heart.png">
   <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../wordmark.js?v=764998777416" defer></script>
-  <script src="../guide.js?v=090cc5cdeb1b" defer></script>
+  <script src="../guide.js?v=7e8358ff5b6c" defer></script>
   <script src="../compare.js?v=64424fb0ae72" defer></script>
   <script src="../find.js?v=07f31c7072a2" defer></script>
   <link rel="stylesheet" href="../manual.css?v=thanks1">
@@ -70,7 +70,7 @@
           <button type="button" class="play-take" aria-label="Play" data-play="Play" data-pause="Pause"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14"/></svg><span>Play</span></button>
         </figcaption>
         <div role="status" hidden>Could not load the preview. Try again.</div>
-        <p class="asset-credit">Stockings in the preview · <a href="https://booth.pm/en/items/6407457">487+Style Stockings — AdamEve桜 <span aria-hidden="true">↗</span></a><br>Be sure to check out these stockings! They’re excellent and work exceptionally well with Dynamic Folds.</p>
+        <p class="asset-credit">Stockings in the preview · <a href="https://booth.pm/en/items/6407457">487+Style Stockings — AdamEve桜 <span aria-hidden="true">↗</span></a><br>These stockings show how the folds change as the knee bends.</p>
       </figure>
     </div>
     <div class="layout wrap">
@@ -95,7 +95,7 @@
       <article>
         <section id="start">
           <h2><span aria-hidden="true">01</span>Your first folds</h2>
-          <p><strong>Dynamic Folds 1.0.0</strong> runs in the Windows PC version of VRChat with Unity’s Built-in Render Pipeline. Back up your avatar project first.</p>
+          <p><strong>Dynamic Folds 1.0.0</strong> is a Unity editor tool for VRChat avatars on Windows PC. It uses Unity’s Built-in Render Pipeline. Back up your avatar project first.</p>
           <ol>
             <li>In <a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a>, open an Avatars project with <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a>. Install the shader used by your clothing, <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> or <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a>. Add <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> if the avatar or outfit requires it. See the <a href="#dependencies" class="lookup">installation notes</a> for the tested versions.</li>
             <li>Let the VRChat SDK finish setting up the project. In Unity, choose <strong>Assets → Import Package → Custom Package…</strong>, open <code>dxvd_hxvrt_dynamic_folds.unitypackage</code>, import all items and wait for compilation to finish.</li>
@@ -107,7 +107,7 @@
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>Start with <strong>Standard 1K</strong>. Pause the animation with the knee bent to inspect the folds from the side and back.</span></p>
           <details class="entry" id="dependencies" data-names="What to install for 1.0.0|1.0.0 の導入に必要なもの|1.0.0 설치에 필요한 패키지|Что установить для 1.0.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
             <summary><span>What to install for 1.0.0</span></summary>
-            <p>Tested with Unity 2022.3.22f1 and VRChat SDK Base and Avatars 3.10.7. Install the shader your clothing uses. We tested lilToon 2.4.1 and Poiyomi Toon 10.0.32 with ThryEditor 2.74.4. Only mixed outfits need both. We also tested Modular Avatar 1.20.1 with NDMF 1.15.4. Dynamic Folds works through the SDK on its own. If your avatar or clothing requires these tools, install them in your package manager before importing. Third-party assets are sold or distributed separately.</p>
+            <p>Tested with Unity 2022.3.22f1 and VRChat SDK Base and Avatars 3.10.7. Install the shader your clothing uses. We tested lilToon 2.4.1 and Poiyomi Toon 10.0.32 with ThryEditor 2.74.4. Only mixed outfits need both. We also tested Modular Avatar 1.20.1 with NDMF 1.15.4. If your avatar and outfit don’t require Modular Avatar or NDMF, Dynamic Folds can use the VRChat SDK build pipeline directly. If your avatar or clothing requires these tools, install them in your package manager before importing. Third-party assets are sold or distributed separately.</p>
           </details>
         </section>
         <section id="inspector">
@@ -178,7 +178,7 @@
           </details>
           <details class="entry" id="slots" data-names="Materials|マテリアル|머티리얼|Материалы" data-terms="slots слоты материал">
             <summary><span>Materials</span></summary>
-            <p>In advanced settings, keep fabric slots checked and clear metal parts. Leave at least one slot selected. Generate again to preview newly included slots. If a buckle shares a slot with fabric, mask the buckle.</p>
+            <p>In Advanced Fold Settings, select the fabric slots and deselect the slots used for metal parts. Leave at least one slot selected. Generate again to preview newly included slots. If a buckle shares a slot with fabric, mask the buckle.</p>
           </details>
           <details class="entry" id="replacement" data-names="Replacing a material or shader|マテリアルやシェーダーの差し替え|머티리얼 또는 셰이더 교체|Замена материала или шейдера" data-terms="material replacement material swap change shader смена материала замена материала マテリアル 変更 差し替え 머티리얼 교체 셰이더 변경 Materials マテリアル 머티리얼 Материалы Generate Normals ノーマルマップを生成 노멀 맵 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>Replacing a material or shader</span></summary>
@@ -205,7 +205,7 @@
           </details>
           <details class="entry" id="fold-strength" data-names="Fold strength|シワの強さ|주름 강도|Сила складок" data-terms="глубина интенсивность сила складок depth">
             <summary><span>Fold strength</span><code>0.2–1.9</code></summary>
-            <p>Controls depth at a bend while preserving the silhouette. Start at 1.1. Try 0.7 for harsh bands on shiny fabric or 1.3 for faint relief. For folds visible at rest, inspect the original normal map first.</p>
+            <p>Controls depth at a bend while preserving the silhouette. Start at 1.1. If shiny fabric shows harsh bands, lower the value to 0.7. If the folds are too subtle, raise it to 1.3. For folds visible at rest, inspect the original normal map first.</p>
           </details>
           <details class="entry" id="coverage" data-names="Fold area size|シワの範囲|주름 영역 크기|Размер области складок" data-terms="シワ範囲サイズ coverage ширина зоны охват радиус область Fold scale シワの幅 주름 폭 Ширина складок">
             <summary><span>Fold area size</span><code>0.65–1.55</code></summary>
@@ -296,7 +296,7 @@
           </details>
           <details class="entry" id="enable-areas" data-names="Enable areas across the patch|コンポーネント全体の部位選択|컴포넌트 전체 부위 선택|Включение зон для всего компонента" data-terms="all clear apply cancel refresh выбрать все отключить зоны All すべて 전체 선택 Все Clear 全解除 전체 해제 Снять все Apply 適用 적용 Применить Refresh 再読み込み 새로고침 Обновить Cancel キャンセル 취소 Отмена">
             <summary><span>Enable areas across the patch</span></summary>
-            <p><strong>All</strong> selects every available area. <strong>Clear</strong> followed by <strong>Apply</strong> turns them all off. If the pose or component changed, <strong>Refresh</strong> reloads the avatar and discards unapplied selections. <strong>Cancel</strong> closes the window without applying this selection.</p>
+            <p>To select all available areas in the current list, click <strong>All</strong>. To disable them, click <strong>Clear</strong>, then <strong>Apply</strong>. If the pose or component changed, <strong>Refresh</strong> reloads the avatar and discards unapplied selections. <strong>Cancel</strong> closes the window without applying this selection.</p>
           </details>
           <details class="entry" id="area-settings" data-names="Save for Current Area|現在の領域に保存|현재 영역에 저장|Сохранить для текущей зоны" data-terms="local override area settings symmetry L R зеркально симметрия слева справа настройка зоны Area settings 領域の設定 영역 설정 Настройки зон Symmetry 対称 대칭 Симметрия">
             <summary><span>Save for Current Area</span></summary>
@@ -308,7 +308,7 @@
           </details>
           <details class="entry" id="reset-area" data-names="Return to mesh settings|メッシュ設定に戻す|메시 설정으로 복원|Сброс и возврат к настройкам меша" data-terms="reset to mesh settings discard draft back to enable areas сброс зоны Discard edits 変更を破棄 변경 취소 Отменить правки Use mesh settings メッシュ設定に戻す 메시 설정으로 복원 Как у меша Back to selection 領域の選択に戻る 영역 선택으로 돌아가기 К выбору зон">
             <summary><span>Return to mesh settings</span></summary>
-            <p><strong>Discard edits</strong> discards pending edits for this area. <strong>Use mesh settings</strong> or the area reset icon removes local overrides. Check symmetry first. Save or discard before switching meshes. <strong>Back to selection</strong> returns to the shared selection.</p>
+            <p>Click <strong>Discard edits</strong> to undo unsaved changes for this area. To remove local overrides, click <strong>Use mesh settings</strong> or the area’s reset icon. Check symmetry first. Save or discard before switching meshes. <strong>Back to selection</strong> returns to the shared selection.</p>
           </details>
         </section>
         <section id="mask">
@@ -324,7 +324,7 @@
           </details>
           <details class="entry" id="faces" data-names="Faces and UV islands|面と UV アイランド|면과 UV 아일랜드|Грани и UV-острова" data-terms="tri triangle quad island poly полигон треугольник остров заливка P T G Tri 三角面 삼각형 Треуг. Quad 四角面 사각형 Квад Island アイランド 아일랜드 Остров">
             <summary><span>Faces and UV islands</span></summary>
-            <p>T selects <strong>Tri</strong> for one triangle. P selects <strong>Quad</strong> for a pair where a partner exists. G selects <strong>Island</strong> for a whole UV island. Click to protect or Shift-click to clear. Check the wireframe before saving.</p>
+            <p>T selects <strong>Tri</strong> for one triangle. Press P to select <strong>Quad</strong>. If an adjacent triangle is available, both triangles are selected together. G selects <strong>Island</strong> for a whole UV island. Click to protect or Shift-click to clear. Check the wireframe before saving.</p>
           </details>
           <details class="entry" id="mask-display" data-names="Viewport Display|表示設定|뷰포트 표시|Отображение" data-terms="wireframe overlay context mask only symmetry Symmetry 対称 대칭 Симметрия Overlay オーバーレイ 오버레이 Наложение Mask マスク 마스크 Маска Show Fold Zones シワ範囲を表示 주름 영역 표시 Показать зоны складок Show Avatar Context アバターを表示 아바타 표시 Показать аватар Wireframe ワイヤーフレーム 와이어프레임 Сетка">
             <summary><span>Viewport Display</span></summary>
@@ -369,7 +369,7 @@
             <figcaption><span class="cross"></span>Folds on a sleeve as the elbow bends</figcaption>
           </figure>
           <ol>
-            <li>Press <strong>Play Test</strong>. In the <strong>Scene</strong> view, select a joint dot and use <strong>Rotate</strong> to bend the leg. Toggle <strong>Show folds</strong> while holding the same pose to compare the result.</li>
+            <li>Press <strong>Play Test</strong>. In the <strong>Scene</strong> view, select the elbow marker for a sleeve or the knee marker for stockings. Use <strong>Rotate</strong> to bend the joint. Toggle <strong>Show folds</strong> while holding the same pose to compare the result.</li>
             <li>Click <strong>Reset pose</strong> to return to the starting pose, then <strong>Stop</strong> to exit. If you adjusted the settings or garment fit, generate normals again in the neutral pose.</li>
             <li>Keep the Dynamic Folds component enabled and check the avatar with <strong>Build &amp; Test</strong> in the VRChat SDK. During the build, the SDK or NDMF applies the result to a copy of the avatar. There is no need to assign the files in <code>Generated</code> manually.</li>
           </ol>
@@ -401,7 +401,7 @@
           </details>
           <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
             <summary><span>Compact textures for Android / Quest</span></summary>
-            <p>This texture import override limits new Android maps to 512 pixels with ASTC 6×6. PC keeps BC5. It changes texture import only. Version 1.0.0 was tested for Windows PC. Standalone Quest and mobile shaders are unverified.</p>
+            <p>This texture import override limits new Android maps to 512 pixels with ASTC 6×6. PC keeps BC5. This setting only affects texture import. Version 1.0.0 is for VRChat on Windows PC. Android and standalone Quest are unsupported.</p>
           </details>
           <h3 id="maintenance-group-2" data-names="">Project files</h3>
           <details class="entry" id="generated" data-names="Generated|出力先|결과 폴더|Результаты" data-terms="generated originals папка файлы">
@@ -427,7 +427,7 @@
           </details>
           <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
             <summary><span>Preview Report</span></summary>
-            <p>Open the gear menu and select <strong>Preview Report</strong>. Choose <strong>Environment only</strong> for project details or select the affected Garment Patch for a clothing issue. Reproduce the problem, click <strong>Refresh preview</strong>, review the text and choose <strong>Save JSON locally</strong>. The JSON file stays local. Review it before sharing with support.</p>
+            <p>Open the gear menu and select <strong>Preview Report</strong>. Choose <strong>Environment only</strong> for project details or select the affected Garment Patch for a clothing issue. Reproduce the problem, click <strong>Refresh preview</strong>, review the text and choose <strong>Save JSON locally</strong>. The JSON file stays local. Review it before sharing with support. <a href="../compatibility/en/#report"><u>How to report a problem ↗</u></a></p>
           </details>
         </section>
         <section id="help">
@@ -446,10 +446,10 @@
           </details>
           <details id="faq-4">
             <summary>Diagnostic report</summary>
-            <p>Click the gear beside ⓘ and select <a class="lookup" href="#diagnostics"><strong>Preview Report</strong></a>. Check the contents, then press <strong>Save JSON locally</strong>. The report stays on your computer until you choose to share it.</p>
+            <p>Click the gear beside ⓘ and select <a class="lookup" href="#diagnostics"><strong>Preview Report</strong></a>. Check the contents, then press <strong>Save JSON locally</strong>. The report stays on your computer until you choose to share it. <a href="../compatibility/en/#report"><u>How to report a problem ↗</u></a></p>
           </details>
           <details id="faq-5">
-            <summary>I replaced a material</summary>
+            <summary>Folds disappeared after I replaced a material</summary>
             <p>Save the new material in the original renderer’s slot. Keep the existing row and press <strong>Generate Normals</strong> in a neutral pose. A different shader or <strong>Animate Existing Folds</strong> may show the original garment without folds until you regenerate. See <a href="#replacement" class="lookup">material replacement</a>.</p>
           </details>
           <details id="faq-6" data-names="lilToon shader errors during a build|ビルド時に lilToon のシェーダーエラーが出る|빌드할 때 lilToon 셰이더 오류가 뜨는 경우|Ошибка шейдера lilToon при сборке" data-terms="CBUFFER_START lil_common_input_opt.hlsl build asset version error liltoon shader">

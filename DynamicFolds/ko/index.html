@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="../assets/heart.png">
   <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../wordmark.js?v=764998777416" defer></script>
-  <script src="../guide.js?v=090cc5cdeb1b" defer></script>
+  <script src="../guide.js?v=7e8358ff5b6c" defer></script>
   <script src="../compare.js?v=64424fb0ae72" defer></script>
   <script src="../find.js?v=07f31c7072a2" defer></script>
   <link rel="stylesheet" href="../manual.css?v=thanks1">
@@ -70,7 +70,7 @@
           <button type="button" class="play-take" aria-label="재생" data-play="재생" data-pause="일시 정지"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14"/></svg><span>재생</span></button>
         </figcaption>
         <div role="status" hidden>미리보기를 불러올 수 없습니다. 다시 시도해 주세요.</div>
-        <p class="asset-credit">시연에 사용한 스타킹 · <a href="https://booth.pm/en/items/6407457">487+Style Stockings — AdamEve桜 <span aria-hidden="true">↗</span></a><br>이 에셋을 꼭 확인해 보세요! Dynamic Folds와의 호환성이 뛰어나고 완성도도 정말 높아요.</p>
+        <p class="asset-credit">시연에 사용한 스타킹 · <a href="https://booth.pm/en/items/6407457">487+Style Stockings — AdamEve桜 <span aria-hidden="true">↗</span></a><br>이 스타킹을 착용한 예시에서 무릎을 굽힐 때 주름이 어떻게 달라지는지 확인할 수 있습니다.</p>
       </figure>
     </div>
     <div class="layout wrap">
@@ -107,7 +107,7 @@
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>처음에는 <strong>표준 1K</strong>로 시작하세요. 무릎을 굽힌 상태에서 애니메이션을 일시 정지하고 옆과 뒤에서 주름을 살펴보세요.</span></p>
           <details class="entry" id="dependencies" data-names="What to install for 1.0.0|1.0.0 の導入に必要なもの|1.0.0 설치에 필요한 패키지|Что установить для 1.0.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
             <summary><span>1.0.0 설치에 필요한 패키지</span></summary>
-            <p>Unity 2022.3.22f1과 VRChat SDK Base 및 Avatars 3.10.7에서 테스트했습니다. 의상에 맞는 셰이더를 설치하세요. 테스트에 사용한 버전은 lilToon 2.4.1과 Poiyomi Toon 10.0.32(ThryEditor 2.74.4)입니다. 두 셰이더를 모두 쓰는 경우에만 둘 다 설치하면 됩니다. Modular Avatar 1.20.1 및 NDMF 1.15.4와의 연동도 확인했습니다. Dynamic Folds는 SDK만으로도 빌드할 수 있습니다. 아바타나 의상에 이 도구들이 필요하면 패키지 관리자에서 먼저 설치하세요. 외부 에셋은 포함되어 있지 않습니다.</p>
+            <p>Unity 2022.3.22f1과 VRChat SDK Base 및 Avatars 3.10.7에서 테스트했습니다. 의상에 맞는 셰이더를 설치하세요. 테스트에 사용한 버전은 lilToon 2.4.1과 Poiyomi Toon 10.0.32(ThryEditor 2.74.4)입니다. 두 셰이더를 모두 쓰는 경우에만 둘 다 설치하면 됩니다. Modular Avatar 1.20.1 및 NDMF 1.15.4와의 연동도 확인했습니다. 아바타나 의상에 Modular Avatar 또는 NDMF가 필요하지 않다면 VRChat SDK를 통해 바로 빌드할 수 있습니다. 아바타나 의상에 이 도구들이 필요하면 패키지 관리자에서 먼저 설치하세요. 외부 에셋은 포함되어 있지 않습니다.</p>
           </details>
         </section>
         <section id="inspector">
@@ -126,7 +126,7 @@
           </details>
           <details class="entry" id="camera" data-names="Camera and bend preview|カメラと曲げ動作|카메라와 굽힘 동작|Камера и анимация" data-terms="orbit pan zoom камера приближение вращение">
             <summary><span>카메라와 굽힘 동작</span></summary>
-            <p>생성 후 메시를 선택하고 ‹ ›로 부위를 바꿔 굽힌 순간에 일시 정지하세요. 왼쪽이나 오른쪽 드래그로 회전하고, 가운데 버튼이나 Shift + 왼쪽 드래그로 이동합니다. 휠이나 Alt + 오른쪽 드래그로 확대합니다. 초기화하면 현재 부위의 시점으로 돌아옵니다. 창을 확장해 자세히 확인하세요.</p>
+            <p>생성 후 메시를 선택하고 ‹ ›로 부위를 바꿔 굽힌 순간에 일시 정지하세요. 왼쪽이나 오른쪽 드래그로 회전하고, 가운데 버튼이나 Shift + 왼쪽 드래그로 이동합니다. 마우스 휠을 돌리거나 Alt 키를 누른 채 마우스 오른쪽 버튼으로 드래그해 확대하거나 축소합니다. 초기화하면 현재 부위의 시점으로 돌아옵니다. 창을 확장해 자세히 확인하세요.</p>
           </details>
           <details class="entry" id="compression" data-names="Compression map|圧縮マップ|압축 맵|Карта сжатия" data-terms="heat map compression сжатие карта напряжения">
             <summary><span>압축 맵</span></summary>
@@ -160,7 +160,7 @@
             <li><a class="lookup" href="#sliders-group-4"><strong>원단 변형에 따른 명암</strong></a> 옵션을 켜면 원단이 늘어나거나 모인 부분의 밝기가 달라집니다. 투명한 머티리얼은 불투명도도 바뀌므로 같은 조명에서 비교하세요.</li>
           </ul>
           <figure class="tester" id="strength-preview" hidden>
-            <figcaption>플레이 테스트 조작해 보기</figcaption>
+            <figcaption>주름 강도 조절해 보기</figcaption>
             <div class="workbench">
               <div class="sample" role="img" aria-label="무릎" data-src="../assets/strength.webp?v=fc391fe7498a"></div>
               <div class="controls">
@@ -186,7 +186,7 @@
           </details>
           <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
             <summary><span>원단 반응</span></summary>
-            <p>고급 설정에서 보고서를 열면 선택한 슬롯의 반응 정점 수와 비율, 몸통 정점 수, 반응 중앙값 순으로 표시됩니다. 반응이 없는 슬롯은 가중치, 마스크, 활성 부위를 확인하세요. 자동 맞춤 후 ΔRGB는 미리보기에서 변화가 보이는 정도입니다. <strong>렌더링 불가, 형상만 사용</strong> 표시가 보인다면 형태만 분석한 것입니다.</p>
+            <p>고급 설정에서 보고서를 열면 선택한 슬롯의 반응 정점 수와 비율, 몸통 정점 수, 반응 중앙값 순으로 표시됩니다. 반응이 없는 슬롯은 본 웨이트, 마스크, 활성화된 부위를 확인하세요. 자동 맞춤 후 ΔRGB는 미리보기에서 변화가 보이는 정도입니다. <strong>렌더링 불가, 형상만 사용</strong> 표시가 보인다면 형태만 분석한 것입니다.</p>
           </details>
         </section>
         <section id="sliders">
@@ -209,7 +209,7 @@
           </details>
           <details class="entry" id="coverage" data-names="Fold area size|シワの範囲|주름 영역 크기|Размер области складок" data-terms="シワ範囲サイズ coverage ширина зоны охват радиус область Fold scale シワの幅 주름 폭 Ширина складок">
             <summary><span>주름 영역 크기</span><code>0.65–1.55</code></summary>
-            <p>관절에서 주름이 퍼지는 범위입니다. 1.0에서 경계를 보고 스타킹 끝까지 닿으면 0.8, 더 넓히려면 1.2를 시험하세요. 하나의 주름 폭은 <strong>주름 폭</strong> 값으로 조절합니다.</p>
+            <p>관절에서 주름이 퍼지는 범위입니다. 1.0에서 경계를 보고 스타킹 끝까지 닿으면 0.8, 더 넓히려면 1.2를 시험하세요. 각 주름의 너비는 ‘<strong>주름 폭</strong>’ 슬라이더로 조절합니다.</p>
           </details>
           <h3 id="sliders-group-2" data-names="Advanced Fold Settings|シワの詳細設定|고급 주름 설정|Расширенные настройки складок"><strong>고급 주름 설정</strong></h3>
           <p>생성 모드에서는 네 설정 모두 1.0이 기준입니다.</p>
@@ -265,7 +265,7 @@
           </details>
           <details class="entry" id="hardness" data-names="Hardness|硬さ|경도|Жёсткость" data-terms="brush hardness жесткость края кисти">
             <summary><span>경도</span><code>0–100%</code></summary>
-            <p>브러시 경계의 부드러움을 정합니다. 초기값은 45%입니다. 낮으면 부드럽고 100%에서는 선명합니다. 면 하나만 고르려면 Tri를 사용하세요.</p>
+            <p>브러시 경계의 부드러움을 정합니다. 초기값은 45%입니다. 낮으면 부드럽고 100%에서는 선명합니다. 삼각형 면 하나만 선택하려면 T 키를 눌러 ‘삼각형’ 도구를 사용하세요.</p>
           </details>
           <details class="entry" id="overlay-opacity" data-names="Overlay Opacity|オーバーレイの不透明度|오버레이 불투명도|Непрозрачность" data-terms="mask overlay видимость наложения непрозрачность наложения">
             <summary><span>오버레이 불투명도 <small>· 표시</small></span><code>10–100%</code></summary>
@@ -290,7 +290,7 @@
           </figure>
           <details class="entry" id="zone-list" data-names="Edit Fold Area|シワ領域を編集|주름 영역 편집|Области складок" data-terms="зоны области живот колени локти плечи лодыжки запястья бедра бока голеностоп туловище upper torso left right hips knees elbows ankles abdomen Edit Fold Area シワ領域を編集 주름 영역 편집 Области складок Knee L 左膝 왼쪽 무릎 Колено Л Knee R 右膝 오른쪽 무릎 Колено П Ankle L 左足首 왼쪽 발목 Лодыжка Л Ankle R 右足首 오른쪽 발목 Лодыжка П Elbow L 左肘 왼쪽 팔꿈치 Локоть Л Elbow R 右肘 오른쪽 팔꿈치 Локоть П Wrist L 左手首 왼쪽 손목 Запястье Л Wrist R 右手首 오른쪽 손목 Запястье П Shoulder L 左肩 왼쪽 어깨 Плечо Л Shoulder R 右肩 오른쪽 어깨 Плечо П Hip L 左股関節 왼쪽 고관절 Бедро Л Hip R 右股関節 오른쪽 고관절 Бедро П Abdomen 腹部 복부 Живот Chest 胸部 가슴 Грудь Flank L 左わき腹 왼쪽 옆구리 Бок Л Flank R 右わき腹 오른쪽 옆구리 Бок П Back 背中 등 Спина">
             <summary><span>주름 영역 편집</span></summary>
-            <p>실루엣에서 <strong>주름 영역 편집</strong> 창을 여세요. 양쪽 무릎, 발목, 팔꿈치, 손목, 어깨, 골반, 옆구리와 복부, 상체, 등까지 17개입니다. 의상과 생성 데이터에 따라 사용할 수 있는 부위가 달라집니다.</p>
+            <p>실루엣에서 <strong>주름 영역 편집</strong> 창을 여세요. 양쪽 무릎, 발목, 팔꿈치, 손목, 어깨, 골반, 옆구리와 복부, 상체(가슴 부위), 등까지 17개입니다. 의상과 생성 데이터에 따라 사용할 수 있는 부위가 달라집니다.</p>
             <p>목록에서 메시를 선택하면 실루엣과 <strong>주름 영역 편집</strong> 창에 해당 메시에서 사용할 수 있는 부위만 표시됩니다. 꺼 둔 부위는 이 창에서 다시 켤 수 있습니다. 선택한 행을 다시 클릭하면 모든 메시의 부위가 표시됩니다. <strong>전체 선택</strong>과 <strong>전체 해제</strong>는 현재 목록에 있는 부위에만 적용됩니다. 여러 메시가 같은 부위를 공유하면 해당 부위가 모든 메시에서 함께 켜지거나 꺼집니다.</p>
             <p>아바타에서 원하는 부위를 클릭하세요. 선택 가능한 부위에 테두리가 보이지 않으면 관절 근처의 동그란 표시를 클릭하거나 왼쪽 위의 <strong>선택됨</strong> 메뉴를 열어 목록에서 부위 이름을 선택하세요. 다시 클릭하면 선택이 해제됩니다. <strong>적용</strong>을 눌러 선택한 내용을 저장하세요.</p>
           </details>
@@ -328,15 +328,15 @@
           </details>
           <details class="entry" id="mask-display" data-names="Viewport Display|表示設定|뷰포트 표시|Отображение" data-terms="wireframe overlay context mask only symmetry Symmetry 対称 대칭 Симметрия Overlay オーバーレイ 오버레이 Наложение Mask マスク 마스크 Маска Show Fold Zones シワ範囲を表示 주름 영역 표시 Показать зоны складок Show Avatar Context アバターを表示 아바타 표시 Показать аватар Wireframe ワイヤーフレーム 와이어프레임 Сетка">
             <summary><span>뷰포트 표시</span></summary>
-            <p>M은 3D 획의 <strong>대칭</strong> 옵션을, C는 <strong>오버레이</strong> 모드와 <strong>마스크</strong> 모드를 전환합니다. <strong>주름 영역 표시</strong> 옵션은 반응 부위, <strong>아바타 표시</strong> 옵션은 주변 아바타, <strong>와이어프레임</strong> 옵션은 모서리를 보여 줍니다. 저장 전 양쪽을 확인하세요.</p>
+            <p>M은 3D 획의 <strong>대칭</strong> 옵션을, C는 <strong>오버레이</strong> 모드와 <strong>마스크</strong> 모드를 전환합니다. <strong>주름 영역 표시</strong> 옵션은 반응 부위, <strong>아바타 표시</strong> 옵션은 편집 중인 메시를 제외한 아바타의 나머지 부분, <strong>와이어프레임</strong> 옵션은 모서리를 보여 줍니다. 저장 전 양쪽을 확인하세요.</p>
           </details>
           <details class="entry" id="mask-actions" data-names="Mask Actions|マスク操作|마스크 작업|Операции с маской" data-terms="fill invert smooth clear mask инверсия сглаживание залить очистить маску Fill All 全保護 전체 채우기 Залить всё Clear mask マスクを消去 마스크 지우기 Очистить маску Invert 反転 반전 Инвертировать Smooth 平滑 부드럽게 Сглаж.">
             <summary><span>마스크 작업</span></summary>
-            <p><strong>전체 채우기</strong> 버튼으로 전체를 보호한 뒤 필요한 부분만 지우세요. <strong>마스크 지우기</strong> 버튼은 보호를 없애고 <strong>반전</strong> 버튼은 반전하며 <strong>부드럽게</strong> 버튼은 전체 경계를 부드럽게 합니다. Ctrl+Z는 실행 취소, Ctrl+Y는 다시 실행입니다.</p>
+            <p><strong>전체 채우기</strong> 버튼으로 전체를 보호한 뒤 필요한 부분만 지우세요. <strong>마스크 지우기</strong> 버튼은 보호를 없애고 ‘<strong>반전</strong>’ 버튼은 보호 영역과 비보호 영역을 서로 바꾸며 <strong>부드럽게</strong> 버튼은 전체 경계를 부드럽게 합니다. Ctrl+Z는 실행 취소, Ctrl+Y는 다시 실행입니다.</p>
           </details>
           <details class="entry" id="save-mask" data-names="Save &amp; Close|保存して閉じる|저장 후 닫기|Сохранить и закрыть" data-terms="ctrl s mask save сохранение маски Save 保存 저장 Сохранить Save &amp; Close 保存して閉じる 저장 후 닫기 Сохранить и закрыть">
             <summary><span>저장 후 닫기</span></summary>
-            <p><strong>저장</strong> 버튼이나 Ctrl+S로 컴포넌트에 기록하고 편집을 계속합니다. <strong>저장 후 닫기</strong> 버튼은 저장 후 닫습니다. 다시 생성하고 씬을 저장하세요. 원본 메시의 정점 구성이 바뀌면 기존 마스크를 지우고 다시 칠하세요.</p>
+            <p><strong>저장</strong> 버튼이나 Ctrl+S로 컴포넌트에 기록하고 편집을 계속합니다. 마스크를 저장하고 편집 창을 닫으려면 ‘<strong>저장 후 닫기</strong>’를 누르세요. 다시 생성하고 씬을 저장하세요. 원본 메시의 정점 구성이 바뀌면 기존 마스크를 지우고 다시 칠하세요.</p>
           </details>
         </section>
         <section id="save">
@@ -369,7 +369,7 @@
             <figcaption><span class="cross"></span>팔꿈치를 굽힐 때 생기는 소매 주름</figcaption>
           </figure>
           <ol>
-            <li><strong>플레이 테스트</strong> 버튼을 누릅니다. <strong>Scene</strong> 뷰에서 관절을 나타내는 점을 선택하고 <strong>회전</strong> 도구로 다리를 굽힙니다. 자세를 유지한 채 <strong>주름 표시</strong> 옵션을 켜고 끄며 비교합니다.</li>
+            <li><strong>플레이 테스트</strong> 버튼을 누릅니다. <strong>Scene</strong> 뷰에서 소매를 확인하려면 팔꿈치 표시를, 스타킹을 확인하려면 무릎 표시를 선택하세요. <strong>회전</strong> 도구로 관절을 굽히세요. 자세를 유지한 채 <strong>주름 표시</strong> 옵션을 켜고 끄며 비교합니다.</li>
             <li><strong>포즈 초기화</strong> 버튼을 눌러 처음 자세로 돌아간 뒤 <strong>중지</strong> 버튼으로 종료합니다. 설정이나 의상의 핏을 바꿨다면 기본 자세에서 노멀 맵을 다시 생성합니다.</li>
             <li>Dynamic Folds 컴포넌트를 켠 상태에서 VRChat SDK의 <strong>Build &amp; Test</strong>로 아바타를 확인합니다. 빌드할 때 SDK 또는 NDMF가 아바타 복사본에 결과를 적용하므로 <code>Generated</code> 폴더의 파일을 직접 할당할 필요가 없습니다.</li>
           </ol>
@@ -401,7 +401,7 @@
           </details>
           <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
             <summary><span>Android / Quest용 텍스처 경량화</span></summary>
-            <p>새로 생성한 맵의 Android 임포트 설정을 최대 512픽셀, ASTC 6×6으로 지정합니다. PC에서는 BC5를 유지합니다. 텍스처 임포트 설정만 바뀝니다. 1.0.0은 Windows PC에서 테스트했으며 Quest 단독 실행 환경과 모바일 셰이더는 검증하지 않았습니다.</p>
+            <p>새로 생성한 맵의 Android 임포트 설정을 최대 512픽셀, ASTC 6×6으로 지정합니다. PC에서는 BC5를 유지합니다. 이 옵션은 텍스처 임포트 설정만 변경합니다. 1.0.0 버전은 Windows PC용 VRChat 전용입니다. Android 및 Quest 단독 실행 환경은 지원하지 않습니다.</p>
           </details>
           <h3 id="maintenance-group-2" data-names="">프로젝트 파일</h3>
           <details class="entry" id="generated" data-names="Generated|出力先|결과 폴더|Результаты" data-terms="generated originals папка файлы">
@@ -427,7 +427,7 @@
           </details>
           <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
             <summary><span>보고서 미리보기</span></summary>
-            <p>톱니바퀴 메뉴에서 <strong>보고서 미리보기</strong> 버튼을 누릅니다. 프로젝트 정보만 필요하면 <strong>환경 정보만</strong> 옵션을 선택하세요. 의상에 문제가 있다면 해당 Garment Patch를 선택하세요. 문제를 재현하고 <strong>미리보기 새로고침</strong> 버튼을 눌러 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong> 버튼을 누릅니다. JSON 파일은 내 PC에 저장됩니다. 지원팀에 보내기 전에 내용을 확인하세요.</p>
+            <p>톱니바퀴 메뉴에서 <strong>보고서 미리보기</strong> 버튼을 누릅니다. 프로젝트 정보만 필요하면 <strong>환경 정보만</strong> 옵션을 선택하세요. 의상에 문제가 있다면 해당 Garment Patch를 선택하세요. 문제를 재현하고 <strong>미리보기 새로고침</strong> 버튼을 눌러 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong> 버튼을 누릅니다. JSON 파일은 내 PC에 저장됩니다. 지원팀에 보내기 전에 내용을 확인하세요. <a href="../compatibility/ko/#report"><u>문제 신고 방법 ↗</u></a></p>
           </details>
         </section>
         <section id="help">
@@ -446,7 +446,7 @@
           </details>
           <details id="faq-4">
             <summary>진단 보고서가 필요해요</summary>
-            <p>ⓘ 옆의 톱니바퀴를 누르고 <a class="lookup" href="#diagnostics"><strong>보고서 미리보기</strong></a> 버튼을 누릅니다. 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong> 버튼을 누릅니다. 보고서는 컴퓨터에 저장되며 자동으로 전송되지 않습니다.</p>
+            <p>ⓘ 옆의 톱니바퀴를 누르고 <a class="lookup" href="#diagnostics"><strong>보고서 미리보기</strong></a> 버튼을 누릅니다. 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong> 버튼을 누릅니다. 보고서는 컴퓨터에 저장되며 자동으로 전송되지 않습니다. <a href="../compatibility/ko/#report"><u>문제 신고 방법 ↗</u></a></p>
           </details>
           <details id="faq-5">
             <summary>머티리얼을 바꾼 뒤 주름이 사라졌어요</summary>
