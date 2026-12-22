@@ -442,6 +442,11 @@
             <summary>I replaced a material</summary>
             <p>Save the new material in the original renderer’s slot. Keep the existing row and press <strong>Generate Normals</strong> in a neutral pose. A different shader or <strong>Animate Existing Folds</strong> may show the original garment without folds until you regenerate. See <a href="#replacement" class="lookup">material replacement</a>.</p>
           </details>
+          <details id="faq-6" data-names="lilToon shader errors during a build|ビルド時に lilToon のシェーダーエラーが出る|빌드할 때 lilToon 셰이더 오류가 뜨는 경우|Ошибка шейдера lilToon при сборке" data-terms="CBUFFER_START lil_common_input_opt.hlsl build asset version error liltoon shader">
+            <summary>lilToon shader errors during a build</summary>
+            <p>If the Console mentions <code>CBUFFER_START</code> or <code>lil_common_input_opt.hlsl</code>, check the shader name and the file path in the first error. We reproduced both messages in a project with lilToon 2.4.1 and VRChat SDK 3.10.7 installed, even without Dynamic Folds.</p>
+            <p>In a copy of the scene, disable the <strong>Dynamic Folds</strong> component on the <strong>Dynamic Folds - Garment Patch</strong> object and run <strong>Build &amp; Test</strong> with the original material. Compare the result with the component enabled. If the build fails or the clothing turns pink, hold off on uploading. Save the first Console error, the shader name and the package versions for support.</p>
+          </details>
         </section>
       </article>
     </div>

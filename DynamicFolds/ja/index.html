@@ -442,6 +442,11 @@
             <summary>マテリアルを差し替えたらシワが消えた</summary>
             <p>衣装の元のスロットに新しいマテリアルを割り当てて保存します。基本姿勢に戻し、同じ行で「<strong>ノーマルマップを生成</strong>」を押してください。シェーダーを変更した場合や「<strong>既存のシワを動かす</strong>」を使う場合は、再生成するまで元の衣装だけが表示されることがあります。詳しくは <a href="#replacement" class="lookup">マテリアルの差し替え</a> をご覧ください。</p>
           </details>
+          <details id="faq-6" data-names="lilToon shader errors during a build|ビルド時に lilToon のシェーダーエラーが出る|빌드할 때 lilToon 셰이더 오류가 뜨는 경우|Ошибка шейдера lilToon при сборке" data-terms="CBUFFER_START lil_common_input_opt.hlsl build asset version error liltoon shader">
+            <summary>ビルド時に lilToon のシェーダーエラーが出る</summary>
+            <p>Console に <code>CBUFFER_START</code> や <code>lil_common_input_opt.hlsl</code> と表示されたら、最初のエラーに記載されているシェーダー名とファイルのパスを確認してください。lilToon 2.4.1 と VRChat SDK 3.10.7 の組み合わせでは、Dynamic Folds を導入していない環境でも両方のメッセージを確認しています。</p>
+            <p>シーンを複製し、複製したシーンで「<strong>Dynamic Folds - Garment Patch</strong>」を選び、「<strong>Dynamic Folds</strong>」コンポーネントを無効にします。元のマテリアルのまま <strong>Build &amp; Test</strong> を実行し、コンポーネントを有効にしたときと見比べてください。ビルドに失敗したり、衣装がピンク色になったりする場合は、アップロードを控えてください。お問い合わせの際は、Console の最初のエラー、シェーダー名、各パッケージのバージョンをお知らせください。</p>
+          </details>
         </section>
       </article>
     </div>

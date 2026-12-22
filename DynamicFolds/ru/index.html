@@ -442,6 +442,11 @@
             <summary>После замены материала исчезли складки</summary>
             <p>Назначьте и сохраните новый материал в исходном слоте одежды. Верните аватар в нейтральную позу и нажмите «<strong>Сгенерировать нормали</strong>» в той же строке. При другом шейдере или в режиме «<strong>Анимация исходных складок</strong>» до генерации может отображаться исходная одежда без складок. Подробнее в разделе <a href="#replacement" class="lookup">«Замена материала»</a>.</p>
           </details>
+          <details id="faq-6" data-names="lilToon shader errors during a build|ビルド時に lilToon のシェーダーエラーが出る|빌드할 때 lilToon 셰이더 오류가 뜨는 경우|Ошибка шейдера lilToon при сборке" data-terms="CBUFFER_START lil_common_input_opt.hlsl build asset version error liltoon shader">
+            <summary>Ошибка шейдера lilToon при сборке</summary>
+            <p>Если в Console встречается <code>CBUFFER_START</code> или <code>lil_common_input_opt.hlsl</code>, посмотрите имя шейдера и путь к файлу в первой ошибке. В проекте с lilToon 2.4.1 и VRChat SDK 3.10.7 оба сообщения воспроизводились и без Dynamic Folds.</p>
+            <p>В копии сцены выберите объект <strong>Dynamic Folds - Garment Patch</strong>. Отключите компонент <strong>Dynamic Folds</strong> и запустите <strong>Build &amp; Test</strong> с исходным материалом. Включите компонент, повторите тест и сравните результат. Если сборка прерывается или одежда стала розовой, отложите загрузку аватара. Для обращения в поддержку сохраните первую ошибку из Console, имя шейдера и версии пакетов.</p>
+          </details>
         </section>
       </article>
     </div>
