@@ -1,0 +1,7 @@
+.platform { margin-top: .9rem; font-weight: 680; }
+article :is(p, ol, ul, figure) + p { margin-top: 1.15em; }
+article p + ol { margin-top: 1.4em; }
+article code { overflow-wrap: anywhere; }
+article a:hover, .actions a:hover u { text-decoration-color: var(--accent); }
+.actions u { text-underline-offset: .24em; }
+#strength-preview { scroll-margin-block-start: 5rem; }
