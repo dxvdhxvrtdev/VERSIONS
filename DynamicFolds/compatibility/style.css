@@ -11,7 +11,11 @@
   line-height: 1.4;
 }
 .compat-link:hover { background: #ff80bd; }
-.toolbar .compat-link { margin: .5rem 1rem; font-size: .94rem; }
+.df-links { display: flex; gap: .55rem; margin: .5rem 1rem; }
+.df-links .compat-link { font-size: .94rem; white-space: nowrap; }
+.df-links .roadmap-link { color: #fff; background: transparent; box-shadow: inset 0 0 0 1px #777; }
+.df-links .roadmap-link span { color: #ff459c; }
+.df-links .roadmap-link:hover { background: #333; box-shadow: inset 0 0 0 1px #ff459c; }
 .support { max-width: 52rem; padding-block: 2rem 5rem; }
 .support nav { display: flex; flex-wrap: wrap; gap: .65rem 2rem; margin-bottom: 3rem; }
 .support nav a { text-decoration: underline; text-underline-offset: .3em; text-decoration-color: var(--accent); }
@@ -30,8 +34,12 @@
   .toolbar:has(.compat-link) .guide-label { display: none; }
   .toolbar { flex-wrap: wrap; }
 }
-@media (max-width: 63rem) {
-  .toolbar .compat-link { order: 4; width: 100%; margin: 0 0 .8rem; }
+@media (max-width: 71rem) {
+  .df-links { order: 4; width: 100%; margin: 0 0 .8rem; flex-wrap: wrap; }
+  .df-links .compat-link { flex: 1 0 auto; }
+}
+@media (max-width: 26rem) {
+  .df-links .compat-link { font-size: .875rem; gap: .35rem; padding-inline: .5rem; }
 }
 @media (max-width: 44rem) {
   .support li { grid-template-columns: 1.6rem 1fr; gap: .8rem; }
@@ -49,4 +57,11 @@
 @media (max-width: 36rem) {
   .support th, .support td { display: block; width: auto; }
   .support th { padding-bottom: 0; color: var(--muted); }
+}
+.toolbar:has(.df-links a + a) .guide-label { display: none; }
+.toolbar:has(.df-links) :is(.signature, .languages a, .find-open) { white-space: nowrap; }
+@media (min-width: 71.01rem) {
+  .toolbar:has(.df-links) .languages a { padding-inline: .62rem; }
+  .toolbar:has(.df-links) .find-open { margin-left: .6rem; }
+  .df-links .compat-link { padding-inline: .8rem; }
 }
