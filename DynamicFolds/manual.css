@@ -631,3 +631,9 @@ html:has(#finder[open]) { overflow: hidden; }
 .asset-credit a { color: var(--ink); text-decoration: underline; text-underline-offset: .2em; }
 .asset-credit a:hover { text-decoration-color: var(--accent); }
 .asset-credit span { color: var(--accent); }
+.thanks { border-top: 1px solid var(--line); padding-block: clamp(2rem,5vw,4rem); }
+.thanks h2 { margin-bottom: .8rem; }
+.thanks ul { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; list-style: none; margin-top: 1.2rem; }
+.thanks a { font-weight: 680; text-decoration: underline; text-underline-offset: .26em; text-decoration-color: var(--accent); }
+.thanks a::after { content: " ↗"; color: var(--accent); }
+.thanks a:hover { text-decoration-thickness: 2px; }
