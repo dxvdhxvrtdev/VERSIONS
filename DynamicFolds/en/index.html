@@ -8,9 +8,10 @@
   <link rel="icon" type="image/png" href="../assets/heart.png">
   <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../wordmark.js?v=764998777416" defer></script>
-  <script src="../guide.js?v=063c792ab004" defer></script>
+  <script src="../guide.js?v=090cc5cdeb1b" defer></script>
   <script src="../compare.js?v=64424fb0ae72" defer></script>
-  <link rel="stylesheet" href="../manual.css?v=0ba24e0c642e">
+  <script src="../find.js?v=07f31c7072a2" defer></script>
+  <link rel="stylesheet" href="../manual.css?v=095ba07099c0">
 </head>
 <body id="top">
   <header class="mast">
@@ -25,7 +26,7 @@
         <a href="../ja/" lang="ja" hreflang="ja">日本語</a>
         <a href="../ko/" lang="ko" hreflang="ko">한국어</a>
         <a href="../ru/" lang="ru" hreflang="ru">Русский</a>
-      </nav>
+      </nav><button type="button" class="find-open" hidden aria-label="Search" aria-haspopup="dialog" aria-controls="finder" aria-keyshortcuts="Control+k Meta+k /"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><span>Search</span><kbd aria-hidden="true">Ctrl K</kbd></button>
       <button class="theme" type="button" aria-label="Switch theme" title="Switch theme" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 2a10 10 0 0 0 0 20z"/></svg></button>
     </div>
   </header>
@@ -69,15 +70,20 @@
     <div class="layout wrap">
       <nav class="contents" aria-label="Contents">
         <div class="toc-title"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg> Contents</div>
+        <button type="button" class="find-open" hidden aria-label="Search" aria-haspopup="dialog" aria-controls="finder" aria-keyshortcuts="Control+k Meta+k /"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><span>Search</span><kbd aria-hidden="true">Ctrl K</kbd></button>
         <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="sections" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg> <span>Contents</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
         <ol id="sections">
             <li><a href="#start"><span>01</span>Your first folds<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#modes"><span>02</span>Normal map modes<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#tuning"><span>03</span>Fabric and response<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#areas"><span>04</span>Areas and masks<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#save"><span>05</span>Saving and batch generation<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#test"><span>06</span>Testing in motion<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#help"><span>07</span>Troubleshooting<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#inspector"><span>02</span>Inspector and preview<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#modes"><span>03</span>Normal map modes<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#tuning"><span>04</span>Fabric and response<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#sliders"><span>05</span>Slider reference<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#areas"><span>06</span>Areas and masks<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#mask"><span>07</span>Painting a mask<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#save"><span>08</span>Saving and batch generation<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#test"><span>09</span>Testing in motion<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#maintenance"><span>10</span>Compatibility and tools<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#help"><span>11</span>Troubleshooting<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
         </ol>
       </nav>
       <article>
@@ -87,28 +93,59 @@
             <li>Open a PC avatar project with the VRChat Avatar SDK in Unity 2022.3.22f1 (Built-in). Install the shader your garment uses, such as a compatible version of lilToon or Poiyomi. Import the entire <code>.unitypackage</code> and wait for compilation to finish.</li>
             <li>Open a regular scene and exit Play Mode and Prefab Mode. In the <strong>Project</strong> window, find this prefab. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="Copy prefab path" title="Copy prefab path" data-done="Copied" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> Drag it into the <strong>Hierarchy</strong> as a direct child of the avatar root with the Humanoid Animator. Select the new instance.</li>
             <li>Drag the stocking object with a <code>SkinnedMeshRenderer</code> from the <strong>Hierarchy</strong> into the mesh list. You can also press <strong>Pick</strong> and click the stocking in the <strong>Scene</strong> view. Press <code>Esc</code> to cancel picking.</li>
-            <li>Click the stocking row. Under <strong>Normal Map Mode</strong>, choose <strong>Original + Generated Folds</strong>. If the mesh has several materials, check only the slots you want under <strong>Materials</strong>.</li>
+            <li>Click the stocking row. Under <a class="lookup" href="#switch-mode"><strong>Normal Map Mode</strong></a>, choose <strong>Original + Generated Folds</strong>. If the mesh has several materials, check only the slots you want under <a class="lookup" href="#slots"><strong>Materials</strong></a>.</li>
             <li>Return the avatar to a neutral pose. Press <strong>Generate Normals</strong>. When a check mark appears beside the row, use the ‹ › arrows in the preview to select a knee and watch it bend. Save the scene.</li>
           </ol>
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>Start with <strong>Standard 1K</strong>. Pause the animation with the knee bent to inspect the folds from the side and back.</span></p>
         </section>
+        <section id="inspector">
+          <h2><span aria-hidden="true">02</span>Inspector and preview</h2>
+          <details class="entry" id="header" data-names="Toolbar and language|上部のボタンと言語|상단 도구와 언어|Верхняя панель и язык" data-terms=" Show setting descriptions 設定の説明を表示 설정 설명 표시 Показывать описания настроек">
+            <summary><span>Toolbar and language</span></summary>
+            <p>The language menu changes the Unity labels. The ⓘ button opens this guide in that language. The gear opens updates and diagnostics. BOOTH and X lead to the creator’s pages. Enable <strong>Show setting descriptions</strong> for hints under the controls.</p>
+          </details>
+          <details class="entry" id="picking" data-names="Pick|選択|선택|Выбрать" data-terms="eyedropper пипетка добавить одежду drag drop Pick 選択 선택 Выбрать">
+            <summary><span>Pick</span></summary>
+            <p>Drop a garment with a SkinnedMeshRenderer into the list or press <strong>Pick</strong>. Hover over the fabric in Scene view and click the highlighted mesh. Esc cancels. If a target is unavailable, check that it belongs to this avatar and is not already listed.</p>
+          </details>
+          <details class="entry" id="mesh-list" data-names="Rows, status marks and removal|行と状態表示、リストからの削除|목록과 상태 표시, 삭제|Строки, значки и удаление" data-terms=" Clear list 一覧を消去 목록 비우기 Очистить список">
+            <summary><span>Rows, status marks and removal</span></summary>
+            <p>Click a row to edit it and click again to deselect. A check mark means the result is current. An asterisk marks a pending edit. The red arrow generates just that row. × removes one entry. <strong>Clear list</strong> removes all entries after confirmation. Files in Generated stay on disk.</p>
+          </details>
+          <details class="entry" id="camera" data-names="Camera and bend preview|カメラと曲げ動作|카메라와 굽힘 동작|Камера и анимация" data-terms="orbit pan zoom камера приближение вращение">
+            <summary><span>Camera and bend preview</span></summary>
+            <p>After generation, select a mesh and use ‹ › to cycle through areas. Pause at the bend. Orbit with left or right drag, pan with middle drag or Shift + left drag, and zoom with the wheel or Alt + right drag. Reset restores the current area’s camera. Expand the preview for a closer look.</p>
+          </details>
+          <details class="entry" id="compression" data-names="Compression map|圧縮マップ|압축 맵|Карта сжатия" data-terms="heat map compression сжатие карта напряжения">
+            <summary><span>Compression map</span></summary>
+            <p>Dark areas are inactive. Cyan shows mild compression and amber shows strong compression. Bend the joint to locate the compressed side. If the target stays dark, check weights, enabled areas and masks before increasing strength. These colors only appear in the preview.</p>
+          </details>
+        </section>
         <section id="modes">
-          <h2><span aria-hidden="true">02</span>Normal map modes</h2>
+          <h2><span aria-hidden="true">03</span>Normal map modes</h2>
           <dl>
-            <dt><strong>Original + Generated Folds</strong></dt>
+            <dt id="mode-keep" data-names="Original + Generated Folds|元の法線＋生成したシワ|원본 노멀 + 생성한 주름|Исходные нормали + складки"><strong>Original + Generated Folds</strong></dt>
             <dd>Adds new folds while preserving fabric texture. Start here to keep the weave and seams visible.</dd>
-            <dt><strong>Generated Folds Only</strong></dt>
+            <dt id="mode-only" data-names="Generated Folds Only|生成したシワのみ|생성한 주름만 사용|Только новые складки"><strong>Generated Folds Only</strong></dt>
             <dd>Shows only the new folds on the generated material. Try this if the original creases overlap the new ones.</dd>
-            <dt><strong>Animate Existing Folds</strong></dt>
-            <dd>Animates folds already drawn in the source normal map. Enable the map on the original material and set its strength above zero. Set <strong>Rest strength</strong> to 0.25 for a quarter of the relief at rest and <strong>Bent strength</strong> to 1 for the original depth at full bend.</dd>
+            <dt id="mode-existing" data-names="Animate Existing Folds|既存のシワを動かす|기존 주름 애니메이션|Анимация исходных складок"><strong>Animate Existing Folds</strong></dt>
+            <dd>Animates folds already drawn in the source normal map. Enable the map on the original material and set its strength above zero. Set <a class="lookup" href="#rest-strength"><strong>Rest strength</strong></a> to 0.25 for a quarter of the relief at rest and <a class="lookup" href="#bent-strength"><strong>Bent strength</strong></a> to 1 for the original depth at full bend.</dd>
           </dl>
+          <details class="entry" id="switch-mode" data-names="Normal Map Mode|法線マップのモード|노멀 맵 모드|Режим карт нормалей" data-terms="keep folds only dynamic existing normal maps normalmap Advanced Fold Settings 詳細シワ設定 고급 주름 설정 Расширенные настройки складок">
+            <summary><span>Normal Map Mode</span></summary>
+            <p>Open <strong>Advanced Fold Settings</strong> and choose a mesh mode. If the fabric already has relief, compare all three in one pose. Animating existing normals also affects seams and weave in the active layers. Slots without an active map of nonzero strength are skipped. This mode creates no new atlas.</p>
+          </details>
+          <details class="entry" id="quality" data-names="Normal quality|法線マップ品質|노멀 품질|Качество нормалей" data-terms="resolution atlas normal quality детализация разрешение 1k 2k Standard 1K 標準 1K 표준 1K Стандарт 1K High 2K 高精細 2K 고화질 2K Высокое 2K">
+            <summary><span>Normal quality</span></summary>
+            <p>For generated folds, use <strong>Standard 1K</strong> while testing and <strong>High 2K</strong> for close-up detail. A 2K atlas contains four times as many pixels. Check the compression map if a bend does nothing. Resolution controls detail independently of the bend threshold.</p>
+          </details>
         </section>
         <section id="tuning">
-          <h2><span aria-hidden="true">03</span>Fabric and response</h2>
+          <h2><span aria-hidden="true">04</span>Fabric and response</h2>
           <ul>
-            <li>In the first two modes, <strong>Fabric type</strong> controls spacing and depth. <strong>Fold pattern</strong> determines the shape. Try <strong>Tight Knit</strong> for close-fitting stockings.</li>
-            <li>Lower <strong>Fold strength</strong> if the creases look too deep. Reduce <strong>Fold area size</strong> to keep them closer to the knee. Increase <strong>Sensitivity</strong> to make them appear earlier in the bend.</li>
-            <li><strong>Fabric stretch &amp; gather</strong> changes the brightness where fabric stretches or bunches up. It also affects opacity on transparent materials. Compare the results under the same light.</li>
+            <li>In the first two modes, <a class="lookup" href="#fabric"><strong>Fabric type</strong></a> controls spacing and depth. <a class="lookup" href="#pattern"><strong>Fold pattern</strong></a> determines the shape. Try <strong>Tight Knit</strong> for close-fitting stockings.</li>
+            <li>Lower <a class="lookup" href="#fold-strength"><strong>Fold strength</strong></a> if the creases look too deep. Reduce <a class="lookup" href="#coverage"><strong>Fold area size</strong></a> to keep them closer to the knee. Increase <a class="lookup" href="#sensitivity"><strong>Sensitivity</strong></a> to make them appear earlier in the bend.</li>
+            <li><a class="lookup" href="#sliders-group-4"><strong>Fabric stretch &amp; gather</strong></a> changes the brightness where fabric stretches or bunches up. It also affects opacity on transparent materials. Compare the results under the same light.</li>
           </ul>
           <figure class="tester" id="strength-preview" hidden>
             <figcaption>Try the Play Test controls</figcaption>
@@ -123,21 +160,169 @@
             </div>
             <p>Move the slider to change fold depth. Switch folds off to compare the same pose.</p>
           </figure>
+          <details class="entry" id="fit" data-names="Auto Fit|自動調整|자동 맞춤|Автоподбор" data-terms="autofit авто подбор автоподбор">
+            <summary><span>Auto Fit</span></summary>
+            <p>In either generated mode this estimates sensitivity, fold scale, density and softness from the fabric response, selected slots and mask. Compare a shallow bend with a deep bend. Fine-tune the values and save the settings or generate normals.</p>
+          </details>
+          <details class="entry" id="slots" data-names="Materials|マテリアル|머티리얼|Материалы" data-terms="slots слоты материал">
+            <summary><span>Materials</span></summary>
+            <p>In advanced settings, keep fabric slots checked and clear metal parts. Leave at least one slot selected. Generate again to preview newly included slots. If a buckle shares a slot with fabric, mask the buckle.</p>
+          </details>
+          <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
+            <summary><span>Fabric response</span></summary>
+            <p>Expand the report under advanced settings. It shows responsive vertices and their share of the selected slots, followed by the torso count and median response. If a slot has no response, check weights, mask and enabled areas. After Auto Fit, ΔRGB indicates how visible the change is in the preview. <strong>Geometry only, render unavailable</strong> means only the shape could be evaluated.</p>
+          </details>
+        </section>
+        <section id="sliders">
+          <h2><span aria-hidden="true">05</span>Slider reference</h2>
+          <button hidden class="expand" type="button" data-more="Expand all sliders" data-less="Collapse all sliders">Expand all sliders</button>
+          <p>Select a mesh row. Open <strong>Advanced Fold Settings</strong> for additional sliders. Type exact values beside numeric sliders. Compare one change at a time in the same pose.</p>
+          <h3 id="sliders-group-1" data-names="">Pattern and depth</h3>
+          <p>For <strong>Original + Generated Folds</strong> and <strong>Generated Folds Only</strong>.</p>
+          <details class="entry" id="fabric" data-names="Fabric type|生地タイプ|원단 종류|Тип ткани" data-terms="fabric presets thin stretch soft fabric fine stretch anime stretch тип ткани пресеты Fine 細め 섬세한 Тонкая Standard 標準 스탠다드 Стандартная Soft 柔らか 부드러운 Мягкая Stylized アニメ調 스타일라이즈 Стилизованная">
+            <summary><span>Fabric type</span><code>4 types</code></summary>
+            <p>Slide between four presets. Keep strength fixed while comparing. For broken highlights on glossy cloth, try a softer fabric.</p><dl><dt>Fine</dt><dd>Shallower folds spaced closer together.</dd><dt>Standard</dt><dd>Moderate fold spacing and depth.</dd><dt>Soft</dt><dd>Broader, deeper folds spaced farther apart.</dd><dt>Stylized</dt><dd>More pronounced relief with sharper fold edges.</dd></dl>
+          </details>
+          <details class="entry" id="pattern" data-names="Fold pattern|シワパターン|주름 패턴|Паттерн складок" data-terms="pattern tension classic tight knit kneecap гладкая чашечка наколенник рисунок узор Minimal ミニマル 미니멀 Минимальный Soft Classic ソフトクラシック 소프트 클래식 Мягкий классический Balanced バランス 밸런스 Сбалансированный Maximum マキシマム 맥시멈 Максимальный Tight Knit フィットニット 타이트 니트 Плотный трикотаж Tight Knit · Smooth Kneecap タイトニット・膝前のシワなし 타이트 니트 · 무릎 앞 주름 없음 Плотный трикотаж · гладкая чашечка">
+            <summary><span>Fold pattern</span><code>6 patterns</code></summary>
+            <p>Six positions change crease placement. The last two require positive uniform scale and at least two skin weights. Compare the front and back of the knee at about 55°.</p><dl><dt>Minimal</dt><dd>Fewer creases where fabric bunches. The front of the knee stays smooth.</dd><dt>Soft Classic</dt><dd>A main crease with softer folds that fade at the ends.</dd><dt>Balanced</dt><dd>Adds diagonal creases and subtle detail around the kneecap.</dd><dt>Maximum</dt><dd>Layers extra creases around bends for a denser pattern.</dd><dt>Tight Knit</dt><dd>Raised, staggered folds for close-fitting fabric.</dd><dt>Tight Knit · Smooth Kneecap</dt><dd>Tight Knit with a smooth kneecap. Side and rear folds are preserved.</dd></dl>
+          </details>
+          <details class="entry" id="fold-strength" data-names="Fold strength|シワの強さ|주름 강도|Сила складок" data-terms="глубина интенсивность сила складок depth">
+            <summary><span>Fold strength</span><code>0.2–1.9</code></summary>
+            <p>Controls depth at a bend while preserving the silhouette. Start at 1.1. Try 0.7 for harsh bands on shiny fabric or 1.3 for faint relief. For folds visible at rest, inspect the original normal map first.</p>
+          </details>
+          <details class="entry" id="coverage" data-names="Fold area size|シワ範囲サイズ|주름 영역 크기|Размер области складок" data-terms="coverage ширина зоны охват радиус область Fold scale シワの幅 주름 폭 Ширина складок">
+            <summary><span>Fold area size</span><code>0.65–1.55</code></summary>
+            <p>Sets how far folds extend from the joint. Check the boundary at 1.0. Try 0.8 if creases reach the stocking edge or 1.2 for a wider band. For the width of one crease use <strong>Fold scale</strong>.</p>
+          </details>
+          <h3 id="sliders-group-2" data-names="Advanced Fold Settings|詳細シワ設定|고급 주름 설정|Расширенные настройки складок"><strong>Advanced Fold Settings</strong></h3>
+          <p>For generated folds, 1.0 is neutral on all four controls.</p>
+          <details class="entry" id="sensitivity" data-names="Sensitivity|感度|감도|Чувствительность" data-terms="threshold порог угол чувствительность">
+            <summary><span>Sensitivity</span><code>0.5–2.0</code></summary>
+            <p>Higher values bring folds in earlier. Compare a slight bend with a deep one. Try 0.8 if tiny movements trigger sleeve folds, or 1.3 if they only appear at full flexion.</p>
+          </details>
+          <details class="entry" id="scale" data-names="Fold scale|シワの幅|주름 폭|Ширина складок" data-terms="размер ширина масштаб складки crease scale">
+            <summary><span>Fold scale</span><code>0.6–1.6</code></summary>
+            <p>Changes the width of each crease. Try 0.8 for fine knit or 1.2 for broad folds on a soft sleeve. If ridges merge, reduce scale or density.</p>
+          </details>
+          <details class="entry" id="density" data-names="Density|密度|밀도|Плотность" data-terms="количество частота складок crease density">
+            <summary><span>Density</span><code>0.6–1.6</code></summary>
+            <p>Controls crease spacing inside the area. Try 0.8 for a few broad arcs or 1.2 for tighter gathers. Pattern and available space determine the final count. A value of 1.2 does not specify twelve creases.</p>
+          </details>
+          <details class="entry" id="softness" data-names="Softness|柔らかさ|부드러움|Мягкость" data-terms="размытие мягкость резкость smoothing">
+            <summary><span>Softness</span><code>0.5–2.0</code></summary>
+            <p>Smooths the transition between ridge and valley. Try 1.3 for hard highlights or 0.8 if the folds look diffuse. Pause the pose and keep the light fixed.</p>
+          </details>
+          <h3 id="sliders-group-3" data-names="Animate Existing Folds|既存のシワを動かす|기존 주름 애니메이션|Анимация исходных складок"><strong>Animate Existing Folds</strong></h3>
+          <p>These values control the original relief. Pattern, mask and new atlas quality are hidden in this mode.</p>
+          <details class="entry" id="rest-strength" data-names="Rest strength|静止時の強さ|기본 강도|Сила в покое" data-terms="покой в покое базовая сила rest Bent strength 曲げ時の強さ 굽힘 강도 Сила при сгибе">
+            <summary><span>Rest strength</span><code>0–1</code></summary>
+            <p>At 0 the controlled area is smooth at rest. At 0.25 it retains a quarter of the original strength. Raise it if seams vanish. Generation caps this value at <strong>Bent strength</strong>.</p>
+          </details>
+          <details class="entry" id="bent-strength" data-names="Bent strength|曲げ時の強さ|굽힘 강도|Сила при сгибе" data-terms="сила при сгибе bend bent">
+            <summary><span>Bent strength</span><code>0.2–1.9</code></summary>
+            <p>Sets the original map’s strength at full bend. 1.0 restores its original depth and 1.1 slightly increases it. Try 0.4 at rest and 0.85 bent for a restrained effect. Equal values remove the strength transition.</p>
+          </details>
+          <h3 id="sliders-group-4" data-names="Fabric stretch &amp; gather|生地の伸縮シェーディング|원단 신축 명암|Натяжение и сборка ткани"><strong>Fabric stretch &amp; gather</strong></h3>
+          <p>Enable this group in advanced settings. Each track marks its default. Use the reset arrow to restore just one value.</p>
+          <details class="entry" id="gather" data-names="Gather darkening|縮んだ部分の暗さ|모인 부분 어둡게|Затемнение в сборках" data-terms="затемнение сборка сжатие shadows">
+            <summary><span>Gather darkening</span><code>0–5</code></summary>
+            <p>Darkens compressed cloth. Start at 1. If folds become black bands, try 0.5. At 0 the extra shading disappears while the normal detail remains.</p>
+          </details>
+          <details class="entry" id="brightening" data-names="Stretch brightening|伸びた部分の明るさ|늘어난 부분 밝게|Осветление при натяжении" data-terms="осветление яркость натяжение stretching">
+            <summary><span>Stretch brightening</span><code>0–2</code></summary>
+            <p>Brightens stretched fabric. Start at 1 and lower it if pale cloth loses detail. At 0 the added brightness is off. Legacy values above 2 persist until you edit this slider.</p>
+          </details>
+          <details class="entry" id="opacity-change" data-names="Opacity change|不透明度の変化|불투명도 변화|Изменение прозрачности" data-terms="прозрачность альфа alpha transparency">
+            <summary><span>Opacity change</span><code>0–5</code></summary>
+            <p>On transparent materials, stretched areas become clearer and gathers more opaque. Start at 1.5. Reduce it if a stocking edge disappears. At 0 the original opacity is preserved. Opaque shaders may show no difference.</p>
+          </details>
+          <h3 id="sliders-group-5" data-names="Paint mask|マスクを描く|마스크 칠하기|Маска"><strong>Paint mask</strong></h3>
+          <p>Select a mesh in a generated mode. The first three sliders belong to the brush and eraser. The fourth is a display control.</p>
+          <details class="entry" id="brush-size" data-names="Size|サイズ|크기|Размер" data-terms="brush size brackets скобки радиус размер кисти radius">
+            <summary><span>Size</span><code>1–100%</code></summary>
+            <p>Brush footprint in 3D and UV views. Starts at 11%. Go smaller for trim and larger for a wide panel. [ and ] change size by four percentage points. In 3D you can also hold Ctrl and drag horizontally with the right button.</p>
+          </details>
+          <details class="entry" id="brush-opacity" data-names="Opacity|不透明度|불투명도|Непрозрачность" data-terms="brush opacity непрозрачность кисти">
+            <summary><span>Opacity <small>· brush</small></span><code>5–100%</code></summary>
+            <p>How much protection each pass adds or removes. Starts at 95%. Try 20% to build a transition, or 100% for a rigid panel. Repeated passes accumulate.</p>
+          </details>
+          <details class="entry" id="hardness" data-names="Hardness|硬さ|경도|Жёсткость" data-terms="brush hardness жесткость края кисти">
+            <summary><span>Hardness</span><code>0–100%</code></summary>
+            <p>Sets edge falloff. Starts at 45%. Low values soften the edge. At 100% the boundary is sharp. Use Tri for a precise single face.</p>
+          </details>
+          <details class="entry" id="overlay-opacity" data-names="Overlay Opacity|オーバーレイ濃度|오버레이 투명도|Непрозрачность" data-terms="mask overlay видимость наложения непрозрачность наложения">
+            <summary><span>Overlay Opacity <small>· display</small></span><code>10–100%</code></summary>
+            <p>Visibility of the colored overlay. Starts at 78%. Lower it to see seams or raise it to find gaps. Vertex protection and generated folds stay unchanged.</p>
+          </details>
+          <h3 id="sliders-group-6" data-names="">Play Test</h3>
+          <details class="entry" id="preview-strength" data-names="Fold strength in Play Test|Play Test の Fold strength|Play Test의 Fold strength|Fold strength в Play Test" data-terms="test strength strength preview тест сила складок">
+            <summary><span>Fold strength in Play Test</span><code>0.2–1.9</code></summary>
+            <p>In the test scene this temporarily adjusts the copy and turns Show folds on. Find a value with the joint bent. After Stop, enter it on the target mesh and generate again. The interactive example on this page uses pre-rendered frames.</p>
+          </details>
         </section>
         <section id="areas">
-          <h2><span aria-hidden="true">04</span>Areas and masks</h2>
+          <h2><span aria-hidden="true">06</span>Areas and masks</h2>
           <ul>
             <li>After generation, open <strong>Edit Fold Area</strong> or <strong>Areas</strong>. Drag horizontally to rotate. Click an area to toggle it. Green areas are selected. Red, locked areas are unavailable. Click <strong>Apply</strong>. This selection applies to the whole Garment Patch.</li>
-            <li>To adjust only the knee, choose it with the preview arrows after generating folds. Change its settings and press <strong>Save for Current Area</strong>. Use <strong>L⇄R</strong> to save both sides together. Generate normals again.</li>
-            <li>To protect a rigid buckle, select the mesh in either mode that generates folds. Open <strong>Paint mask</strong> and paint over the buckle with <strong>Brush</strong> (<code>B</code>). Use <strong>Erase</strong> (<code>E</code>) to remove protection. Click <strong>Save &amp; Close</strong> and generate normals again in the Inspector.</li>
+            <li>To adjust only the knee, choose it with the preview arrows after generating folds. Change its settings and press <a class="lookup" href="#area-settings"><strong>Save for Current Area</strong></a>. Use <strong>L⇄R</strong> to save both sides together. Generate normals again.</li>
+            <li>To protect a rigid buckle, select the mesh in either mode that generates folds. Open <a class="lookup" href="#paint"><strong>Paint mask</strong></a> and paint over the buckle with <strong>Brush</strong> (<code>B</code>). Use <strong>Erase</strong> (<code>E</code>) to remove protection. Click <strong>Save &amp; Close</strong> and generate normals again in the Inspector.</li>
           </ul>
           <figure class="example">
             <img loading="lazy" decoding="async" src="../assets/area.webp" width="1300" height="617" alt="Elbow area in the Unity preview">
             <figcaption><span class="cross"></span>Elbow area in the Unity preview</figcaption>
           </figure>
+          <details class="entry" id="zone-list" data-names="Edit Fold Area|シワ領域を編集|주름 영역 편집|Области складок" data-terms="зоны области живот колени локти плечи лодыжки запястья бедра бока голеностоп туловище upper torso left right hips knees elbows ankles abdomen Edit Fold Area シワ領域を編集 주름 영역 편집 Области складок Knee L 左ひざ 왼무릎 Колено Л Knee R 右ひざ 오른무릎 Колено П Ankle L 左足首 왼발목 Лодыжка Л Ankle R 右足首 오른발목 Лодыжка П Elbow L 左ひじ 왼팔꿈치 Локоть Л Elbow R 右ひじ 오른팔꿈치 Локоть П Wrist L 左手首 왼손목 Запястье Л Wrist R 右手首 오른손목 Запястье П Shoulder L 左肩 왼어깨 Плечо Л Shoulder R 右肩 오른어깨 Плечо П Hip L 左腰 왼골반 Бедро Л Hip R 右腰 오른골반 Бедро П Abdomen 腹部 복부 Живот Chest 胸部 상체 Грудь Flank L 左わき腹 왼옆구리 Бок Л Flank R 右わき腹 오른옆구리 Бок П Back 背中 등 Спина">
+            <summary><span>Edit Fold Area</span></summary>
+            <p>Open <strong>Edit Fold Area</strong> from the silhouette. The 17 areas cover both knees, ankles, elbows, wrists, shoulders, hips and flanks, plus the abdomen, chest and back. Availability depends on the garment and generated data.</p>
+          </details>
+          <details class="entry" id="enable-areas" data-names="Enable areas across the patch|コンポーネント全体の部位選択|컴포넌트 전체 부위 선택|Включение зон для всего компонента" data-terms="all clear apply cancel refresh выбрать все отключить зоны">
+            <summary><span>Enable areas across the patch</span></summary>
+            <p>All selects every available area. Clear followed by Apply disables them all. Refresh reloads the avatar and discards unapplied choices. Use it if the pose or patch changed. Cancel closes without applying this selection.</p>
+          </details>
+          <details class="entry" id="area-settings" data-names="Save for Current Area|現在の領域に保存|현재 영역에 저장|Сохранить для текущей зоны" data-terms="local override area settings symmetry L R зеркально симметрия слева справа настройка зоны">
+            <summary><span>Save for Current Area</span></summary>
+            <p>After generation pick a preview area, or open Area Settings, choose Mesh and click an area. Edit fabric, pattern, relief or shading. L⇄R saves both sides of a pair. Save the area and generate again. Normal mode and resolution belong to the entire mesh.</p>
+          </details>
+          <details class="entry" id="area-status" data-names="Reading area status|部位の設定状態|부위 설정 상태|Состояние настроек зоны" data-terms="inherits mesh settings saved needs generate normals custom local status индивидуальные параметры Generate Normals 法線を生成 노멀 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 애니메이션 Анимация исходных складок">
+            <summary><span>Reading area status</span></summary>
+            <p>In Area Settings, Inherits mesh settings means the area follows its mesh. Custom means it has its own values. Saved · needs Generate Normals means the values are stored and you still need to run <strong>Generate Normals</strong> to update the result. Per-area relief controls are unavailable in <strong>Animate Existing Folds</strong>.</p>
+          </details>
+          <details class="entry" id="reset-area" data-names="Return to mesh settings|メッシュ設定に戻す|메시 설정으로 복원|Сброс и возврат к настройкам меша" data-terms="reset to mesh settings discard draft back to enable areas сброс зоны">
+            <summary><span>Return to mesh settings</span></summary>
+            <p>Discard Draft drops pending area edits. Reset to Mesh Settings or the area reset icon removes local overrides. Check L⇄R first. Save or discard before switching meshes. Back to Enable Areas returns to the shared selection.</p>
+          </details>
+        </section>
+        <section id="mask">
+          <h2><span aria-hidden="true">07</span>Painting a mask</h2>
+          <p>Select a mesh and open <strong>Paint mask</strong>. Red protects fabric from folds. Green allows folds and gray shows areas with no response. The painter is unavailable in <strong>Animate Existing Folds</strong>.</p>
+          <details class="entry" id="mask-view" data-names="3D and UV views|3D と UV 表示|3D와 UV 보기|Виды 3D и UV" data-terms="navigation F1 F2 F3 UV zoom">
+            <summary><span>3D and UV views</span></summary>
+            <p>F1 shows 3D, F2 shows both views and F3 shows the UV layout. Scroll to zoom and middle-drag to pan. In 3D orbit with right drag or Alt + left drag and zoom with Alt + right drag. In 2D Alt + left drag pans. F resets both views.</p>
+          </details>
+          <details class="entry" id="paint" data-names="Brush and Erase|ブラシと消す|브러시와 지우기|Кисть и Ластик" data-terms="brush erase eraser B E X Shift кисть ластик стирать Ignore Backfacing 裏面を無視 뒷면 무시 Без обратной стороны">
+            <summary><span><strong>Brush</strong> and <strong>Erase</strong></span></summary>
+            <p>B paints protection with the left button and E removes it. X switches tools. Hold Shift to reverse a stroke. Enable <strong>Ignore Backfacing</strong> to skip faces pointing away. See the slider reference for size, opacity and hardness.</p>
+          </details>
+          <details class="entry" id="faces" data-names="Faces and UV islands|面と UV アイランド|면과 UV 아일랜드|Грани и UV-острова" data-terms="tri triangle quad island poly полигон треугольник остров заливка P T G Tri 三角面 삼각 Треуг. Quad 四角面 쿼드 Квад Island 島塗り 아일랜드 Остров">
+            <summary><span>Faces and UV islands</span></summary>
+            <p>T selects <strong>Tri</strong> for one triangle. P selects <strong>Quad</strong> for a pair where a partner exists. G selects <strong>Island</strong> for a whole UV island. Click to protect or Shift-click to clear. Check the wireframe before saving.</p>
+          </details>
+          <details class="entry" id="mask-display" data-names="Viewport Display|表示設定|뷰포트 표시|Отображение" data-terms="wireframe overlay context mask only symmetry Symmetry 対称 대칭 Симметрия Overlay オーバーレイ 오버레이 Наложение Mask マスク 마스크 Маска Show Fold Zones シワ範囲を表示 주름 영역 표시 Показать зоны складок Show Avatar Context アバターを表示 아바타 표시 Показать аватар Wireframe ワイヤーフレーム 와이어프레임 Сетка">
+            <summary><span>Viewport Display</span></summary>
+            <p>M toggles <strong>Symmetry</strong> for mirrored 3D strokes. C switches between <strong>Overlay</strong> and <strong>Mask</strong>. Use <strong>Show Fold Zones</strong> for the response regions, <strong>Show Avatar Context</strong> for surrounding avatar geometry and <strong>Wireframe</strong> for edges. Check both sides before saving.</p>
+          </details>
+          <details class="entry" id="mask-actions" data-names="Mask Actions|マスク操作|마스크 작업|Операции с маской" data-terms="fill invert smooth clear mask инверсия сглаживание залить очистить маску Fill All 全保護 전체 채우기 Залить всё Clear mask マスクを消去 마스크 지우기 Очистить маску Invert 反転 반전 Инвертировать Smooth 平滑 부드럽게 Сглаж.">
+            <summary><span>Mask Actions</span></summary>
+            <p><strong>Fill All</strong> protects the entire mesh. Erase a window where folds should appear. <strong>Clear mask</strong> removes protection, <strong>Invert</strong> swaps protected and exposed areas, and <strong>Smooth</strong> softens transitions across the mask. Ctrl+Z undoes and Ctrl+Y redoes.</p>
+          </details>
+          <details class="entry" id="save-mask" data-names="Save &amp; Close|保存して閉じる|저장 후 닫기|Сохранить и закрыть" data-terms="ctrl s mask save сохранение маски Save 保存 저장 Сохранить Save &amp; Close 保存して閉じる 저장 후 닫기 Сохранить и закрыть">
+            <summary><span>Save &amp; Close</span></summary>
+            <p><strong>Save</strong> or Ctrl+S writes the mask to the component and keeps the painter open. <strong>Save &amp; Close</strong> also closes it. Regenerate and save the scene. When a replacement mesh has different vertices, clear the old mask and repaint.</p>
+          </details>
         </section>
         <section id="save">
-          <h2><span aria-hidden="true">05</span>Saving and batch generation</h2>
+          <h2><span aria-hidden="true">08</span>Saving and batch generation</h2>
           <dl>
             <dt>One mesh</dt>
             <dd>An asterisk marks pending edits. Select the row and press <strong>Generate Normals</strong>, or click its red arrow. A successful generation saves the edits. Use <strong>Save settings for current mesh</strong> to store settings without generating.</dd>
@@ -146,9 +331,21 @@
             <dt>Files</dt>
             <dd><strong>Generated</strong> opens the output folder. Clicking × on a row removes it from the list. The avatar keeps its original mesh and materials. Save your scene after making changes.</dd>
           </dl>
+          <details class="entry" id="drafts" data-names="Drafts, reset and discard|下書き、リセット、破棄|임시 변경, 초기화 및 취소|Черновик, сброс и отмена" data-terms="draft save mesh reset garment discard черновик сбросить отменить Reset garment 衣装をリセット 의상 초기화 Сброс одежды Discard draft 変更を破棄 초안 취소 Отменить правки Save settings for current mesh 選択中のメッシュに設定を保存 현재 메시 설정 저장 Сохранить настройки меша">
+            <summary><span>Drafts, reset and discard</span></summary>
+            <p><strong>Reset garment</strong> puts defaults into the draft and keeps the material selection, areas and mask. Use <strong>Discard draft</strong> to go back to the last saved values. Choose <strong>Save settings for current mesh</strong> to keep your changes without generating.</p>
+          </details>
+          <details class="entry" id="batch" data-names="Apply for all meshes|全メッシュに適用|모든 메시에 적용|Применить ко всем мешам" data-terms="batch copy profile пакетно скопировать">
+            <summary><span>Apply for all meshes</span></summary>
+            <p>The selected profile and relief replace those settings on the other meshes, including their drafts. Areas, masks and slots remain independent. Check and save any starred rows individually before generating the whole list.</p>
+          </details>
+          <details class="entry" id="generate" data-names="Generate Normals|法線を生成|노멀 생성|Сгенерировать нормали" data-terms="regenerate bake blend shapes blendshapes повторить генерацию">
+            <summary><span>Generate Normals</span></summary>
+            <p>After changing the fit, bone weights or blend shapes, return the avatar to a neutral pose. Check the fit and generate again. If a row fails, read its message, fix the cause and retry that row with the red arrow.</p>
+          </details>
         </section>
         <section id="test">
-          <h2><span aria-hidden="true">06</span>Testing in motion</h2>
+          <h2><span aria-hidden="true">09</span>Testing in motion</h2>
           <figure class="example" id="demo">
             <video width="1280" height="720" controls playsinline muted loop preload="none" poster="../assets/elbow.jpg" aria-label="Folds on a sleeve as the elbow bends" src="../assets/elbow.mp4"></video>
             <figcaption><span class="cross"></span>Folds on a sleeve as the elbow bends</figcaption>
@@ -158,24 +355,78 @@
             <li>Click <strong>Reset pose</strong> to return to the starting pose, then <strong>Stop</strong> to exit. If you adjusted the settings or garment fit, generate normals again in the neutral pose.</li>
             <li>Keep the Dynamic Folds component enabled and check the avatar with <strong>Build &amp; Test</strong> in the VRChat SDK. During the build, the SDK or NDMF applies the result to a copy of the avatar. There is no need to assign the files in <code>Generated</code> manually.</li>
           </ol>
+          <details class="entry" id="pose" data-names="Play Test|プレイテスト|플레이 테스트|Тест в Play Mode" data-terms="rotate move reset pose show folds scene view поза стоп Stop Test テスト停止 테스트 중지 Остановить тест">
+            <summary><span>Play Test</span></summary>
+            <p>Play Test opens a separate scene with a copy of the avatar. Select a joint dot in Scene view. Rotate turns the joint and Move translates it. Hold a pose and toggle Show folds. Reset pose restores all joints. Stop or <strong>Stop Test</strong> ends the session.</p>
+          </details>
+          <details class="entry" id="build" data-names="Before upload|アップロード前の確認|업로드 전 확인|Проверка перед загрузкой" data-terms="vrchat sdk ndmf upload сборка загрузка">
+            <summary><span>Before upload</span></summary>
+            <p>Play Test works even when the component is disabled. Builds skip disabled components. Enable the object and component, check the list, save the scene and run Build &amp; Test. Compare the result under world lighting with the Unity preview.</p>
+          </details>
+        </section>
+        <section id="maintenance">
+          <h2><span aria-hidden="true">10</span>Compatibility and tools</h2>
+          <details class="entry" id="requirements" data-names="Avatar, mesh and shader|アバター、メッシュ、シェーダー|아바타, 메시 및 셰이더|Аватар, меш и шейдер" data-terms="unity 2022.3.22f1 vrchat sdk pc poiyomi liltoon humanoid skinned mesh renderer bindposes shader требования шейдер">
+            <summary><span>Avatar, mesh and shader</span></summary>
+            <p>For a PC VRChat project, check the avatar’s Humanoid Animator, SkinnedMeshRenderer bones, weights, bind poses, normals and UV0. Check that the mesh is readable. Support for lilToon and Poiyomi depends on the shader variant. Check the slot named in the error message.</p>
+          </details>
+          <h3 id="maintenance-group-1" data-names="Compatibility &amp; Mesh Options|互換性・メッシュ設定|호환성 및 메시 옵션|Совместимость и настройки меша"><strong>Compatibility &amp; Mesh Options</strong></h3>
+          <details class="entry" id="overlap" data-names="Auto-fix overlapping layout|UV重なりを自動修正|겹치는 UV 자동 수정|Авто-исправление наложения UV" data-terms="overlapping UV unwrap развёртка наложение юви Auto-fix &amp; Generate 自動修正して生成 자동 수정 후 생성 Исправить и сгенерировать">
+            <summary><span>Auto-fix overlapping layout</span></summary>
+            <p>Overlapping UVs can repeat the same folds on different pieces of fabric. Enable this option and generate, or use <strong>Auto-fix &amp; Generate</strong> in the warning. A new layout is built on the copy. The source model and textures stay intact.</p>
+          </details>
+          <details class="entry" id="channels" data-names="Replace unused mesh data|未使用メッシュデータを再利用|미사용 메시 데이터 교체|Заменять неиспользуемые данные меша" data-terms="UV5 UV6 UV7 UV8 каналы channels Allow &amp; Generate 許可して生成 허용 후 생성 Разрешить и сгенерировать">
+            <summary><span>Replace unused mesh data</span></summary>
+            <p>If there is no room for fold data, check whether your shader relies on extra channels UV5–UV8. Use <strong>Allow &amp; Generate</strong> to allow reuse of unused channels on the copy. Inspect material details afterward, especially with a custom shader.</p>
+          </details>
+          <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
+            <summary><span>Compact textures for Android / Quest</span></summary>
+            <p>For newly generated maps, the Android import override caps resolution at 512 pixels with ASTC 6×6. PC keeps BC5. Check fine folds on the device and verify that the shader supports your target platform separately.</p>
+          </details>
+          <h3 id="maintenance-group-2" data-names="">Project files</h3>
+          <details class="entry" id="generated" data-names="Generated|生成済み|생성됨|Готовые" data-terms="generated originals папка файлы">
+            <summary><span>Generated</span></summary>
+            <p>Opens the output folder. Keep the files in <code>Generated</code> in place for preview and builds. If you replace a source mesh or remove a required result, check the affected row and regenerate.</p>
+          </details>
+          <details class="entry" id="clean" data-names="Clean|整理|정리|Очистить" data-terms="cleanup clean unused generated shaders мусор корзина очистка удалить папки Clean 整理 정리 Очистить Clear list 一覧を消去 목록 비우기 Очистить список">
+            <summary><span>Clean</span></summary>
+            <p>Save the scene and prefabs first. Click <strong>Clean</strong>, review the summary and confirm. This moves unused Generated folders and unused generated Poiyomi shaders to the trash. Referenced scene and prefab results and shared shaders in use are kept. <strong>Clear list</strong> only clears the mesh list.</p>
+          </details>
+          <details class="entry" id="shader-cleanup" data-names="Cleaning only Poiyomi shaders|Poiyomi シェーダーだけを整理|Poiyomi 셰이더만 정리하기|Очистка только шейдеров Poiyomi" data-terms="tools menu poiyomi shaders шейдеры меню Clean 整理 정리 Очистить">
+            <summary><span>Cleaning only Poiyomi shaders</span></summary>
+            <p><code>Tools/Dynamic Folds/Clean Unused Generated Shaders</code> checks material references in Assets and immediately deletes generated DF_Poi_ shaders with no such references. The Console reports the count. For routine cleanup use <strong>Clean</strong> in the inspector to review the count and size before confirming.</p>
+          </details>
+          <details class="entry" id="legacy" data-names="Migrating an older setup|旧バージョンからの移行|이전 버전에서 이전하기|Переход с предыдущей версии" data-terms="legacy migrate clean copy перенос старая версия Add earlier garment to the current workflow 以前の衣装を現在のワークフローに追加 이전 의상을 현재 워크플로우에 추가 Добавить предыдущую одежду в текущий рабочий процесс Make Clean Avatar Copy… クリーンなアバターコピーを作成… 클린 아바타 복사본 만들기… Создать чистую копию аватара…">
+            <summary><span>Migrating an older setup</span></summary>
+            <p>If the list is empty but the component remembers a garment, use <strong>Add earlier garment to the current workflow</strong>. If an older version assigned files directly to the avatar, use <strong>Make Clean Avatar Copy…</strong>. Check the restored bindings on the copy and regenerate before cleaning up.</p>
+          </details>
+          <h3 id="maintenance-group-3" data-names="Dynamic Folds — Updates &amp; Diagnostics|Dynamic Folds — 更新と診断|Dynamic Folds — 업데이트 및 진단|Dynamic Folds — Обновления и логи"><strong>Dynamic Folds — Updates &amp; Diagnostics</strong></h3>
+          <details class="entry" id="updates" data-names="Updates|アップデート|업데이트|Обновления" data-terms="booth update settings gear скачать обновить шестеренка Check for Updates アップデートを確認 업데이트 확인 Проверить обновления Open Booth Page Boothページを開く Booth 페이지 열기 Открыть страницу Booth Check for updates on project launch プロジェクト起動時に自動で更新を確認 프로젝트 실행 시 자동으로 업데이트 확인 Проверять обновления при открытии проекта">
+            <summary><span>Updates</span></summary>
+            <p>Open the gear menu and click <strong>Check for Updates</strong>. An available update adds a badge to the gear and shows release notes and <strong>Open Booth Page</strong> in the window. Save the project, then download and import manually. Enable <strong>Check for updates on project launch</strong> to check when the project opens. It is off by default.</p>
+          </details>
+          <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
+            <summary><span>Preview Report</span></summary>
+            <p>Open the gear menu and select <strong>Preview Report</strong>. Choose <strong>Environment only</strong> for project details or select the affected Garment Patch for a clothing issue. Reproduce the problem, click <strong>Refresh preview</strong>, review the text and choose <strong>Save JSON locally</strong>. The JSON file stays local. Review it before sharing with support.</p>
+          </details>
         </section>
         <section id="help">
-          <h2><span aria-hidden="true">07</span>Troubleshooting</h2>
-          <details>
+          <h2><span aria-hidden="true">11</span>Troubleshooting</h2>
+          <details id="faq-1">
             <summary>Missing controls</summary>
             <p>Select the Garment Patch instance in your scene. Check that it sits under an avatar with a valid Humanoid Animator. For a preview, select a mesh row and generate normals.</p>
           </details>
-          <details>
+          <details id="faq-2">
             <summary>Locked area or no visible folds</summary>
             <p>Check the material slot, mask and bone weights. The fabric needs to deform at the joint. A section that follows a single bone rigidly may show no folds. Animating existing folds requires an active normal map with visible relief.</p>
           </details>
-          <details>
+          <details id="faq-3">
             <summary>Generation error</summary>
-            <p>Read the row message and open <strong>Compatibility &amp; Mesh Options</strong>. Check the shader, mesh readability and UV0. If you see a UV overlap warning, enable <strong>Auto-fix overlapping layout</strong> for the generated copy and try again.</p>
+            <p>Read the row message and open <strong>Compatibility &amp; Mesh Options</strong>. Check the shader, mesh readability and UV0. If you see a UV overlap warning, enable <a class="lookup" href="#overlap"><strong>Auto-fix overlapping layout</strong></a> for the generated copy and try again.</p>
           </details>
-          <details>
+          <details id="faq-4">
             <summary>Diagnostic report</summary>
-            <p>Click the gear beside ⓘ and select <strong>Preview Report</strong>. Check the contents, then press <strong>Save JSON locally</strong>. The report stays on your computer until you choose to share it.</p>
+            <p>Click the gear beside ⓘ and select <a class="lookup" href="#diagnostics"><strong>Preview Report</strong></a>. Check the contents, then press <strong>Save JSON locally</strong>. The report stays on your computer until you choose to share it.</p>
           </details>
         </section>
       </article>
@@ -194,5 +445,15 @@
       <a class="back" href="#top">Back to top <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
     </div>
   </footer>
+  <dialog id="finder" aria-label="Search the guide" data-index="Contents" data-count="Results" data-empty="No matches. Try a shorter term or the name in Unity.">
+    <div class="find-bar">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+      <input type="search" autofocus id="query" aria-label="Search the guide" placeholder="Setting, tool or question" autocomplete="off" spellcheck="false" aria-controls="hits">
+      <button type="button" hidden class="clear-search" aria-label="Clear search">×</button>
+      <button type="button" class="close-search" aria-label="Close search">Close</button>
+    </div>
+    <div class="find-status" role="status"></div>
+    <div id="hits"></div>
+  </dialog>
 </body>
 </html>

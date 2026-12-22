@@ -62,7 +62,7 @@
 
   const toc = document.querySelector('.contents');
   if (!toc) return;
-  const toggle = toc.querySelector('button');
+  const toggle = toc.querySelector('.toc-toggle');
   const mobile = matchMedia('(max-width: 57rem)');
   const links = Array.from(toc.querySelectorAll('a'));
   const sections = links.map(a => document.querySelector(a.hash));
