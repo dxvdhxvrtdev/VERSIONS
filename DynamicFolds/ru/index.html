@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dynamic Folds · Инструкция</title>
-  <meta name="description" content="На примере чулок разберём, как добавить складки на сгибе колена и проверить их в движении. Эффект меняет освещение поверхности ткани. Силуэт одежды остаётся прежним.">
+  <meta name="description" content="Согните колено, наклонитесь или поднимите ногу. Dynamic Folds меняет то, как свет ложится на ткань при движении. Силуэт одежды остаётся прежним.">
   <link rel="icon" type="image/png" href="../assets/heart.png">
   <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../wordmark.js?v=764998777416" defer></script>
-  <script src="../guide.js?v=e12400db97b4" defer></script>
-  <link rel="stylesheet" href="../manual.css?v=2516fc1be05a">
+  <script src="../guide.js?v=063c792ab004" defer></script>
+  <script src="../compare.js?v=64424fb0ae72" defer></script>
+  <link rel="stylesheet" href="../manual.css?v=0ba24e0c642e">
 </head>
 <body id="top">
   <header class="mast">
@@ -33,22 +34,36 @@
       <div class="lead">
         <p class="overline"><span>Unity</span> / <span>VRChat</span></p>
         <h1><img class="wordmark" src="../assets/wordmark.png" width="933" height="160" alt="Dynamic Folds"></h1>
-        <p class="intro">На примере чулок разберём, как добавить складки на сгибе колена и проверить их в движении. Эффект меняет освещение поверхности ткани. Силуэт одежды остаётся прежним.</p>
+        <p class="intro">Согните колено, наклонитесь или поднимите ногу. Dynamic Folds меняет то, как свет ложится на ткань при движении. Силуэт одежды остаётся прежним.</p>
         <div class="actions">
           <a class="primary" href="#start">Начать настройку <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
-          <a class="watch" href="#test"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg> В движении</a>
+          <a class="watch" href="#strength-preview" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h5m4 0h7M4 16h9m4 0h3M9 6v4h4V6zM13 14v4h4v-4z"/></svg> Попробовать</a>
         </div>
       </div>
       <figure class="comparison">
         <div class="stage">
-          <img width="1600" height="900" src="../assets/off.webp" alt="Колено без складок" fetchpriority="high">
-          <img width="1600" height="900" class="with" src="../assets/on.webp" alt="Колено со складками" fetchpriority="high">
-          <span class="arc" aria-hidden="true"></span>
+          <div class="take" data-film="../assets/knee.mp4?v=8a9e5802fc74">
+            <img width="1600" height="900" src="../assets/off.webp?v=9e397c791962" alt="Колено · Без складок">
+            <img width="1600" height="900" class="with" src="../assets/on.webp?v=8670480ea220" alt="Колено · Со складками">
+          </div>
+          <div class="take" data-film="../assets/waist.mp4?v=bd763575bea5" hidden>
+            <img width="1600" height="900" data-src="../assets/waist-off.webp?v=dcf5b1196afc" alt="Талия · Без складок">
+            <img width="1600" height="900" class="with" data-src="../assets/waist-on.webp?v=cc9f46500de5" alt="Талия · Со складками">
+          </div>
+          <div class="take" data-film="../assets/hip.mp4?v=090f0c137bd1" hidden>
+            <img width="1600" height="900" data-src="../assets/hip-off.webp?v=68413c8cd139" alt="Бедро · Без складок">
+            <img width="1600" height="900" class="with" data-src="../assets/hip-on.webp?v=b038812cfb63" alt="Бедро · Со складками">
+          </div>
           <span class="tag off">OFF</span><span class="tag on">ON</span>
           <span class="divider" aria-hidden="true"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></span>
-          <input type="range" min="0" max="100" value="41" aria-label="Сравнение складок на колене" aria-describedby="hint" hidden>
+          <input type="range" min="0" max="100" value="30" aria-label="Сравнение складок" aria-describedby="hint" hidden>
         </div>
-        <figcaption id="hint"><span class="cross"></span><span class="drag-hint" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg> Потяните для сравнения</span><span class="cross"></span></figcaption>
+        <figcaption hidden>
+          <div class="zones" role="group" aria-label="Зона"><button type="button" aria-pressed="true">Колено</button><button type="button" aria-pressed="false">Талия</button><button type="button" aria-pressed="false">Бедро</button></div>
+          <span id="hint">Потяните для сравнения</span>
+          <button type="button" class="play-take" aria-label="В движении" data-play="В движении" data-pause="Пауза"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14"/></svg><span>В движении</span></button>
+        </figcaption>
+        <div role="status" hidden>Не удалось загрузить пример. Попробуйте ещё раз.</div>
       </figure>
     </div>
     <div class="layout wrap">
@@ -95,6 +110,19 @@
             <li>Если заломы слишком глубокие, уменьшите параметр «<strong>Сила складок</strong>». Если они заходят слишком далеко от колена, уменьшите «<strong>Размер области складок</strong>». Чтобы складки появлялись при меньшем сгибе, повысьте «<strong>Чувствительность</strong>».</li>
             <li>Параметр «<strong>Натяжение и сборка ткани</strong>» меняет яркость при растяжении и сжатии. У прозрачных материалов меняется и прозрачность. Оцените результат при том же освещении.</li>
           </ul>
+          <figure class="tester" id="strength-preview" hidden>
+            <figcaption>Попробуйте настройки Play Test</figcaption>
+            <div class="workbench">
+              <div class="sample" role="img" aria-label="Колено" data-src="../assets/strength.webp?v=fc391fe7498a"></div>
+              <div class="controls">
+                <div class="control-title"><span>Play Test</span><button type="button" class="reset" title="Сбросить" aria-label="Сбросить"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 4.5v5h5M4 9a8.5 8.5 0 1 1 0 6"/></svg></button></div>
+                <button type="button" class="show" role="switch" aria-checked="true">Показать складки<span></span></button>
+                <label for="strength">Сила складок<output for="strength">1.1</output></label>
+                <input id="strength" type="range" min="0.2" max="1.9" step="0.1" value="1.1">
+              </div>
+            </div>
+            <p>Измените глубину складок ползунком. Отключите складки, чтобы сравнить результат в той же позе.</p>
+          </figure>
         </section>
         <section id="areas">
           <h2><span aria-hidden="true">04</span>Области и маска</h2>

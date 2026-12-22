@@ -40,21 +40,6 @@
     try { localStorage.setItem(key, root.dataset.theme); } catch {}
   };
 
-  const stage = document.querySelector('.stage');
-  const slider = stage.querySelector('input');
-  const labels = stage.querySelectorAll('.tag');
-  slider.hidden = false;
-  document.querySelector('.drag-hint').hidden = false;
-  const compare = () => {
-    const x = slider.valueAsNumber;
-    stage.style.setProperty('--split', x + '%');
-    slider.setAttribute('aria-valuetext', x + '% OFF / ' + (100 - x) + '% ON');
-    labels[0].hidden = x < 18;
-    labels[1].hidden = x > 82;
-  };
-  slider.addEventListener('input', compare);
-  compare();
-
   const store = document.querySelector('.store');
   const brandClip = store.querySelector('video');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -143,9 +128,6 @@
   }
 
   const clip = document.querySelector('#demo video');
-  document.querySelector('.watch').onclick = () => {
-    clip.play().catch(() => { /* Leave the native play button available. */ });
-  };
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) clip.pause();

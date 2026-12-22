@@ -8,8 +8,9 @@
   <link rel="icon" type="image/png" href="./assets/heart.png">
   <link rel="preload" href="./assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="./wordmark.js?v=764998777416" defer></script>
-  <script src="./guide.js?v=e12400db97b4" defer></script>
-  <link rel="stylesheet" href="./manual.css?v=2516fc1be05a">
+  <script src="./guide.js?v=063c792ab004" defer></script>
+  <script src="./compare.js?v=64424fb0ae72" defer></script>
+  <link rel="stylesheet" href="./manual.css?v=0ba24e0c642e">
 </head>
 <body id="top">
   <header class="mast">
@@ -35,14 +36,28 @@
     </div>
     <figure class="comparison">
         <div class="stage">
-          <img width="1600" height="900" src="./assets/off.webp" alt="Knee without folds" fetchpriority="high">
-          <img width="1600" height="900" class="with" src="./assets/on.webp" alt="Knee with folds" fetchpriority="high">
-          <span class="arc" aria-hidden="true"></span>
+          <div class="take" data-film="./assets/knee.mp4?v=8a9e5802fc74">
+            <img width="1600" height="900" src="./assets/off.webp?v=9e397c791962" alt="Knee · Without folds">
+            <img width="1600" height="900" class="with" src="./assets/on.webp?v=8670480ea220" alt="Knee · With folds">
+          </div>
+          <div class="take" data-film="./assets/waist.mp4?v=bd763575bea5" hidden>
+            <img width="1600" height="900" data-src="./assets/waist-off.webp?v=dcf5b1196afc" alt="Waist · Without folds">
+            <img width="1600" height="900" class="with" data-src="./assets/waist-on.webp?v=cc9f46500de5" alt="Waist · With folds">
+          </div>
+          <div class="take" data-film="./assets/hip.mp4?v=090f0c137bd1" hidden>
+            <img width="1600" height="900" data-src="./assets/hip-off.webp?v=68413c8cd139" alt="Hip · Without folds">
+            <img width="1600" height="900" class="with" data-src="./assets/hip-on.webp?v=b038812cfb63" alt="Hip · With folds">
+          </div>
           <span class="tag off">OFF</span><span class="tag on">ON</span>
           <span class="divider" aria-hidden="true"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></span>
-          <input type="range" min="0" max="100" value="41" aria-label="Compare knee folds" aria-describedby="hint" hidden>
+          <input type="range" min="0" max="100" value="30" aria-label="Compare folds" aria-describedby="hint" hidden>
         </div>
-        <figcaption id="hint"><span class="cross"></span><span class="drag-hint" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg> Drag to compare</span><span class="cross"></span></figcaption>
+        <figcaption hidden>
+          <div class="zones" role="group" aria-label="Area"><button type="button" aria-pressed="true">Knee</button><button type="button" aria-pressed="false">Waist</button><button type="button" aria-pressed="false">Hip</button></div>
+          <span id="hint">Drag to compare</span>
+          <button type="button" class="play-take" aria-label="Play" data-play="Play" data-pause="Pause"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14"/></svg><span>Play</span></button>
+        </figcaption>
+        <div role="status" hidden>Could not load the preview. Try again.</div>
       </figure>
   </main>
   <footer>

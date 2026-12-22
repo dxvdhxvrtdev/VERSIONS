@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dynamic Folds · 使い方ガイド</title>
-  <meta name="description" content="ストッキングを例に、ひざを曲げたときにシワが現れるように設定し、動きを確認します。Dynamic Folds は光の当たり方で布の凹凸を表現するため、衣装のシルエットは変わりません。">
+  <meta name="description" content="ひざを曲げたり、前かがみになったり、脚を上げたりしてみましょう。Dynamic Folds は動きに合わせて布への光の当たり方を変え、衣装のシルエットを保ったままシワを表現します。">
   <link rel="icon" type="image/png" href="../assets/heart.png">
   <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../wordmark.js?v=764998777416" defer></script>
-  <script src="../guide.js?v=e12400db97b4" defer></script>
-  <link rel="stylesheet" href="../manual.css?v=2516fc1be05a">
+  <script src="../guide.js?v=063c792ab004" defer></script>
+  <script src="../compare.js?v=64424fb0ae72" defer></script>
+  <link rel="stylesheet" href="../manual.css?v=0ba24e0c642e">
 </head>
 <body id="top">
   <header class="mast">
@@ -33,22 +34,36 @@
       <div class="lead">
         <p class="overline"><span>Unity</span> / <span>VRChat</span></p>
         <h1><img class="wordmark" src="../assets/wordmark.png" width="933" height="160" alt="Dynamic Folds"></h1>
-        <p class="intro">ストッキングを例に、ひざを曲げたときにシワが現れるように設定し、動きを確認します。Dynamic Folds は光の当たり方で布の凹凸を表現するため、衣装のシルエットは変わりません。</p>
+        <p class="intro">ひざを曲げたり、前かがみになったり、脚を上げたりしてみましょう。Dynamic Folds は動きに合わせて布への光の当たり方を変え、衣装のシルエットを保ったままシワを表現します。</p>
         <div class="actions">
           <a class="primary" href="#start">設定を始める <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
-          <a class="watch" href="#test"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg> 動きを見る</a>
+          <a class="watch" href="#strength-preview" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h5m4 0h7M4 16h9m4 0h3M9 6v4h4V6zM13 14v4h4v-4z"/></svg> 試してみる</a>
         </div>
       </div>
       <figure class="comparison">
         <div class="stage">
-          <img width="1600" height="900" src="../assets/off.webp" alt="シワなしのひざ" fetchpriority="high">
-          <img width="1600" height="900" class="with" src="../assets/on.webp" alt="シワありのひざ" fetchpriority="high">
-          <span class="arc" aria-hidden="true"></span>
+          <div class="take" data-film="../assets/knee.mp4?v=8a9e5802fc74">
+            <img width="1600" height="900" src="../assets/off.webp?v=9e397c791962" alt="ひざ · シワなし">
+            <img width="1600" height="900" class="with" src="../assets/on.webp?v=8670480ea220" alt="ひざ · シワあり">
+          </div>
+          <div class="take" data-film="../assets/waist.mp4?v=bd763575bea5" hidden>
+            <img width="1600" height="900" data-src="../assets/waist-off.webp?v=dcf5b1196afc" alt="ウエスト · シワなし">
+            <img width="1600" height="900" class="with" data-src="../assets/waist-on.webp?v=cc9f46500de5" alt="ウエスト · シワあり">
+          </div>
+          <div class="take" data-film="../assets/hip.mp4?v=090f0c137bd1" hidden>
+            <img width="1600" height="900" data-src="../assets/hip-off.webp?v=68413c8cd139" alt="股関節 · シワなし">
+            <img width="1600" height="900" class="with" data-src="../assets/hip-on.webp?v=b038812cfb63" alt="股関節 · シワあり">
+          </div>
           <span class="tag off">OFF</span><span class="tag on">ON</span>
           <span class="divider" aria-hidden="true"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></span>
-          <input type="range" min="0" max="100" value="41" aria-label="ひざのシワを比較" aria-describedby="hint" hidden>
+          <input type="range" min="0" max="100" value="30" aria-label="シワを比較" aria-describedby="hint" hidden>
         </div>
-        <figcaption id="hint"><span class="cross"></span><span class="drag-hint" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg> ドラッグして比較</span><span class="cross"></span></figcaption>
+        <figcaption hidden>
+          <div class="zones" role="group" aria-label="部位"><button type="button" aria-pressed="true">ひざ</button><button type="button" aria-pressed="false">ウエスト</button><button type="button" aria-pressed="false">股関節</button></div>
+          <span id="hint">ドラッグして比較</span>
+          <button type="button" class="play-take" aria-label="再生" data-play="再生" data-pause="一時停止"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14"/></svg><span>再生</span></button>
+        </figcaption>
+        <div role="status" hidden>プレビューを読み込めません。もう一度お試しください。</div>
       </figure>
     </div>
     <div class="layout wrap">
@@ -95,6 +110,19 @@
             <li>シワが深すぎる場合は「<strong>シワの強さ</strong>」を下げます。ひざの近くに絞りたい場合は「<strong>シワ範囲サイズ</strong>」を小さくします。少し曲げただけでシワを出したい場合は「<strong>感度</strong>」を上げます。</li>
             <li>「<strong>生地の伸縮シェーディング</strong>」を有効にすると、生地が伸びたり寄ったりした部分の明るさが変わります。透明なマテリアルでは不透明度も変わるので、同じ照明で比較してください。</li>
           </ul>
+          <figure class="tester" id="strength-preview" hidden>
+            <figcaption>Play Test の操作を試す</figcaption>
+            <div class="workbench">
+              <div class="sample" role="img" aria-label="ひざ" data-src="../assets/strength.webp?v=fc391fe7498a"></div>
+              <div class="controls">
+                <div class="control-title"><span>Play Test</span><button type="button" class="reset" title="リセット" aria-label="リセット"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 4.5v5h5M4 9a8.5 8.5 0 1 1 0 6"/></svg></button></div>
+                <button type="button" class="show" role="switch" aria-checked="true">シワを表示<span></span></button>
+                <label for="strength">シワの強さ<output for="strength">1.1</output></label>
+                <input id="strength" type="range" min="0.2" max="1.9" step="0.1" value="1.1">
+              </div>
+            </div>
+            <p>スライダーでシワの深さを調整し、表示をオフにして同じポーズで見比べてください。</p>
+          </figure>
         </section>
         <section id="areas">
           <h2><span aria-hidden="true">04</span>領域とマスク</h2>
