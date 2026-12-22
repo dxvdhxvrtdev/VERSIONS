@@ -376,9 +376,11 @@
         </section>
         <section id="maintenance">
           <h2><span aria-hidden="true">10</span>互換性とツール</h2>
-          <details class="entry" id="requirements" data-names="Avatar, mesh and shader|アバター、メッシュ、シェーダー|아바타, 메시 및 셰이더|Аватар, меш и шейдер" data-terms="unity 2022.3.22f1 vrchat sdk pc poiyomi liltoon humanoid skinned mesh renderer bindposes shader требования шейдер">
+          <details class="entry" id="requirements" data-names="Avatar, mesh and shader|アバター、メッシュ、シェーダー|아바타, 메시 및 셰이더|Аватар, меш и шейдер" data-terms="unity 2022.3.22f1 vrchat sdk pc poiyomi liltoon humanoid skinned mesh renderer bindposes shader требования шейдер lilToonMulti lilToonMultiOutline Multi Outline Multi Refraction lilToonMultiRefraction OnePass TwoPass One Pass Two Pass Opaque Cutout Transparent">
             <summary><span>アバター、メッシュ、シェーダー</span></summary>
             <p>PC 向け VRChat プロジェクトで、アバターの Humanoid Animator と SkinnedMeshRenderer のボーン、ウェイト、バインドポーズ、法線、UV0 を確認します。メッシュの読み取りが可能か確認します。lilToon と Poiyomi はシェーダーの種類によって対応が異なります。エラーに記載されたスロットを確認してください。</p>
+            <p><strong>lilToon Multi</strong> の「不透明」「カットアウト」「半透明」は、シェーダーや輪郭線の設定を変えずに使えます。<code>Hidden/lilToonMultiOutline</code> にも対応しています。Multi 版の「屈折」にも対応しています。「ファー」と「宝石」はサポート対象外です。</p>
+            <p>通常版の lilToon で描画モードが「半透明」の場合は、透過モードの「通常」「1パス」「2パス」のいずれも、輪郭線の有無にかかわらず使えます。</p>
           </details>
           <h3 id="maintenance-group-1" data-names="Compatibility &amp; Mesh Options|互換性・メッシュ設定|호환성 및 메시 옵션|Совместимость и настройки меша"><strong>互換性・メッシュ設定</strong></h3>
           <details class="entry" id="overlap" data-names="Auto-fix overlapping layout|UV重なりを自動修正|겹치는 UV 자동 수정|Авто-исправление наложения UV" data-terms="overlapping UV unwrap развёртка наложение юви Auto-fix &amp; Generate 自動修正して生成 자동 수정 후 생성 Исправить и сгенерировать">

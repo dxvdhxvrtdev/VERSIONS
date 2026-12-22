@@ -376,9 +376,11 @@
         </section>
         <section id="maintenance">
           <h2><span aria-hidden="true">10</span>호환성 및 도구</h2>
-          <details class="entry" id="requirements" data-names="Avatar, mesh and shader|アバター、メッシュ、シェーダー|아바타, 메시 및 셰이더|Аватар, меш и шейдер" data-terms="unity 2022.3.22f1 vrchat sdk pc poiyomi liltoon humanoid skinned mesh renderer bindposes shader требования шейдер">
+          <details class="entry" id="requirements" data-names="Avatar, mesh and shader|アバター、メッシュ、シェーダー|아바타, 메시 및 셰이더|Аватар, меш и шейдер" data-terms="unity 2022.3.22f1 vrchat sdk pc poiyomi liltoon humanoid skinned mesh renderer bindposes shader требования шейдер lilToonMulti lilToonMultiOutline Multi Outline Multi Refraction lilToonMultiRefraction OnePass TwoPass One Pass Two Pass Opaque Cutout Transparent">
             <summary><span>아바타, 메시 및 셰이더</span></summary>
             <p>PC용 VRChat 프로젝트에서 아바타의 Humanoid Animator와 SkinnedMeshRenderer의 본, 가중치, 바인드 포즈, 노멀, UV0를 확인하세요. 메시를 읽을 수 있어야 합니다. lilToon과 Poiyomi는 셰이더 종류에 따라 지원 여부가 달라집니다. 오류에 표시된 슬롯을 확인하세요.</p>
+            <p><strong>lilToon Multi</strong>에서 불투명, 컷아웃, 반투명 모드를 사용 중이라면 셰이더나 윤곽선 설정을 바꿀 필요가 없습니다. <code>Hidden/lilToonMultiOutline</code>도 지원합니다. Multi의 굴절 모드도 지원합니다. 퍼와 보석 모드는 지원하지 않습니다.</p>
+            <p>일반 lilToon에서 렌더링 모드가 반투명이면 윤곽선 설정과 관계없이 투명 모드를 일반, 1 패스, 2 패스 중에서 선택할 수 있습니다.</p>
           </details>
           <h3 id="maintenance-group-1" data-names="Compatibility &amp; Mesh Options|互換性・メッシュ設定|호환성 및 메시 옵션|Совместимость и настройки меша"><strong>호환성 및 메시 옵션</strong></h3>
           <details class="entry" id="overlap" data-names="Auto-fix overlapping layout|UV重なりを自動修正|겹치는 UV 자동 수정|Авто-исправление наложения UV" data-terms="overlapping UV unwrap развёртка наложение юви Auto-fix &amp; Generate 自動修正して生成 자동 수정 후 생성 Исправить и сгенерировать">

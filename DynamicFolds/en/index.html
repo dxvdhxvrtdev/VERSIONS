@@ -376,9 +376,11 @@
         </section>
         <section id="maintenance">
           <h2><span aria-hidden="true">10</span>Compatibility and tools</h2>
-          <details class="entry" id="requirements" data-names="Avatar, mesh and shader|アバター、メッシュ、シェーダー|아바타, 메시 및 셰이더|Аватар, меш и шейдер" data-terms="unity 2022.3.22f1 vrchat sdk pc poiyomi liltoon humanoid skinned mesh renderer bindposes shader требования шейдер">
+          <details class="entry" id="requirements" data-names="Avatar, mesh and shader|アバター、メッシュ、シェーダー|아바타, 메시 및 셰이더|Аватар, меш и шейдер" data-terms="unity 2022.3.22f1 vrchat sdk pc poiyomi liltoon humanoid skinned mesh renderer bindposes shader требования шейдер lilToonMulti lilToonMultiOutline Multi Outline Multi Refraction lilToonMultiRefraction OnePass TwoPass One Pass Two Pass Opaque Cutout Transparent">
             <summary><span>Avatar, mesh and shader</span></summary>
             <p>For a PC VRChat project, check the avatar’s Humanoid Animator, SkinnedMeshRenderer bones, weights, bind poses, normals and UV0. Check that the mesh is readable. Support for lilToon and Poiyomi depends on the shader variant. Check the slot named in the error message.</p>
+            <p>If your material uses <strong>lilToon Multi</strong> in Opaque, Cutout or Transparent mode, you can leave the shader and Outline setting as they are. This also applies to <code>Hidden/lilToonMultiOutline</code>. Multi Refraction is also supported. Multi Fur and Multi Gem are unsupported.</p>
+            <p>For standard lilToon in Transparent mode, you can use Normal, One Pass or Two Pass with Outline on or off.</p>
           </details>
           <h3 id="maintenance-group-1" data-names="Compatibility &amp; Mesh Options|互換性・メッシュ設定|호환성 및 메시 옵션|Совместимость и настройки меша"><strong>Compatibility &amp; Mesh Options</strong></h3>
           <details class="entry" id="overlap" data-names="Auto-fix overlapping layout|UV重なりを自動修正|겹치는 UV 자동 수정|Авто-исправление наложения UV" data-terms="overlapping UV unwrap развёртка наложение юви Auto-fix &amp; Generate 自動修正して生成 자동 수정 후 생성 Исправить и сгенерировать">
