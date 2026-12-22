@@ -1,0 +1,43 @@
+.compat-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .7rem;
+  padding: .55rem 1rem;
+  border-radius: .45rem;
+  background: #ff459c;
+  color: #101010;
+  font-weight: 720;
+  line-height: 1.4;
+}
+.compat-link:hover { background: #ff80bd; }
+.toolbar .compat-link { margin: .5rem 1rem; font-size: .94rem; }
+.support { max-width: 52rem; padding-block: 2rem 5rem; }
+.support nav { display: flex; flex-wrap: wrap; gap: .65rem 2rem; margin-bottom: 3rem; }
+.support nav a { text-decoration: underline; text-underline-offset: .3em; text-decoration-color: var(--accent); }
+.support h1 { font-size: clamp(1.7rem, 7vw, 4rem); line-height: 1.1; letter-spacing: -.04em; }
+.support table { border-collapse: collapse; margin: 2rem 0 4rem; width: 100%; background: var(--raised); }
+.support th, .support td { padding: clamp(.55rem,2vw,1.35rem); text-align: left; vertical-align: top; }
+.support th { width: 29%; }
+.support tr + tr { border-top: 1px solid var(--line); }
+.support ol { counter-reset: step; margin-top: 2rem; list-style: none; }
+.support li { display: grid; grid-template-columns: 2rem 1fr 38%; gap: 1rem; align-items: start; padding: 1.65rem 0; border-top: 1px solid var(--line); }
+.support li::before { counter-increment: step; content: counter(step, decimal-leading-zero); font-weight: 750; border-top: 3px solid var(--accent); }
+.support li:last-child div { grid-column: 2/-1; }
+.support h3 { margin: 0 0 .45rem; line-height: 1.35; font-size: 1.28rem; }
+.support svg { width: 100%; fill: white; font: 600 15px system-ui, sans-serif; }
+@media (max-width: 77rem) {
+  .toolbar:has(.compat-link) .guide-label { display: none; }
+  .toolbar { flex-wrap: wrap; }
+}
+@media (max-width: 63rem) {
+  .toolbar .compat-link { order: 4; width: 100%; margin: 0 0 .8rem; }
+}
+@media (max-width: 44rem) {
+  .support li { grid-template-columns: 1.6rem 1fr; gap: .8rem; }
+  .support svg { grid-column: 2; max-width: 22rem; }
+}
+@media (max-width: 26rem) {
+  .toolbar .guide-label { display: none; }
+  .support table { font-size: .9rem; }
+}
