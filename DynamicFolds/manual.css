@@ -627,3 +627,7 @@ html:has(#finder[open]) { overflow: hidden; }
   h2,dt { break-after: avoid; }
   figure,li,dd,details { break-inside: avoid; }
 }
+.asset-credit { margin-top: .9rem; color: var(--muted); font-size: .88rem; text-wrap: pretty; }
+.asset-credit a { color: var(--ink); text-decoration: underline; text-underline-offset: .2em; }
+.asset-credit a:hover { text-decoration-color: var(--accent); }
+.asset-credit span { color: var(--accent); }
