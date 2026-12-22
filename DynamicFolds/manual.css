@@ -60,13 +60,15 @@ a, button, summary, input { -webkit-tap-highlight-color: transparent; }
 .wrap { width: min(74rem, 100% - var(--edge) * 2); margin: 0 auto; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .mast { background: #101010; color: #fff; }
-.toolbar, .languages, .signature, .actions, .toc-title, .toc-toggle, .file, figcaption, footer, footer a {
+.toolbar, .languages, .signature, .actions, .toc-title, .toc-toggle, .file, figcaption, .colophon, footer a {
   display: flex;
   align-items: center;
 }
 .toolbar { min-height: 4.25rem; }
-.prism { display: inline-block; width: 2.8rem; height: .55rem; background: var(--accent); }
-.signature { gap: .85rem; font-size: 1.42rem; letter-spacing: -.035em; font-weight: 740; line-height: 1; }
+.signature { gap: .55rem; font-size: 1.42rem; letter-spacing: -.035em; font-weight: 740; line-height: 1; }
+.signature img { filter: grayscale(1); margin-left: -.25rem; }
+.signature svg { width: .72em; height: .72em; align-self: flex-start; margin-top: .54em; color: var(--accent); }
+.signature:hover svg, .store:hover svg { transform: translate(2px,-2px); }
 .guide-label { margin-left: 1.4rem; border-left: 1px solid #525252; padding-left: 1.4rem; color: #c8c8c8; font-size: .94rem; }
 .languages { gap: .1rem; margin-left: auto; font-size: .925rem; }
 .languages a { padding: .38rem .83rem; color: #d8d8d8; }
@@ -95,7 +97,10 @@ a, button, summary, input { -webkit-tap-highlight-color: transparent; }
 .overline { display: flex; align-items: center; gap: .8rem; color: var(--muted); }
 .overline::before { content: ''; width: 2.35rem; height: 2px; background: currentColor; }
 .overline span { color: var(--ink); }
-.wordmark { display: block; width: 103.4%; height: auto; margin: .88rem -1.7% .58rem; filter: grayscale(1) var(--logo); }
+h1 { position: relative; margin: .88rem 0 .58rem; }
+.wordmark { display: block; width: 103.4%; height: auto; margin-left: -1.7%; filter: grayscale(1) var(--logo); user-select: none; }
+h1 canvas { position: absolute; inset: 0 auto auto -1.7%; width: 103.4%; height: 100%; pointer-events: none; }
+h1.moving .wordmark { opacity: 0; }
 .intro { color: var(--text); font-size: clamp(1rem,1.35vw,1.2rem); line-height: 1.55; text-wrap: pretty; }
 .actions { margin-top: 1.85rem; gap: 1.6rem; flex-wrap: wrap; }
 .actions a { display: inline-flex; align-items: center; justify-content: center; font-weight: 635; min-height: 3rem; }
@@ -103,8 +108,8 @@ a, button, summary, input { -webkit-tap-highlight-color: transparent; }
 .primary:hover { background: var(--accent); color: #000; }
 .watch { gap: .55rem; }
 .watch svg { border: 1.5px solid; padding: 3px; width: 24px; height: 24px; border-radius: 50%; }
-.watch:hover, footer a:hover, summary:hover { text-decoration: underline 2px var(--accent); text-underline-offset: .23em; }
-.selector { min-height: min(84vh,50rem); }
+.watch:hover, .back:hover, summary:hover { text-decoration: underline 2px var(--accent); text-underline-offset: .23em; }
+.selector { min-height: calc(100svh - 12.25rem); }
 .selector nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); margin-top: 1.8rem; border: 1px solid var(--line); }
 .selector a { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: 1rem; font-weight: 630; background: var(--paper); }
 .selector a:hover { color: var(--paper); background: var(--ink); }
@@ -258,7 +263,7 @@ dt::before { content: ""; flex: none; width: .55rem; height: .55rem; background:
 dd { padding: .33rem 0 0 1.25rem; }
 dd + dt { margin-top: 1.4rem; }
 .example { margin-top: 1.8rem; }
-.example img, video { display: block; width: 100%; height: auto; background-color: #242424; }
+.example img, .example video { display: block; width: 100%; height: auto; background-color: #242424; }
 .example figcaption { margin-top: .66rem; }
 #demo { margin: 0 0 1.75rem; }
 summary { display: flex; align-items: center; gap: 1em; justify-content: space-between; padding-block: 1.05rem; font-weight: 650; color: var(--ink); cursor: pointer; list-style: none; }
@@ -268,8 +273,17 @@ details[open] summary::after { content: "−"; }
 details p { padding-bottom: 1.5rem; }
 details { border-top: 1px solid var(--line); }
 details:last-child { border-bottom: 1px solid var(--line); }
-footer { justify-content: space-between; align-items: center; }
-footer a { color: var(--ink); gap: .6rem; font-weight: 650; line-height: 2.9; }
+footer { background: #000; color: #fff; }
+.colophon { justify-content: space-between; gap: 1.5rem; min-height: 8rem; padding-block: 1rem; }
+.store { gap: .8rem; }
+.autograph { filter: grayscale(1); margin-right: .55rem; }
+.film { position: relative; width: 14rem; height: 2.5rem; filter: grayscale(1); }
+.film > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* The still under the clip keeps the address readable during the glitch frames. */
+.film video { opacity: 0; }
+.store.playing video { opacity: .38; }
+.store svg { color: var(--accent); }
+.back { gap: .6rem; font-weight: 650; line-height: 2.9; }
 @media (max-height: 36rem) and (min-width: 57rem) {
   .contents { position: static; }
 }
@@ -305,15 +319,21 @@ footer a { color: var(--ink); gap: .6rem; font-weight: 650; line-height: 2.9; }
 }
 @media (max-width: 44rem) {
   .toolbar { min-height: 0; }
-  .signature { font-size: 1.21rem; padding-block: 1rem; gap: .65rem; }
+  .signature { font-size: 1.21rem; padding-block: .6rem; gap: .48rem; }
+  .signature img { width: 36px; height: 36px; }
+  .signature svg { margin-top: .36em; }
   .guide-label { margin-left: .9rem; padding-left: .9rem; font-size: .85rem; }
-  .prism { width: 1.9rem; height: .42rem; }
+  .colophon { flex-wrap: wrap; gap: .3rem 1rem; min-height: auto; }
+  .autograph { width: 3.65rem; height: 3.65rem; margin-right: .2rem; }
+  .store { gap: .5rem; }
+  .film { width: min(54vw, 13rem); }
+  .back { margin-left: auto; font-size: .9rem; }
   .languages { order: 3; flex-basis: 100%; justify-content: space-between; border-top: 1px solid #383838; padding: .48rem 0; font-size: .9rem; }
   .languages a { padding-inline: clamp(.36rem,2vw,.9rem); }
   .languages + .theme { margin-left: auto; margin-right: -.55rem; }
   .hero { padding-block: 1.9rem 1.25rem; }
   .overline, .toc-toggle { font-size: .77rem; }
-  .wordmark { margin-block: .65rem .5rem; }
+  h1 { margin-block: .65rem .5rem; }
   .intro { font-size: 1.01rem; }
   .lead { padding-bottom: 1.65rem; }
   .actions { gap: .65rem 1.1rem; font-size: .95rem; }
@@ -339,6 +359,8 @@ footer a { color: var(--ink); gap: .6rem; font-weight: 650; line-height: 2.9; }
   .primary { gap: .4rem; padding-inline: .62rem; }
   .watch svg { width: 19px; height: 19px; }
   .signature { font-size: 1.08rem; }
+  .signature svg { display: none; }
+  .guide-label { margin-left: .6rem; padding-left: .6rem; }
 }
 @media print {
   :root { color-scheme: light; }
@@ -346,7 +368,8 @@ footer a { color: var(--ink); gap: .6rem; font-weight: 650; line-height: 2.9; }
   .layout { display: block; }
   .hero { gap: 2rem; }
   .lead { padding: 0; }
-  .wordmark { filter: brightness(0); }
+  h1.moving .wordmark, .wordmark { filter: brightness(0); opacity: 1; }
+  h1 canvas { display: none; }
   .wrap { width: 100%; }
   .actions, .mast, .contents, .comparison figcaption, .divider, button, footer { display: none; }
   .stage .with { clip-path: none; }

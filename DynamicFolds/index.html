@@ -5,14 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dynamic Folds · English · 日本語 · 한국어 · Русский</title>
   <meta name="description" content="Dynamic Folds guides for Unity and VRChat.">
+  <link rel="icon" type="image/png" href="./assets/heart.png">
   <link rel="preload" href="./assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="./guide.js" defer></script>
-  <link rel="stylesheet" href="./manual.css">
+  <script src="./wordmark.js?v=764998777416" defer></script>
+  <script src="./guide.js?v=e12400db97b4" defer></script>
+  <link rel="stylesheet" href="./manual.css?v=2516fc1be05a">
 </head>
-<body>
+<body id="top">
   <header class="mast">
     <div class="wrap toolbar">
-      <div class="signature"><span class="prism"></span>dxvd hxvrt</div>
+      <a class="signature" href="https://dxvd-hxvrt.booth.pm/" aria-label="dxvd hxvrt · BOOTH">
+        <img src="./assets/heart.png" width="46" height="46" alt="">
+        <span>dxvd hxvrt</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </a>
       <span class="guide-label">User guide</span>
       <button class="theme" type="button" aria-label="Switch theme" title="Switch theme" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 2a10 10 0 0 0 0 20z"/></svg></button>
     </div>
@@ -40,5 +45,18 @@
         <figcaption id="hint"><span class="cross"></span><span class="drag-hint" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg> Drag to compare</span><span class="cross"></span></figcaption>
       </figure>
   </main>
+  <footer>
+    <div class="wrap colophon">
+      <a class="store" href="https://dxvd-hxvrt.booth.pm/" aria-label="dxvd-hxvrt.booth.pm">
+        <img class="autograph" src="./assets/signature.webp" width="86" height="86" alt="">
+        <span class="film">
+          <img src="./assets/booth.jpg" alt="dxvd-hxvrt.booth.pm" width="640" height="640">
+          <video src="./assets/booth.mp4" width="640" height="640" muted playsinline preload="none" aria-hidden="true"></video>
+        </span>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </a>
+      <a class="back" href="#top">Back to top <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
+    </div>
+  </footer>
 </body>
 </html>

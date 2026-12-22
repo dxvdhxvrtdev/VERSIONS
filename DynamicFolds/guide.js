@@ -1,4 +1,30 @@
 (() => {
+  // Resolve from the shared script so the scope is DynamicFolds/ in every language.
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    const worker = new URL('refresh.js', document.currentScript.src);
+    navigator.serviceWorker.register(worker, { updateViaCache: 'none' }).catch(() => {
+      // Private browsing can disable workers. Versioned asset URLs still work.
+    });
+  }
+
+  // A restored tab can bypass navigation entirely. Check the deployment time
+  // on return without interrupting an active reader or polling in the background.
+  const loaded = Date.parse(document.lastModified);
+  let checking = false;
+  async function checkOnReturn() {
+    if (checking || document.hidden || !Number.isFinite(loaded)) return;
+    checking = true;
+    try {
+      const response = await fetch(location.href, { method: 'HEAD', cache: 'no-cache' });
+      if (response.ok && Date.parse(response.headers.get('Last-Modified')) > loaded) {
+        location.reload();
+      }
+    } catch { /* Keep the current guide available offline. */ }
+    finally { checking = false; }
+  }
+  document.addEventListener('visibilitychange', checkOnReturn);
+  addEventListener('pageshow', event => { if (event.persisted) checkOnReturn(); });
+
   const root = document.documentElement;
   const theme = document.querySelector('.theme');
   const key = 'DynamicFolds.guide.theme';
@@ -28,6 +54,26 @@
   };
   slider.addEventListener('input', compare);
   compare();
+
+  const store = document.querySelector('.store');
+  const brandClip = store.querySelector('video');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  function showBrand() {
+    if (reduced.matches || !brandClip.paused) return;
+    brandClip.play().catch(() => { /* Keep the static address. */ });
+  }
+  function stopBrand() {
+    store.classList.remove('playing');
+    brandClip.pause();
+    if (brandClip.readyState) brandClip.currentTime = 0;
+  }
+  store.addEventListener('pointerenter', showBrand);
+  store.addEventListener('pointerleave', stopBrand);
+  store.addEventListener('focus', showBrand);
+  store.addEventListener('blur', stopBrand);
+  brandClip.addEventListener('playing', () => store.classList.add('playing'));
+  brandClip.addEventListener('ended', stopBrand);
+  reduced.addEventListener('change', stopBrand);
 
   const toc = document.querySelector('.contents');
   if (!toc) return;
@@ -96,7 +142,7 @@
     };
   }
 
-  const clip = document.querySelector('video');
+  const clip = document.querySelector('#demo video');
   document.querySelector('.watch').onclick = () => {
     clip.play().catch(() => { /* Leave the native play button available. */ });
   };
