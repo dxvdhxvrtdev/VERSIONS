@@ -33,7 +33,7 @@
   <main>
     <div class="hero wrap">
       <div class="lead">
-        <p class="overline"><span>Unity</span> / <span>VRChat</span></p>
+        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.0.0</span></p>
         <h1><img class="wordmark" src="../assets/wordmark.png" width="933" height="160" alt="Dynamic Folds"></h1>
         <p class="intro">무릎을 굽히거나 허리를 숙이거나 다리를 들어 보세요. Dynamic Folds는 움직임에 따라 빛이 천에 반사되는 방식을 바꿔 옷의 실루엣을 그대로 유지하면서 주름을 표현합니다.</p>
         <div class="actions">
@@ -73,7 +73,7 @@
         <button type="button" class="find-open" hidden aria-label="검색" aria-haspopup="dialog" aria-controls="finder" aria-keyshortcuts="Control+k Meta+k /"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><span>검색</span><kbd aria-hidden="true">Ctrl K</kbd></button>
         <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="sections" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg> <span>목차</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
         <ol id="sections">
-            <li><a href="#start"><span>01</span>첫 주름 만들기<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#start"><span>01</span>처음 주름 만들기<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
             <li><a href="#inspector"><span>02</span>인스펙터와 미리보기<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
             <li><a href="#modes"><span>03</span>노멀 맵 모드<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
             <li><a href="#tuning"><span>04</span>원단과 주름 반응<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
@@ -88,29 +88,35 @@
       </nav>
       <article>
         <section id="start">
-          <h2><span aria-hidden="true">01</span>첫 주름 만들기</h2>
+          <h2><span aria-hidden="true">01</span>처음 주름 만들기</h2>
+          <p><strong>Dynamic Folds 1.0.0</strong>은 Windows PC용 VRChat 아바타를 위한 도구입니다. Unity의 Built-in Render Pipeline에서 사용할 수 있습니다. 작업을 시작하기 전에 아바타 프로젝트를 백업하세요.</p>
           <ol>
-            <li>Unity 2022.3.22f1(Built-in)에서 VRChat Avatar SDK가 설치된 PC용 아바타 프로젝트를 엽니다. 의상에 맞는 셰이더(지원되는 버전의 lilToon 또는 Poiyomi 등)를 설치합니다. <code>.unitypackage</code> 파일의 모든 항목을 임포트하고 컴파일이 끝날 때까지 기다립니다.</li>
+            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a>에서 <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> 버전의 Avatars 프로젝트를 엽니다. 의상에 맞는 셰이더(<a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 또는 <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a>)를 설치합니다. 아바타나 의상에 <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a>가 필요하면 먼저 설치하세요. 테스트에 사용한 버전은 <a href="#dependencies" class="lookup">설치 안내</a>에서 확인할 수 있습니다.</li>
+            <li>VRChat SDK 초기 설정이 끝나면 Unity에서 <strong>Assets → Import Package → Custom Package…</strong> 메뉴를 열고 <code>dxvd_hxvrt_dynamic_folds.unitypackage</code> 파일을 선택합니다. 모든 항목을 임포트하고 컴파일이 끝날 때까지 기다립니다.</li>
             <li>Play Mode와 Prefab Mode를 종료하고 일반 씬을 엽니다. <strong>Project</strong> 창에서 다음 프리팹을 찾습니다. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="프리팹 경로 복사" title="프리팹 경로 복사" data-done="복사됨" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong>에서 Humanoid Animator가 있는 아바타 루트 바로 아래에 프리팹을 드래그한 후 추가한 오브젝트를 선택합니다.</li>
-            <li><strong>Hierarchy</strong>에서 <code>SkinnedMeshRenderer</code>가 있는 스타킹 오브젝트를 메시 목록으로 드래그합니다. <strong>선택</strong> 버튼을 누른 후 <strong>Scene</strong> 뷰에서 스타킹을 클릭해도 됩니다. <code>Esc</code>를 누르면 선택을 취소할 수 있습니다.</li>
-            <li>스타킹 행을 클릭합니다. <a class="lookup" href="#switch-mode"><strong>노멀 맵 모드</strong></a>에서 <strong>원본 노멀 + 생성한 주름</strong>을 선택합니다. 메시의 머티리얼이 여러 개라면 <a class="lookup" href="#slots"><strong>머티리얼</strong></a>에서 주름을 적용할 슬롯만 체크합니다.</li>
-            <li>아바타를 기본 자세로 되돌리고 <strong>노멀 생성</strong> 버튼을 누릅니다. 행 옆에 체크 표시가 나타나면 미리보기의 ‹ › 화살표로 무릎을 선택하고 굽힐 때 생기는 주름을 확인합니다. 씬을 저장합니다.</li>
+            <li><strong>Hierarchy</strong>에서 <code>SkinnedMeshRenderer</code> 컴포넌트가 있는 의상 오브젝트(예시에서는 스타킹)를 메시 목록으로 드래그합니다. <strong>선택</strong> 버튼을 누른 후 <strong>Scene</strong> 뷰에서 스타킹을 클릭해도 됩니다. <code>Esc</code>를 누르면 선택을 취소할 수 있습니다.</li>
+            <li>스타킹 행을 클릭하고 <strong>고급 주름 설정</strong> 항목을 펼칩니다. <a class="lookup" href="#switch-mode"><strong>노멀 맵 모드</strong></a>에서 <strong>원본 노멀 + 새 주름</strong> 옵션을 선택합니다. 메시의 머티리얼이 여러 개라면 <a class="lookup" href="#slots"><strong>머티리얼</strong></a>에서 주름을 적용할 슬롯만 체크합니다.</li>
+            <li>아바타를 기본 자세로 되돌리고 <strong>노멀 맵 생성</strong> 버튼을 누릅니다. 행 옆에 체크 표시가 나타나면 미리보기의 ‹ › 화살표로 무릎을 선택하고 굽힐 때 생기는 주름을 확인합니다. 씬을 저장합니다.</li>
           </ol>
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>처음에는 <strong>표준 1K</strong>로 시작하세요. 무릎을 굽힌 상태에서 애니메이션을 일시 정지하고 옆과 뒤에서 주름을 살펴보세요.</span></p>
+          <details class="entry" id="dependencies" data-names="What to install for 1.0.0|1.0.0 の導入に必要なもの|1.0.0 설치에 필요한 패키지|Что установить для 1.0.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
+            <summary><span>1.0.0 설치에 필요한 패키지</span></summary>
+            <p>Unity 2022.3.22f1과 VRChat SDK Base 및 Avatars 3.10.7에서 테스트했습니다. 의상에 맞는 셰이더를 설치하세요. 테스트에 사용한 버전은 lilToon 2.4.1과 Poiyomi Toon 10.0.32(ThryEditor 2.74.4)입니다. 두 셰이더를 모두 쓰는 경우에만 둘 다 설치하면 됩니다. Modular Avatar 1.20.1 및 NDMF 1.15.4와의 연동도 확인했습니다. Dynamic Folds는 SDK만으로도 빌드할 수 있습니다. 아바타나 의상에 이 도구들이 필요하면 패키지 관리자에서 먼저 설치하세요. 외부 에셋은 포함되어 있지 않습니다.</p>
+          </details>
         </section>
         <section id="inspector">
           <h2><span aria-hidden="true">02</span>인스펙터와 미리보기</h2>
           <details class="entry" id="header" data-names="Toolbar and language|上部のボタンと言語|상단 도구와 언어|Верхняя панель и язык" data-terms=" Show setting descriptions 設定の説明を表示 설정 설명 표시 Показывать описания настроек">
             <summary><span>상단 도구와 언어</span></summary>
-            <p>언어 메뉴에서 Unity 표시 언어를 선택하세요. ⓘ는 해당 언어의 가이드를, 톱니바퀴는 업데이트와 진단을 엽니다. BOOTH와 X는 제작자 페이지입니다. <strong>설정 설명 표시</strong>를 켜면 각 설정 아래에 설명이 표시됩니다.</p>
+            <p>언어 메뉴에서 Dynamic Folds의 표시 언어를 선택하세요. ⓘ 아이콘을 누르면 선택한 언어로 가이드가 열립니다. 업데이트 확인과 진단은 톱니바퀴 메뉴에서 할 수 있습니다. BOOTH와 X 아이콘은 제작자의 페이지로 연결됩니다. <strong>설정 설명 표시</strong> 옵션을 켜면 각 설정 아래에 설명이 표시됩니다.</p>
           </details>
           <details class="entry" id="picking" data-names="Pick|選択|선택|Выбрать" data-terms="eyedropper пипетка добавить одежду drag drop Pick 選択 선택 Выбрать">
             <summary><span>선택</span></summary>
-            <p>SkinnedMeshRenderer가 있는 의상을 목록에 끌어놓거나 <strong>선택</strong>을 누르세요. Scene 뷰에서 강조된 의상을 클릭합니다. Esc로 취소할 수 있습니다. 선택할 수 없다면 같은 아바타의 의상인지, 이미 목록에 있는지 확인하세요.</p>
+            <p>SkinnedMeshRenderer가 있는 의상을 목록에 끌어놓거나 <strong>선택</strong> 버튼을 누르세요. Scene 뷰에서 강조된 의상을 클릭합니다. Esc로 취소할 수 있습니다. 선택할 수 없다면 같은 아바타의 의상인지, 이미 목록에 있는지 확인하세요.</p>
           </details>
           <details class="entry" id="mesh-list" data-names="Rows, status marks and removal|行と状態表示、リストからの削除|목록과 상태 표시, 삭제|Строки, значки и удаление" data-terms=" Clear list 一覧を消去 목록 비우기 Очистить список">
             <summary><span>목록과 상태 표시, 삭제</span></summary>
-            <p>행을 클릭하면 설정이 열리고 다시 클릭하면 선택이 해제됩니다. 체크 표시는 최신 결과, *는 저장하지 않은 변경입니다. 빨간 화살표로 해당 행만 생성합니다. ×는 한 행을, <strong>목록 비우기</strong>는 확인 후 모든 행을 제거합니다. Generated 파일은 남습니다.</p>
+            <p>행을 클릭하면 메시 설정이 열리고 다시 클릭하면 선택이 해제됩니다. 체크 표시는 생성 결과가 최신이라는 뜻입니다. 별표가 있는 행에는 저장하지 않은 변경 사항이 있습니다. 빨간 화살표를 누르면 해당 행만 다시 생성합니다. × 버튼으로 한 행을 삭제할 수 있습니다. <strong>목록 비우기</strong> 버튼을 누르고 확인하면 목록 전체가 비워집니다. Generated 폴더의 파일은 그대로 남습니다.</p>
           </details>
           <details class="entry" id="camera" data-names="Camera and bend preview|カメラと曲げ動作|카메라와 굽힘 동작|Камера и анимация" data-terms="orbit pan zoom камера приближение вращение">
             <summary><span>카메라와 굽힘 동작</span></summary>
@@ -124,35 +130,35 @@
         <section id="modes">
           <h2><span aria-hidden="true">03</span>노멀 맵 모드</h2>
           <dl>
-            <dt id="mode-keep" data-names="Original + Generated Folds|元の法線＋生成したシワ|원본 노멀 + 생성한 주름|Исходные нормали + складки"><strong>원본 노멀 + 생성한 주름</strong></dt>
+            <dt id="mode-keep" data-names="Original + Generated Folds|元のノーマル＋新しいシワ|원본 노멀 + 새 주름|Исходные нормали + складки"><strong>원본 노멀 + 새 주름</strong></dt>
             <dd>옷감의 질감을 유지하면서 새 주름을 추가합니다. 직물의 짜임과 봉제선을 살리고 싶을 때 먼저 시도해 보세요.</dd>
             <dt id="mode-only" data-names="Generated Folds Only|生成したシワのみ|생성한 주름만 사용|Только новые складки"><strong>생성한 주름만 사용</strong></dt>
             <dd>생성된 머티리얼에 새 주름만 표시합니다. 원래 있던 주름과 새 주름이 겹쳐 보일 때 유용합니다.</dd>
-            <dt id="mode-existing" data-names="Animate Existing Folds|既存のシワを動かす|기존 주름 애니메이션|Анимация исходных складок"><strong>기존 주름 애니메이션</strong></dt>
-            <dd>원본 노멀 맵에 그려진 주름을 움직입니다. 원본 머티리얼에서 노멀 맵을 활성화하고 강도를 0보다 높게 설정합니다. <a class="lookup" href="#rest-strength"><strong>기본 강도</strong></a>를 0.25로 설정하면 기본 자세에서 원래 깊이의 25%가 남습니다. <a class="lookup" href="#bent-strength"><strong>굽힘 강도</strong></a>를 1로 설정하면 완전히 굽혔을 때 원래 깊이로 돌아옵니다.</dd>
+            <dt id="mode-existing" data-names="Animate Existing Folds|既存のシワを動かす|기존 주름 움직이기|Анимация исходных складок"><strong>기존 주름 움직이기</strong></dt>
+            <dd>원본 노멀 맵에 그려진 주름을 움직입니다. 원본 머티리얼에서 노멀 맵을 활성화하고 강도를 0보다 높게 설정합니다. <a class="lookup" href="#rest-strength"><strong>기본 강도</strong></a> 값을 0.25로 설정하면 기본 자세에서 원래 깊이의 25%가 남습니다. <a class="lookup" href="#bent-strength"><strong>굽힘 강도</strong></a> 값을 1로 설정하면 완전히 굽혔을 때 원래 깊이로 돌아옵니다.</dd>
           </dl>
-          <details class="entry" id="switch-mode" data-names="Normal Map Mode|法線マップのモード|노멀 맵 모드|Режим карт нормалей" data-terms="keep folds only dynamic existing normal maps normalmap Advanced Fold Settings 詳細シワ設定 고급 주름 설정 Расширенные настройки складок">
+          <details class="entry" id="switch-mode" data-names="Normal Map Mode|ノーマルマップの設定|노멀 맵 모드|Режим карт нормалей" data-terms="keep folds only dynamic existing normal maps normalmap Advanced Fold Settings シワの詳細設定 고급 주름 설정 Расширенные настройки складок Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>노멀 맵 모드</span></summary>
-            <p><strong>고급 주름 설정</strong>에서 메시의 모드를 선택하세요. 원래 요철이 있다면 같은 자세에서 세 모드를 비교하세요. 기존 노멀을 움직이면 활성 레이어의 솔기와 직조 무늬도 변합니다. 강도가 0이거나 맵이 꺼진 슬롯은 건너뜁니다. 이 모드는 새 아틀라스를 만들지 않습니다.</p>
+            <p><strong>고급 주름 설정</strong> 항목을 열고 같은 자세에서 세 모드를 비교하세요. <strong>기존 주름 움직이기</strong> 모드는 강도가 0이 아닌 활성 노멀 맵에서 주름을 찾습니다. 봉제선이나 원단의 짜임은 최대한 유지하면서 감지된 주름의 깊이를 조절합니다. 적합한 주름을 찾지 못하면 원본 머티리얼을 그대로 사용합니다. 이 모드에서는 새 주름 아틀라스를 만들지 않습니다.</p>
           </details>
-          <details class="entry" id="quality" data-names="Normal quality|法線マップ品質|노멀 품질|Качество нормалей" data-terms="resolution atlas normal quality детализация разрешение 1k 2k Standard 1K 標準 1K 표준 1K Стандарт 1K High 2K 高精細 2K 고화질 2K Высокое 2K">
-            <summary><span>노멀 품질</span></summary>
-            <p>주름을 생성하는 두 모드에서는 테스트에 <strong>표준 1K</strong>, 근접 촬영에 <strong>고화질 2K</strong>를 사용하세요. 2K 아틀라스의 픽셀 수는 네 배입니다. 반응이 없다면 압축 맵을 확인하세요. 해상도는 세밀함을 바꾸며 반응 시점은 그대로입니다.</p>
+          <details class="entry" id="quality" data-names="Normal quality|ノーマルマップの品質|노멀 맵 품질|Качество нормалей" data-terms="resolution atlas normal quality детализация разрешение 1k 2k Standard 1K 標準 1K 표준 1K Стандарт 1K High 2K 高精細 2K 고화질 2K Высокое 2K">
+            <summary><span>노멀 맵 품질</span></summary>
+            <p>새 주름을 만드는 두 모드에서는 테스트할 때 <strong>표준 1K</strong> 옵션을, 가까이에서 세밀하게 보여 주고 싶을 때 <strong>고화질 2K</strong> 옵션을 사용하세요. 2K 아틀라스의 픽셀 수는 1K의 네 배입니다. 해상도를 바꿔도 주름이 생기기 시작하는 각도는 달라지지 않습니다. 관절을 굽혀도 반응이 없다면 압축 맵을 확인하세요.</p>
           </details>
         </section>
         <section id="tuning">
           <h2><span aria-hidden="true">04</span>원단과 주름 반응</h2>
           <ul>
-            <li>처음 두 모드에서는 <a class="lookup" href="#fabric"><strong>원단 종류</strong></a>로 주름의 간격과 깊이를, <a class="lookup" href="#pattern"><strong>주름 패턴</strong></a>으로 모양을 조절합니다. 몸에 밀착되는 스타킹에는 <strong>타이트 니트</strong>를 사용해 보세요.</li>
+            <li>처음 두 모드에서는 <a class="lookup" href="#fabric"><strong>원단 종류</strong></a> 항목에서 주름의 간격과 깊이를, <a class="lookup" href="#pattern"><strong>주름 패턴</strong></a> 항목에서 모양을 조절합니다. 몸에 밀착되는 스타킹에는 <strong>타이트 니트</strong> 패턴을 사용해 보세요.</li>
             <li>주름이 너무 깊으면 <a class="lookup" href="#fold-strength"><strong>주름 강도</strong></a>를 낮추세요. 주름을 무릎 가까이에 모으려면 <a class="lookup" href="#coverage"><strong>주름 영역 크기</strong></a>를 줄이세요. 조금만 굽혀도 주름이 생기게 하려면 <a class="lookup" href="#sensitivity"><strong>감도</strong></a>를 높이세요.</li>
-            <li><a class="lookup" href="#sliders-group-4"><strong>원단 신축 명암</strong></a>을 켜면 원단이 늘어나거나 모인 부분의 밝기가 달라집니다. 투명한 머티리얼은 불투명도도 바뀌므로 같은 조명에서 비교하세요.</li>
+            <li><a class="lookup" href="#sliders-group-4"><strong>원단 변형에 따른 명암</strong></a> 옵션을 켜면 원단이 늘어나거나 모인 부분의 밝기가 달라집니다. 투명한 머티리얼은 불투명도도 바뀌므로 같은 조명에서 비교하세요.</li>
           </ul>
           <figure class="tester" id="strength-preview" hidden>
-            <figcaption>Play Test 조작해 보기</figcaption>
+            <figcaption>플레이 테스트 조작해 보기</figcaption>
             <div class="workbench">
               <div class="sample" role="img" aria-label="무릎" data-src="../assets/strength.webp?v=fc391fe7498a"></div>
               <div class="controls">
-                <div class="control-title"><span>Play Test</span><button type="button" class="reset" title="초기화" aria-label="초기화"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 4.5v5h5M4 9a8.5 8.5 0 1 1 0 6"/></svg></button></div>
+                <div class="control-title"><span>플레이 테스트</span><button type="button" class="reset" title="초기화" aria-label="초기화"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 4.5v5h5M4 9a8.5 8.5 0 1 1 0 6"/></svg></button></div>
                 <button type="button" class="show" role="switch" aria-checked="true">주름 표시<span></span></button>
                 <label for="strength">주름 강도<output for="strength">1.1</output></label>
                 <input id="strength" type="range" min="0.2" max="1.9" step="0.1" value="1.1">
@@ -162,40 +168,44 @@
           </figure>
           <details class="entry" id="fit" data-names="Auto Fit|自動調整|자동 맞춤|Автоподбор" data-terms="autofit авто подбор автоподбор">
             <summary><span>자동 맞춤</span></summary>
-            <p>생성 모드에서 원단 반응, 선택한 슬롯과 마스크를 기준으로 감도, 주름 폭, 밀도, 부드러움을 맞춥니다. 조금 굽혔을 때와 깊이 굽혔을 때를 비교하고 조정한 뒤 설정을 저장하거나 노멀을 생성하세요.</p>
+            <p>생성 모드에서 원단 반응, 선택한 슬롯과 마스크를 기준으로 감도, 주름 폭, 밀도, 부드러움을 맞춥니다. 조금 굽혔을 때와 깊이 굽혔을 때를 비교하고 조정한 뒤 설정을 저장하거나 노멀 맵을 생성하세요.</p>
           </details>
           <details class="entry" id="slots" data-names="Materials|マテリアル|머티리얼|Материалы" data-terms="slots слоты материал">
             <summary><span>머티리얼</span></summary>
             <p>고급 설정에서 원단 슬롯을 선택하고 금속 부분은 해제하세요. 적어도 한 개는 선택해야 합니다. 다시 생성하면 추가한 슬롯이 보입니다. 버클과 원단이 같은 슬롯이라면 버클에 마스크를 칠하세요.</p>
           </details>
+          <details class="entry" id="replacement" data-names="Replacing a material or shader|マテリアルやシェーダーの差し替え|머티리얼 또는 셰이더 교체|Замена материала или шейдера" data-terms="material replacement material swap change shader смена материала замена материала マテリアル 変更 差し替え 머티리얼 교체 셰이더 변경 Materials マテリアル 머티리얼 Материалы Generate Normals ノーマルマップを生成 노멀 맵 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
+            <summary><span>머티리얼 또는 셰이더 교체</span></summary>
+            <p>테스트를 종료하고 의상의 Skinned Mesh Renderer에서 원래 슬롯에 새 머티리얼을 할당한 후 저장하세요. <strong>머티리얼</strong> 항목과 마스크를 확인하고 기본 자세에서 같은 행의 <strong>노멀 맵 생성</strong> 버튼을 누르세요. 색상만 바꾼 경우 미리보기에서 주름이 그대로 보일 수 있습니다. <strong>기존 주름 움직이기</strong> 모드에서 이전 주름을 재사용하려면 노멀 맵과 UV 설정이 일치해야 합니다. 셰이더나 맵을 바꿨다면 다시 생성한 뒤 결과를 확인하세요. <code>Generated</code> 폴더의 파일은 직접 할당하지 마세요. 메시도 교체했다면 연결 상태를 확인하고 필요에 따라 의상을 다시 추가하세요.</p>
+          </details>
           <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
             <summary><span>원단 반응</span></summary>
-            <p>고급 설정에서 보고서를 열면 선택한 슬롯의 반응 정점 수와 비율, 몸통 정점 수, 반응 중앙값 순으로 표시됩니다. 반응이 없는 슬롯은 가중치, 마스크, 활성 부위를 확인하세요. 자동 맞춤 후 ΔRGB는 미리보기에서 변화가 보이는 정도입니다. <strong>렌더링 불가, 형상만 사용</strong>이라면 형태만 분석한 것입니다.</p>
+            <p>고급 설정에서 보고서를 열면 선택한 슬롯의 반응 정점 수와 비율, 몸통 정점 수, 반응 중앙값 순으로 표시됩니다. 반응이 없는 슬롯은 가중치, 마스크, 활성 부위를 확인하세요. 자동 맞춤 후 ΔRGB는 미리보기에서 변화가 보이는 정도입니다. <strong>렌더링 불가, 형상만 사용</strong> 표시가 보인다면 형태만 분석한 것입니다.</p>
           </details>
         </section>
         <section id="sliders">
           <h2><span aria-hidden="true">05</span>슬라이더 가이드</h2>
           <button hidden class="expand" type="button" data-more="모든 슬라이더 펼치기" data-less="모든 슬라이더 접기">모든 슬라이더 펼치기</button>
-          <p>메시 행을 선택하고 <strong>고급 주름 설정</strong>을 열면 추가 슬라이더가 나타납니다. 옆 칸에 정확한 수치를 입력할 수 있습니다. 같은 자세에서 하나씩 바꿔 비교하세요.</p>
+          <p>메시 행을 선택하고 <strong>고급 주름 설정</strong> 항목을 열면 추가 슬라이더가 나타납니다. 옆 칸에 정확한 수치를 입력할 수 있습니다. 같은 자세에서 하나씩 바꿔 비교하세요.</p>
           <h3 id="sliders-group-1" data-names="">패턴과 깊이</h3>
-          <p><strong>원본 노멀 + 생성한 주름</strong> 및 <strong>생성한 주름만 사용</strong> 모드에서 사용합니다.</p>
-          <details class="entry" id="fabric" data-names="Fabric type|生地タイプ|원단 종류|Тип ткани" data-terms="fabric presets thin stretch soft fabric fine stretch anime stretch тип ткани пресеты Fine 細め 섬세한 Тонкая Standard 標準 스탠다드 Стандартная Soft 柔らか 부드러운 Мягкая Stylized アニメ調 스타일라이즈 Стилизованная">
+          <p><strong>원본 노멀 + 새 주름</strong> 및 <strong>생성한 주름만 사용</strong> 모드에서 사용합니다.</p>
+          <details class="entry" id="fabric" data-names="Fabric type|生地タイプ|원단 종류|Тип ткани" data-terms="fabric presets thin stretch soft fabric fine stretch anime stretch тип ткани пресеты Fine 薄手 얇은 원단 Тонкая Standard 標準 스탠다드 Стандартная Soft ソフト 부드러운 원단 Мягкая Stylized アニメ調 애니메이션풍 Стилизованная">
             <summary><span>원단 종류</span><code>4종</code></summary>
-            <p>네 가지 중에서 선택합니다. 강도를 고정하고 비교하세요. 광택이 있는 천에서 하이라이트가 잘게 끊기면 더 부드러운 원단을 선택하세요.</p><dl><dt>섬세한</dt><dd>얕은 주름이 촘촘하게 생깁니다.</dd><dt>스탠다드</dt><dd>주름 간격과 깊이가 보통입니다.</dd><dt>부드러운</dt><dd>넓고 깊은 주름이 간격을 두고 생깁니다.</dd><dt>스타일라이즈</dt><dd>주름의 입체감과 윤곽이 더 뚜렷해집니다.</dd></dl>
+            <p>네 가지 중에서 선택합니다. 강도를 고정하고 비교하세요. 광택이 있는 천에서 하이라이트가 잘게 끊기면 더 부드러운 원단을 선택하세요.</p><dl><dt>얇은 원단</dt><dd>얕은 주름이 촘촘하게 생깁니다.</dd><dt>스탠다드</dt><dd>주름 간격과 깊이가 보통입니다.</dd><dt>부드러운 원단</dt><dd>넓고 깊은 주름이 간격을 두고 생깁니다.</dd><dt>애니메이션풍</dt><dd>주름의 입체감과 윤곽이 더 뚜렷해집니다.</dd></dl>
           </details>
-          <details class="entry" id="pattern" data-names="Fold pattern|シワパターン|주름 패턴|Паттерн складок" data-terms="pattern tension classic tight knit kneecap гладкая чашечка наколенник рисунок узор Minimal ミニマル 미니멀 Минимальный Soft Classic ソフトクラシック 소프트 클래식 Мягкий классический Balanced バランス 밸런스 Сбалансированный Maximum マキシマム 맥시멈 Максимальный Tight Knit フィットニット 타이트 니트 Плотный трикотаж Tight Knit · Smooth Kneecap タイトニット・膝前のシワなし 타이트 니트 · 무릎 앞 주름 없음 Плотный трикотаж · гладкая чашечка">
+          <details class="entry" id="pattern" data-names="Fold pattern|シワのパターン|주름 패턴|Рисунок складок" data-terms="シワパターン フィットニット 패턴 складок Паттерн складок pattern tension classic tight knit kneecap гладкая чашечка наколенник рисунок узор Minimal ミニマル 미니멀 Минимальный Soft Classic ソフトクラシック 소프트 클래식 Мягкий классический Balanced バランス 밸런스 Сбалансированный Maximum マキシマム 맥시멈 Максимальный Tight Knit タイトニット 타이트 니트 Плотный трикотаж Tight Knit · Smooth Kneecap タイトニット（膝頭は滑らか） 타이트 니트 · 매끈한 무릎 앞면 Плотный трикотаж · гладкое колено">
             <summary><span>주름 패턴</span><code>6종</code></summary>
-            <p>여섯 단계로 주름 배치를 바꿉니다. 마지막 두 패턴에는 균일한 양수 스케일과 본 웨이트 두 개 이상이 필요합니다. 무릎을 약 55° 굽혀 앞뒤를 비교하세요.</p><dl><dt>미니멀</dt><dd>원단이 모이는 곳에 주름이 적고 무릎 앞쪽은 매끈합니다.</dd><dt>소프트 클래식</dt><dd>주름을 따라 옅은 잔주름이 생기고 끝으로 갈수록 흐려집니다.</dd><dt>밸런스</dt><dd>사선 주름과 무릎뼈 주변의 은은한 굴곡을 더합니다.</dd><dt>맥시멈</dt><dd>굽히는 부분에 주름이 여러 겹으로 촘촘하게 생깁니다.</dd><dt>타이트 니트</dt><dd>몸에 밀착되는 원단에 도드라진 주름이 엇갈려 생깁니다.</dd><dt>타이트 니트 · 무릎 앞 주름 없음</dt><dd>무릎 앞만 매끈하게 하고 옆과 뒤의 주름은 유지합니다.</dd></dl>
+            <p>여섯 가지 패턴 중에서 원하는 주름 모양을 선택합니다. 마지막 두 패턴을 사용하려면 각 축의 스케일을 같은 양수로 설정하고 정점 하나에 본이 두 개 이상 영향을 줄 수 있도록 설정하세요. 무릎을 약 55° 굽힌 뒤 앞뒤에서 주름을 비교해 보세요.</p><dl><dt>미니멀</dt><dd>원단이 모이는 곳에 주름이 적고 무릎 앞쪽은 매끈합니다.</dd><dt>소프트 클래식</dt><dd>주름을 따라 옅은 잔주름이 생기고 끝으로 갈수록 흐려집니다.</dd><dt>밸런스</dt><dd>사선 주름과 무릎뼈 주변의 은은한 굴곡을 더합니다.</dd><dt>맥시멈</dt><dd>굽히는 부분에 주름이 여러 겹으로 촘촘하게 생깁니다.</dd><dt>타이트 니트</dt><dd>몸에 밀착되는 원단에 도드라진 주름이 엇갈려 생깁니다.</dd><dt>타이트 니트 · 매끈한 무릎 앞면</dt><dd>무릎 앞만 매끈하게 하고 옆과 뒤의 주름은 유지합니다.</dd></dl>
           </details>
           <details class="entry" id="fold-strength" data-names="Fold strength|シワの強さ|주름 강도|Сила складок" data-terms="глубина интенсивность сила складок depth">
             <summary><span>주름 강도</span><code>0.2–1.9</code></summary>
-            <p>실루엣을 유지하면서 굽힌 부분의 깊이를 바꿉니다. 1.1에서 시작해 반사가 거칠면 0.7, 요철이 약하면 1.3을 시험하세요. 기본 자세의 주름은 원본 노멀 맵부터 확인하세요.</p>
+            <p>옷의 실루엣을 유지하면서 관절을 굽혔을 때의 주름 깊이를 조절합니다. 1.1로 시작해 광택이 있는 천에 줄무늬가 강하게 나타나면 0.7로 낮추고, 주름이 너무 얕으면 1.3으로 높여 보세요. 기본 자세에서도 주름이 보인다면 원본 노멀 맵을 먼저 확인하세요.</p>
           </details>
-          <details class="entry" id="coverage" data-names="Fold area size|シワ範囲サイズ|주름 영역 크기|Размер области складок" data-terms="coverage ширина зоны охват радиус область Fold scale シワの幅 주름 폭 Ширина складок">
+          <details class="entry" id="coverage" data-names="Fold area size|シワの範囲|주름 영역 크기|Размер области складок" data-terms="シワ範囲サイズ coverage ширина зоны охват радиус область Fold scale シワの幅 주름 폭 Ширина складок">
             <summary><span>주름 영역 크기</span><code>0.65–1.55</code></summary>
-            <p>관절에서 주름이 퍼지는 범위입니다. 1.0에서 경계를 보고 스타킹 끝까지 닿으면 0.8, 더 넓히려면 1.2를 시험하세요. 하나의 주름 폭은 <strong>주름 폭</strong>으로 조절합니다.</p>
+            <p>관절에서 주름이 퍼지는 범위입니다. 1.0에서 경계를 보고 스타킹 끝까지 닿으면 0.8, 더 넓히려면 1.2를 시험하세요. 하나의 주름 폭은 <strong>주름 폭</strong> 값으로 조절합니다.</p>
           </details>
-          <h3 id="sliders-group-2" data-names="Advanced Fold Settings|詳細シワ設定|고급 주름 설정|Расширенные настройки складок"><strong>고급 주름 설정</strong></h3>
+          <h3 id="sliders-group-2" data-names="Advanced Fold Settings|シワの詳細設定|고급 주름 설정|Расширенные настройки складок"><strong>고급 주름 설정</strong></h3>
           <p>생성 모드에서는 네 설정 모두 1.0이 기준입니다.</p>
           <details class="entry" id="sensitivity" data-names="Sensitivity|感度|감도|Чувствительность" data-terms="threshold порог угол чувствительность">
             <summary><span>감도</span><code>0.5–2.0</code></summary>
@@ -213,17 +223,17 @@
             <summary><span>부드러움</span><code>0.5–2.0</code></summary>
             <p>주름의 산과 골 사이를 부드럽게 합니다. 하이라이트가 날카로우면 1.3, 주름이 흐리면 0.8을 시험하세요. 조명을 고정하고 일시 정지해 비교하세요.</p>
           </details>
-          <h3 id="sliders-group-3" data-names="Animate Existing Folds|既存のシワを動かす|기존 주름 애니메이션|Анимация исходных складок"><strong>기존 주름 애니메이션</strong></h3>
+          <h3 id="sliders-group-3" data-names="Animate Existing Folds|既存のシワを動かす|기존 주름 움직이기|Анимация исходных складок"><strong>기존 주름 움직이기</strong></h3>
           <p>두 값으로 원본 요철 강도를 설정합니다. 이 모드에서는 패턴, 마스크, 새 아틀라스 품질이 숨겨집니다.</p>
           <details class="entry" id="rest-strength" data-names="Rest strength|静止時の強さ|기본 강도|Сила в покое" data-terms="покой в покое базовая сила rest Bent strength 曲げ時の強さ 굽힘 강도 Сила при сгибе">
             <summary><span>기본 강도</span><code>0–1</code></summary>
-            <p>0이면 기본 자세에서 해당 부위가 평평해지고 0.25면 원래 강도의 4분의 1이 남습니다. 솔기가 사라지면 높이세요. 생성 시 <strong>굽힘 강도</strong>보다 높게 적용되지 않습니다.</p>
+            <p>기본 자세에서 감지된 주름의 깊이를 조절합니다. 0이면 해당 영역의 주름이 옅어지고 0.25이면 원래 깊이의 25%가 남습니다. 생성 시 <strong>굽힘 강도</strong> 값이 상한으로 적용됩니다.</p>
           </details>
           <details class="entry" id="bent-strength" data-names="Bent strength|曲げ時の強さ|굽힘 강도|Сила при сгибе" data-terms="сила при сгибе bend bent">
             <summary><span>굽힘 강도</span><code>0.2–1.9</code></summary>
-            <p>완전히 굽혔을 때의 강도입니다. 1.0은 원래 깊이, 1.1은 조금 더 강한 깊이입니다. 은은한 효과는 기본 0.4와 굽힘 0.85를 시험하세요. 두 값이 같으면 강도 차이가 사라집니다.</p>
+            <p>관절을 완전히 굽혔을 때의 주름 깊이입니다. 1은 원래 깊이이고 1.1은 조금 더 깊습니다. 은은한 효과를 원한다면 기본 자세에서 0.4, 굽혔을 때 0.85를 사용해 보세요. 두 값이 같으면 깊이가 바뀌지 않습니다.</p>
           </details>
-          <h3 id="sliders-group-4" data-names="Fabric stretch &amp; gather|生地の伸縮シェーディング|원단 신축 명암|Натяжение и сборка ткани"><strong>원단 신축 명암</strong></h3>
+          <h3 id="sliders-group-4" data-names="Fabric stretch &amp; gather|生地の伸縮による陰影|원단 변형에 따른 명암|Натяжение и сборка ткани"><strong>원단 변형에 따른 명암</strong></h3>
           <p>고급 설정에서 켜세요. 눈금의 표시가 기본값입니다. 초기화 화살표로 해당 값만 되돌릴 수 있습니다.</p>
           <details class="entry" id="gather" data-names="Gather darkening|縮んだ部分の暗さ|모인 부분 어둡게|Затемнение в сборках" data-terms="затемнение сборка сжатие shadows">
             <summary><span>모인 부분 어둡게</span><code>0–5</code></summary>
@@ -251,97 +261,97 @@
             <summary><span>경도</span><code>0–100%</code></summary>
             <p>브러시 경계의 부드러움을 정합니다. 초기값은 45%입니다. 낮으면 부드럽고 100%에서는 선명합니다. 면 하나만 고르려면 Tri를 사용하세요.</p>
           </details>
-          <details class="entry" id="overlay-opacity" data-names="Overlay Opacity|オーバーレイ濃度|오버레이 투명도|Непрозрачность" data-terms="mask overlay видимость наложения непрозрачность наложения">
-            <summary><span>오버레이 투명도 <small>· 표시</small></span><code>10–100%</code></summary>
+          <details class="entry" id="overlay-opacity" data-names="Overlay Opacity|オーバーレイの不透明度|오버레이 불투명도|Непрозрачность" data-terms="mask overlay видимость наложения непрозрачность наложения">
+            <summary><span>오버레이 불투명도 <small>· 표시</small></span><code>10–100%</code></summary>
             <p>색상 오버레이의 표시 강도입니다. 초기값은 78%입니다. 솔기를 보려면 낮추고 빠진 부분을 찾으려면 높이세요. 정점 보호와 생성 결과는 그대로입니다.</p>
           </details>
-          <h3 id="sliders-group-6" data-names="">Play Test</h3>
-          <details class="entry" id="preview-strength" data-names="Fold strength in Play Test|Play Test の Fold strength|Play Test의 Fold strength|Fold strength в Play Test" data-terms="test strength strength preview тест сила складок">
-            <summary><span>Play Test의 Fold strength</span><code>0.2–1.9</code></summary>
-            <p>테스트 복사본의 강도를 임시로 바꾸고 Show folds를 켭니다. 관절을 굽힌 상태에서 값을 정한 뒤 Stop을 누르고 대상 메시에 입력해 다시 생성하세요. 이 페이지의 체험은 렌더링한 이미지를 사용합니다.</p>
+          <h3 id="sliders-group-6" data-names="Play Test|プレイテスト|플레이 테스트|Тест в Play Mode"><strong>플레이 테스트</strong></h3>
+          <details class="entry" id="preview-strength" data-names="Fold strength in Play Test|テスト中のシワの強さ|테스트 중 주름 강도|Сила складок в режиме теста" data-terms="test strength strength preview тест сила складок Show folds シワを表示 주름 표시 Показать складки">
+            <summary><span>테스트 중 <strong>주름 강도</strong></span><code>0.2–1.9</code></summary>
+            <p>테스트용 복사본의 주름 강도만 임시로 바뀌고 <strong>주름 표시</strong> 옵션이 켜집니다. 관절을 굽힌 상태에서 값을 정한 뒤 테스트를 종료하세요. 대상 메시의 설정에 같은 값을 입력하고 다시 생성하세요. 이 페이지의 예시는 미리 렌더링한 이미지로 구성되어 있습니다.</p>
           </details>
         </section>
         <section id="areas">
           <h2><span aria-hidden="true">06</span>영역과 마스크</h2>
           <ul>
-            <li>생성 후 <strong>주름 영역 편집</strong> 또는 <strong>영역</strong> 버튼을 누릅니다. 좌우로 드래그해 아바타를 회전하고 원하는 부위를 클릭해 선택하거나 해제합니다. 녹색은 선택된 영역이고 빨간 자물쇠는 선택할 수 없는 영역입니다. <strong>Apply</strong>를 누르면 이 Garment Patch 전체에 적용됩니다.</li>
-            <li>무릎만 조절하려면 주름을 생성한 뒤 미리보기의 화살표로 무릎을 선택합니다. 설정을 바꾸고 <a class="lookup" href="#area-settings"><strong>현재 영역에 저장</strong></a> 버튼을 누릅니다. 양쪽을 함께 저장하려면 <strong>L⇄R</strong>을 켭니다. 마지막으로 노멀을 다시 생성합니다.</li>
-            <li>딱딱한 버클처럼 주름을 제외할 부분이 있으면 새 주름을 만드는 두 모드 중 하나에서 메시를 선택합니다. <a class="lookup" href="#paint"><strong>마스크 칠하기</strong></a>를 열고 <strong>브러시</strong>(<code>B</code>)로 버클을 칠합니다. <strong>지우기</strong>(<code>E</code>)로 보호를 해제할 수 있습니다. <strong>저장 후 닫기</strong>를 누르고 인스펙터에서 노멀을 다시 생성합니다.</li>
+            <li>생성 후 <strong>주름 영역 편집</strong> 또는 <strong>영역</strong> 버튼을 누릅니다. 좌우로 드래그해 아바타를 회전하고 원하는 부위를 클릭해 선택하거나 해제합니다. 녹색은 선택된 영역이고 빨간 자물쇠는 선택할 수 없는 영역입니다. <strong>적용</strong> 버튼을 누르면 이 Garment Patch 전체에 적용됩니다.</li>
+            <li>무릎만 조절하려면 주름을 생성한 뒤 미리보기의 화살표로 무릎을 선택합니다. 설정을 바꾸고 <a class="lookup" href="#area-settings"><strong>현재 영역에 저장</strong></a> 버튼을 누릅니다. 양쪽을 함께 저장하려면 <strong>L⇄R</strong>을 켭니다. 마지막으로 노멀 맵을 다시 생성합니다.</li>
+            <li>딱딱한 버클처럼 주름을 제외할 부분이 있으면 새 주름을 만드는 두 모드 중 하나에서 메시를 선택합니다. <a class="lookup" href="#paint"><strong>마스크 칠하기</strong></a> 창을 열고 <strong>브러시</strong>(<code>B</code>)로 버클을 칠합니다. <strong>지우기</strong>(<code>E</code>)로 보호를 해제할 수 있습니다. <strong>저장 후 닫기</strong> 버튼을 누르면 마스크가 컴포넌트에 저장됩니다. 인스펙터에서 노멀 맵을 다시 생성한 후 씬을 저장하세요.</li>
           </ul>
           <figure class="example">
             <img loading="lazy" decoding="async" src="../assets/area.webp" width="1300" height="617" alt="Unity 미리보기의 팔꿈치 영역">
             <figcaption><span class="cross"></span>Unity 미리보기의 팔꿈치 영역</figcaption>
           </figure>
-          <details class="entry" id="zone-list" data-names="Edit Fold Area|シワ領域を編集|주름 영역 편집|Области складок" data-terms="зоны области живот колени локти плечи лодыжки запястья бедра бока голеностоп туловище upper torso left right hips knees elbows ankles abdomen Edit Fold Area シワ領域を編集 주름 영역 편집 Области складок Knee L 左ひざ 왼무릎 Колено Л Knee R 右ひざ 오른무릎 Колено П Ankle L 左足首 왼발목 Лодыжка Л Ankle R 右足首 오른발목 Лодыжка П Elbow L 左ひじ 왼팔꿈치 Локоть Л Elbow R 右ひじ 오른팔꿈치 Локоть П Wrist L 左手首 왼손목 Запястье Л Wrist R 右手首 오른손목 Запястье П Shoulder L 左肩 왼어깨 Плечо Л Shoulder R 右肩 오른어깨 Плечо П Hip L 左腰 왼골반 Бедро Л Hip R 右腰 오른골반 Бедро П Abdomen 腹部 복부 Живот Chest 胸部 상체 Грудь Flank L 左わき腹 왼옆구리 Бок Л Flank R 右わき腹 오른옆구리 Бок П Back 背中 등 Спина">
+          <details class="entry" id="zone-list" data-names="Edit Fold Area|シワ領域を編集|주름 영역 편집|Области складок" data-terms="зоны области живот колени локти плечи лодыжки запястья бедра бока голеностоп туловище upper torso left right hips knees elbows ankles abdomen Edit Fold Area シワ領域を編集 주름 영역 편집 Области складок Knee L 左膝 왼쪽 무릎 Колено Л Knee R 右膝 오른쪽 무릎 Колено П Ankle L 左足首 왼쪽 발목 Лодыжка Л Ankle R 右足首 오른쪽 발목 Лодыжка П Elbow L 左肘 왼쪽 팔꿈치 Локоть Л Elbow R 右肘 오른쪽 팔꿈치 Локоть П Wrist L 左手首 왼쪽 손목 Запястье Л Wrist R 右手首 오른쪽 손목 Запястье П Shoulder L 左肩 왼쪽 어깨 Плечо Л Shoulder R 右肩 오른쪽 어깨 Плечо П Hip L 左股関節 왼쪽 고관절 Бедро Л Hip R 右股関節 오른쪽 고관절 Бедро П Abdomen 腹部 복부 Живот Chest 胸部 가슴 Грудь Flank L 左わき腹 왼쪽 옆구리 Бок Л Flank R 右わき腹 오른쪽 옆구리 Бок П Back 背中 등 Спина">
             <summary><span>주름 영역 편집</span></summary>
-            <p>실루엣에서 <strong>주름 영역 편집</strong>을 여세요. 양쪽 무릎, 발목, 팔꿈치, 손목, 어깨, 골반, 옆구리와 복부, 상체, 등까지 17개입니다. 의상과 생성 데이터에 따라 사용할 수 있는 부위가 달라집니다.</p>
+            <p>실루엣에서 <strong>주름 영역 편집</strong> 창을 여세요. 양쪽 무릎, 발목, 팔꿈치, 손목, 어깨, 골반, 옆구리와 복부, 상체, 등까지 17개입니다. 의상과 생성 데이터에 따라 사용할 수 있는 부위가 달라집니다.</p>
           </details>
-          <details class="entry" id="enable-areas" data-names="Enable areas across the patch|コンポーネント全体の部位選択|컴포넌트 전체 부위 선택|Включение зон для всего компонента" data-terms="all clear apply cancel refresh выбрать все отключить зоны">
+          <details class="entry" id="enable-areas" data-names="Enable areas across the patch|コンポーネント全体の部位選択|컴포넌트 전체 부위 선택|Включение зон для всего компонента" data-terms="all clear apply cancel refresh выбрать все отключить зоны All すべて 전체 선택 Все Clear 全解除 전체 해제 Снять все Apply 適用 적용 Применить Refresh 再読み込み 새로고침 Обновить Cancel キャンセル 취소 Отмена">
             <summary><span>컴포넌트 전체 부위 선택</span></summary>
-            <p>All은 가능한 부위를 모두 선택합니다. Clear 후 Apply를 누르면 모두 비활성화됩니다. Refresh는 미적용 선택을 버리고 아바타를 다시 읽습니다. 자세나 설정이 바뀌면 사용하세요. Cancel은 선택을 적용하지 않고 닫습니다.</p>
+            <p><strong>전체 선택</strong> 버튼으로 선택 가능한 영역을 모두 선택합니다. 전부 끄려면 <strong>전체 해제</strong> 버튼을 누른 뒤 <strong>적용</strong> 버튼을 누르세요. 자세나 설정이 바뀌었다면 <strong>새로고침</strong> 버튼으로 아바타를 다시 불러오세요. 아직 적용하지 않은 선택은 사라집니다. <strong>취소</strong> 버튼은 선택을 적용하지 않고 창을 닫습니다.</p>
           </details>
-          <details class="entry" id="area-settings" data-names="Save for Current Area|現在の領域に保存|현재 영역에 저장|Сохранить для текущей зоны" data-terms="local override area settings symmetry L R зеркально симметрия слева справа настройка зоны">
+          <details class="entry" id="area-settings" data-names="Save for Current Area|現在の領域に保存|현재 영역에 저장|Сохранить для текущей зоны" data-terms="local override area settings symmetry L R зеркально симметрия слева справа настройка зоны Area settings 領域の設定 영역 설정 Настройки зон Symmetry 対称 대칭 Симметрия">
             <summary><span>현재 영역에 저장</span></summary>
-            <p>생성 후 미리보기에서 부위를 고르거나 Area Settings의 Mesh를 선택하고 부위를 클릭하세요. 원단, 패턴, 요철, 음영을 조절합니다. L⇄R로 양쪽을 함께 저장합니다. 저장 후 다시 생성하세요. 노멀 모드와 해상도는 메시 전체에 적용됩니다.</p>
+            <p>생성 후 미리보기에서 영역을 선택하거나 <strong>영역 설정</strong> 창에서 메시를 선택한 뒤 영역을 클릭하세요. 원단, 패턴, 굴곡, 명암을 조절합니다. 양쪽을 함께 저장하려면 인스펙터의 L⇄R 또는 설정 창의 <strong>대칭</strong> 옵션을 켜세요. 설정을 저장하고 다시 생성하세요. 노멀 맵 모드와 해상도는 메시 전체에 적용됩니다.</p>
           </details>
-          <details class="entry" id="area-status" data-names="Reading area status|部位の設定状態|부위 설정 상태|Состояние настроек зоны" data-terms="inherits mesh settings saved needs generate normals custom local status индивидуальные параметры Generate Normals 法線を生成 노멀 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 애니메이션 Анимация исходных складок">
+          <details class="entry" id="area-status" data-names="Reading area status|部位の設定状態|부위 설정 상태|Состояние настроек зоны" data-terms="inherits mesh settings saved needs generate normals custom local status индивидуальные параметры Area settings 領域の設定 영역 설정 Настройки зон Using mesh settings メッシュの設定を使用 메시 설정 사용 Как у меша Custom 個別設定 개별 설정 Свои Saved · regenerate 保存済み・要再生成 저장됨 · 다시 생성 필요 Нужна генерация Generate Normals ノーマルマップを生成 노멀 맵 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>부위 설정 상태</span></summary>
-            <p>Area Settings에서 Inherits mesh settings는 메시 설정을 따르고 Custom은 개별 값을 사용합니다. Saved · needs Generate Normals는 값이 저장되었으며 결과를 갱신하려면 <strong>노멀 생성</strong>을 실행해야 한다는 뜻입니다. <strong>기존 주름 애니메이션</strong>에서는 부위별 요철을 조정할 수 없습니다.</p>
+            <p><strong>영역 설정</strong> 창에 <strong>메시 설정 사용</strong> 표시가 있으면 메시 설정을 그대로 사용합니다. <strong>개별 설정</strong> 표시는 해당 영역의 값이 따로 있다는 뜻입니다. <strong>저장됨 · 다시 생성 필요</strong> 상태라면 값은 저장되어 있으므로 <strong>노멀 맵 생성</strong> 버튼을 눌러 반영하세요. <strong>기존 주름 움직이기</strong> 모드에서는 영역별 굴곡을 조절할 수 없습니다.</p>
           </details>
-          <details class="entry" id="reset-area" data-names="Return to mesh settings|メッシュ設定に戻す|메시 설정으로 복원|Сброс и возврат к настройкам меша" data-terms="reset to mesh settings discard draft back to enable areas сброс зоны">
+          <details class="entry" id="reset-area" data-names="Return to mesh settings|メッシュ設定に戻す|메시 설정으로 복원|Сброс и возврат к настройкам меша" data-terms="reset to mesh settings discard draft back to enable areas сброс зоны Discard edits 変更を破棄 변경 취소 Отменить правки Use mesh settings メッシュ設定に戻す 메시 설정으로 복원 Как у меша Back to selection 領域の選択に戻る 영역 선택으로 돌아가기 К выбору зон">
             <summary><span>메시 설정으로 복원</span></summary>
-            <p>Discard Draft는 저장하지 않은 부위 편집을 취소합니다. Reset to Mesh Settings나 부위 초기화 아이콘은 개별 설정을 없앱니다. 먼저 L⇄R을 확인하세요. 저장하거나 취소한 뒤 메시를 바꾸세요. Back to Enable Areas로 전체 선택에 돌아갑니다.</p>
+            <p><strong>변경 취소</strong> 버튼은 영역에 저장하지 않은 변경 사항을 취소합니다. <strong>메시 설정으로 복원</strong> 버튼이나 초기화 아이콘은 개별 설정을 지웁니다. 먼저 대칭 설정을 확인하세요. 메시를 바꾸기 전에 변경 사항을 저장하거나 취소하세요. <strong>영역 선택으로 돌아가기</strong> 버튼을 누르면 전체 영역 선택 화면으로 돌아갑니다.</p>
           </details>
         </section>
         <section id="mask">
           <h2><span aria-hidden="true">07</span>마스크 칠하기</h2>
-          <p>메시를 선택하고 <strong>마스크 칠하기</strong>를 여세요. 빨강은 보호, 초록은 주름이 생기는 곳, 회색은 반응이 없는 곳입니다. <strong>기존 주름 애니메이션</strong>에서는 사용할 수 없습니다.</p>
+          <p>메시를 선택하고 <strong>마스크 칠하기</strong> 창을 여세요. 빨강은 보호, 초록은 주름이 생기는 곳, 회색은 반응이 없는 곳입니다. <strong>기존 주름 움직이기</strong> 모드에서는 사용할 수 없습니다.</p>
           <details class="entry" id="mask-view" data-names="3D and UV views|3D と UV 表示|3D와 UV 보기|Виды 3D и UV" data-terms="navigation F1 F2 F3 UV zoom">
             <summary><span>3D와 UV 보기</span></summary>
             <p>F1은 3D, F2는 분할, F3은 UV 전개도입니다. 휠로 확대하고 가운데 드래그로 이동합니다. 3D에서 오른쪽 또는 Alt + 왼쪽 드래그로 회전하고 Alt + 오른쪽으로 확대합니다. 2D에서 Alt + 왼쪽은 이동입니다. F로 두 시점을 초기화합니다.</p>
           </details>
-          <details class="entry" id="paint" data-names="Brush and Erase|ブラシと消す|브러시와 지우기|Кисть и Ластик" data-terms="brush erase eraser B E X Shift кисть ластик стирать Ignore Backfacing 裏面を無視 뒷면 무시 Без обратной стороны">
-            <summary><span><strong>브러시</strong>와 <strong>지우기</strong></span></summary>
-            <p>B를 선택하고 왼쪽 버튼으로 보호를 칠하고 E로 지웁니다. X로 전환하고 Shift로 잠시 반대로 칠합니다. <strong>뒷면 무시</strong>로 반대쪽 면을 제외하세요. 크기, 불투명도, 경도는 슬라이더 가이드를 참고하세요.</p>
+          <details class="entry" id="paint" data-names="Brush and Erase|ブラシと消しゴム|브러시 및 지우기|Кисть и Ластик" data-terms="brush erase eraser B E X Shift кисть ластик стирать Ignore Backfacing 裏面を無視 뒷면 무시 Без обратной стороны">
+            <summary><span><strong>브러시</strong> 및 <strong>지우기</strong></span></summary>
+            <p>B 키로 브러시를 선택하고 마우스 왼쪽 버튼을 누른 채 주름을 넣지 않을 영역을 칠하세요. E 키를 누르면 지우개가 선택됩니다. X 키로 두 도구를 전환할 수 있고, Shift 키를 누르고 있는 동안에는 브러시와 지우개의 기능이 서로 바뀝니다. <strong>뒷면 무시</strong> 옵션을 켜면 카메라 반대쪽을 향한 면은 칠해지지 않습니다.</p>
           </details>
-          <details class="entry" id="faces" data-names="Faces and UV islands|面と UV アイランド|면과 UV 아일랜드|Грани и UV-острова" data-terms="tri triangle quad island poly полигон треугольник остров заливка P T G Tri 三角面 삼각 Треуг. Quad 四角面 쿼드 Квад Island 島塗り 아일랜드 Остров">
+          <details class="entry" id="faces" data-names="Faces and UV islands|面と UV アイランド|면과 UV 아일랜드|Грани и UV-острова" data-terms="tri triangle quad island poly полигон треугольник остров заливка P T G Tri 三角面 삼각형 Треуг. Quad 四角面 사각형 Квад Island アイランド 아일랜드 Остров">
             <summary><span>면과 UV 아일랜드</span></summary>
-            <p>T는 <strong>삼각</strong>으로 삼각형 하나, P는 <strong>쿼드</strong>로 짝이 있는 두 면, G는 <strong>아일랜드</strong>로 UV 아일랜드 전체를 선택합니다. 클릭으로 보호하고 Shift + 클릭으로 해제합니다. 저장 전 와이어프레임을 확인하세요.</p>
+            <p>T는 <strong>삼각형</strong> 도구로 삼각형 하나, P는 <strong>사각형</strong> 도구로 짝이 있는 두 면, G는 <strong>아일랜드</strong> 도구로 UV 아일랜드 전체를 선택합니다. 클릭으로 보호하고 Shift + 클릭으로 해제합니다. 저장 전 와이어프레임을 확인하세요.</p>
           </details>
           <details class="entry" id="mask-display" data-names="Viewport Display|表示設定|뷰포트 표시|Отображение" data-terms="wireframe overlay context mask only symmetry Symmetry 対称 대칭 Симметрия Overlay オーバーレイ 오버레이 Наложение Mask マスク 마스크 Маска Show Fold Zones シワ範囲を表示 주름 영역 표시 Показать зоны складок Show Avatar Context アバターを表示 아바타 표시 Показать аватар Wireframe ワイヤーフレーム 와이어프레임 Сетка">
             <summary><span>뷰포트 표시</span></summary>
-            <p>M은 3D 획의 <strong>대칭</strong>을, C는 <strong>오버레이</strong>와 <strong>마스크</strong>를 전환합니다. <strong>주름 영역 표시</strong>는 반응 부위, <strong>아바타 표시</strong>는 주변 아바타, <strong>와이어프레임</strong>은 모서리를 보여 줍니다. 저장 전 양쪽을 확인하세요.</p>
+            <p>M은 3D 획의 <strong>대칭</strong> 옵션을, C는 <strong>오버레이</strong> 모드와 <strong>마스크</strong> 모드를 전환합니다. <strong>주름 영역 표시</strong> 옵션은 반응 부위, <strong>아바타 표시</strong> 옵션은 주변 아바타, <strong>와이어프레임</strong> 옵션은 모서리를 보여 줍니다. 저장 전 양쪽을 확인하세요.</p>
           </details>
           <details class="entry" id="mask-actions" data-names="Mask Actions|マスク操作|마스크 작업|Операции с маской" data-terms="fill invert smooth clear mask инверсия сглаживание залить очистить маску Fill All 全保護 전체 채우기 Залить всё Clear mask マスクを消去 마스크 지우기 Очистить маску Invert 反転 반전 Инвертировать Smooth 平滑 부드럽게 Сглаж.">
             <summary><span>마스크 작업</span></summary>
-            <p><strong>전체 채우기</strong>로 전체를 보호한 뒤 필요한 부분만 지우세요. <strong>마스크 지우기</strong>는 보호를 없애고 <strong>반전</strong>은 반전하며 <strong>부드럽게</strong>는 전체 경계를 부드럽게 합니다. Ctrl+Z는 실행 취소, Ctrl+Y는 다시 실행입니다.</p>
+            <p><strong>전체 채우기</strong> 버튼으로 전체를 보호한 뒤 필요한 부분만 지우세요. <strong>마스크 지우기</strong> 버튼은 보호를 없애고 <strong>반전</strong> 버튼은 반전하며 <strong>부드럽게</strong> 버튼은 전체 경계를 부드럽게 합니다. Ctrl+Z는 실행 취소, Ctrl+Y는 다시 실행입니다.</p>
           </details>
           <details class="entry" id="save-mask" data-names="Save &amp; Close|保存して閉じる|저장 후 닫기|Сохранить и закрыть" data-terms="ctrl s mask save сохранение маски Save 保存 저장 Сохранить Save &amp; Close 保存して閉じる 저장 후 닫기 Сохранить и закрыть">
             <summary><span>저장 후 닫기</span></summary>
-            <p><strong>저장</strong>이나 Ctrl+S로 컴포넌트에 기록하고 편집을 계속합니다. <strong>저장 후 닫기</strong>는 저장 후 닫습니다. 다시 생성하고 씬을 저장하세요. 원본 메시의 정점 구성이 바뀌면 기존 마스크를 지우고 다시 칠하세요.</p>
+            <p><strong>저장</strong> 버튼이나 Ctrl+S로 컴포넌트에 기록하고 편집을 계속합니다. <strong>저장 후 닫기</strong> 버튼은 저장 후 닫습니다. 다시 생성하고 씬을 저장하세요. 원본 메시의 정점 구성이 바뀌면 기존 마스크를 지우고 다시 칠하세요.</p>
           </details>
         </section>
         <section id="save">
           <h2><span aria-hidden="true">08</span>저장과 일괄 생성</h2>
           <dl>
             <dt>메시 한 개</dt>
-            <dd>별표는 저장되지 않은 변경 사항이 있다는 뜻입니다. 해당 행을 선택하고 <strong>노멀 생성</strong> 버튼을 누르거나 행의 빨간 화살표를 클릭합니다. 생성에 성공하면 변경 사항이 저장됩니다. 설정만 저장하려면 <strong>현재 메시 설정 저장</strong> 버튼을 누릅니다.</dd>
+            <dd>별표는 저장되지 않은 변경 사항이 있다는 뜻입니다. 해당 행을 선택하고 <strong>노멀 맵 생성</strong> 버튼을 누르거나 행의 빨간 화살표를 클릭합니다. 생성에 성공하면 변경 사항이 저장됩니다. 설정만 저장하려면 <strong>현재 메시 설정 저장</strong> 버튼을 누릅니다.</dd>
             <dt>메시 여러 개</dt>
-            <dd><strong>모든 메시에 적용</strong> 버튼은 각 메시의 마스크와 머티리얼 선택을 유지하면서 프로필과 입체감 설정을 복사합니다. 선택한 행을 다시 클릭해 선택을 해제하고 <strong>노멀 생성</strong> 버튼을 누르면 별표가 있는 행을 제외한 나머지 행을 일괄 처리합니다.</dd>
+            <dd><strong>모든 메시에 적용</strong> 버튼은 각 메시의 마스크와 머티리얼 선택을 유지하면서 프로필과 입체감 설정을 복사합니다. 선택한 행을 다시 클릭해 선택을 해제하고 <strong>노멀 맵 생성</strong> 버튼을 누르면 별표가 있는 행을 제외한 나머지 행을 일괄 처리합니다.</dd>
             <dt>결과 파일</dt>
-            <dd><strong>생성됨</strong> 버튼으로 결과 폴더를 엽니다. 행의 ×를 누르면 목록에서 해당 메시가 빠집니다. 아바타의 원본 메시와 머티리얼은 그대로 유지됩니다. 설정이 끝나면 씬을 저장합니다.</dd>
+            <dd><strong>결과 폴더</strong> 버튼으로 결과 폴더를 엽니다. 행의 ×를 누르면 목록에서 해당 메시가 빠집니다. 아바타의 원본 메시와 머티리얼은 그대로 유지됩니다. 설정이 끝나면 씬을 저장합니다.</dd>
           </dl>
-          <details class="entry" id="drafts" data-names="Drafts, reset and discard|下書き、リセット、破棄|임시 변경, 초기화 및 취소|Черновик, сброс и отмена" data-terms="draft save mesh reset garment discard черновик сбросить отменить Reset garment 衣装をリセット 의상 초기화 Сброс одежды Discard draft 変更を破棄 초안 취소 Отменить правки Save settings for current mesh 選択中のメッシュに設定を保存 현재 메시 설정 저장 Сохранить настройки меша">
+          <details class="entry" id="drafts" data-names="Drafts, reset and discard|下書き、リセット、破棄|임시 변경, 초기화 및 취소|Черновик, сброс и отмена" data-terms="draft save mesh reset garment discard черновик сбросить отменить Reset garment 衣装をリセット 의상 초기화 Сброс одежды Discard draft 変更を破棄 변경 취소 Отменить правки Save settings for current mesh 選択中のメッシュに設定を保存 현재 메시 설정 저장 Сохранить настройки меша">
             <summary><span>임시 변경, 초기화 및 취소</span></summary>
-            <p><strong>의상 초기화</strong>는 임시 설정을 기본값으로 되돌립니다. 재질 선택, 부위 및 마스크는 유지됩니다. 마지막 저장 값으로 돌아가려면 <strong>초안 취소</strong>를 누르세요. 생성 없이 변경을 확정하려면 <strong>현재 메시 설정 저장</strong>을 누르세요.</p>
+            <p><strong>의상 초기화</strong> 버튼은 임시 설정을 기본값으로 되돌립니다. 머티리얼 선택, 부위 및 마스크는 유지됩니다. 마지막 저장 값으로 돌아가려면 <strong>변경 취소</strong> 버튼을 누르세요. 생성 없이 변경을 확정하려면 <strong>현재 메시 설정 저장</strong> 버튼을 누르세요.</p>
           </details>
           <details class="entry" id="batch" data-names="Apply for all meshes|全メッシュに適用|모든 메시에 적용|Применить ко всем мешам" data-terms="batch copy profile пакетно скопировать">
             <summary><span>모든 메시에 적용</span></summary>
             <p>선택한 행의 프로필과 요철 설정을 다른 메시와 그 임시 설정에 덮어씁니다. 부위, 마스크, 슬롯은 개별 설정을 유지합니다. 일괄 생성 전에 별표가 있는 행은 각각 확인하고 저장하세요.</p>
           </details>
-          <details class="entry" id="generate" data-names="Generate Normals|法線を生成|노멀 생성|Сгенерировать нормали" data-terms="regenerate bake blend shapes blendshapes повторить генерацию">
-            <summary><span>노멀 생성</span></summary>
-            <p>옷의 핏, 본 가중치 또는 블렌드 셰이프를 바꿨다면 아바타를 기본 자세로 되돌리세요. 핏을 확인하고 다시 생성하세요. 실패한 행의 메시지를 확인하고 원인을 수정한 뒤 빨간 화살표로 해당 행만 다시 생성할 수 있습니다.</p>
+          <details class="entry" id="generate" data-names="Generate Normals|ノーマルマップを生成|노멀 맵 생성|Сгенерировать нормали" data-terms="regenerate bake blend shapes blendshapes повторить генерацию">
+            <summary><span>노멀 맵 생성</span></summary>
+            <p>머티리얼, 의상의 핏, 본 웨이트 또는 블렌드 셰이프를 바꿨다면 변경 사항을 저장하고 기본 자세에서 다시 생성하세요. SDK가 프로젝트 품질 설정을 변경했다면 Skin Weights 제한을 확인하세요. 오류가 나면 해당 행의 메시지를 보고 원인을 해결한 뒤 빨간 화살표로 그 행만 다시 생성하세요.</p>
           </details>
         </section>
         <section id="test">
@@ -351,17 +361,17 @@
             <figcaption><span class="cross"></span>팔꿈치를 굽힐 때 생기는 소매 주름</figcaption>
           </figure>
           <ol>
-            <li><strong>플레이 테스트</strong> 버튼을 누릅니다. <strong>Scene</strong> 뷰에서 관절을 나타내는 점을 선택하고 <strong>Rotate</strong>로 다리를 굽힙니다. 자세를 유지한 채 <strong>Show folds</strong>를 켰다 껐다 하며 비교합니다.</li>
-            <li><strong>Reset pose</strong>를 눌러 처음 자세로 돌아간 뒤 <strong>Stop</strong>으로 종료합니다. 설정이나 의상의 핏을 바꿨다면 기본 자세에서 노멀을 다시 생성합니다.</li>
+            <li><strong>플레이 테스트</strong> 버튼을 누릅니다. <strong>Scene</strong> 뷰에서 관절을 나타내는 점을 선택하고 <strong>회전</strong> 도구로 다리를 굽힙니다. 자세를 유지한 채 <strong>주름 표시</strong> 옵션을 켜고 끄며 비교합니다.</li>
+            <li><strong>포즈 초기화</strong> 버튼을 눌러 처음 자세로 돌아간 뒤 <strong>중지</strong> 버튼으로 종료합니다. 설정이나 의상의 핏을 바꿨다면 기본 자세에서 노멀 맵을 다시 생성합니다.</li>
             <li>Dynamic Folds 컴포넌트를 켠 상태에서 VRChat SDK의 <strong>Build &amp; Test</strong>로 아바타를 확인합니다. 빌드할 때 SDK 또는 NDMF가 아바타 복사본에 결과를 적용하므로 <code>Generated</code> 폴더의 파일을 직접 할당할 필요가 없습니다.</li>
           </ol>
-          <details class="entry" id="pose" data-names="Play Test|プレイテスト|플레이 테스트|Тест в Play Mode" data-terms="rotate move reset pose show folds scene view поза стоп Stop Test テスト停止 테스트 중지 Остановить тест">
+          <details class="entry" id="pose" data-names="Play Test|プレイテスト|플레이 테스트|Тест в Play Mode|Show folds|シワを表示|주름 표시|Показать складки|Reset pose|ポーズをリセット|포즈 초기화|Сбросить позу|Rotate|回転|회전|Вращение|Move|移動|이동|Перемещение|Stop|停止|중지|Стоп" data-terms="rotate move reset pose show folds scene view поза стоп Play Test プレイテスト 플레이 테스트 Тест в Play Mode Rotate 回転 회전 Вращение Move 移動 이동 Перемещение Show folds シワを表示 주름 표시 Показать складки Reset pose ポーズをリセット 포즈 초기화 Сбросить позу Stop 停止 중지 Стоп Stop Test テスト停止 테스트 중지 Остановить тест">
             <summary><span>플레이 테스트</span></summary>
-            <p>별도의 씬에서 아바타 복사본을 엽니다. Scene 뷰의 관절 점을 선택하고 Rotate로 회전하거나 Move로 이동합니다. 같은 자세에서 Show folds를 켜고 끄세요. Reset pose로 모든 관절을 복원합니다. Stop 또는 <strong>테스트 중지</strong>로 테스트를 마칩니다.</p>
+            <p><strong>플레이 테스트</strong> 버튼을 누르면 별도 씬에 미리보기용 아바타 복사본이 생성됩니다. 씬 뷰에서 관절을 나타내는 점을 선택하고 <strong>회전</strong> 또는 <strong>이동</strong> 도구로 움직이세요. 같은 자세에서 <strong>주름 표시</strong> 옵션을 켜고 끄며 비교하세요. <strong>포즈 초기화</strong> 버튼으로 모든 관절을 원래 위치로 되돌릴 수 있습니다. <strong>중지</strong> 또는 <strong>테스트 중지</strong> 버튼으로 종료하세요.</p>
           </details>
           <details class="entry" id="build" data-names="Before upload|アップロード前の確認|업로드 전 확인|Проверка перед загрузкой" data-terms="vrchat sdk ndmf upload сборка загрузка">
             <summary><span>업로드 전 확인</span></summary>
-            <p>컴포넌트를 꺼도 Play Test는 작동하지만 빌드에서는 제외됩니다. 오브젝트와 컴포넌트를 켜고 목록을 확인한 뒤 씬을 저장하세요. Build &amp; Test를 실행해 월드 조명에서 Unity 미리보기와 비교하세요.</p>
+            <p>컴포넌트가 꺼져 있어도 테스트는 가능하지만 빌드에는 반영되지 않습니다. 오브젝트와 컴포넌트를 켜고 씬을 저장한 뒤 VRChat SDK의 Build &amp; Test로 확인하세요. Poiyomi를 사용할 때는 ThryEditor의 기본 자동 잠금 절차가 필요합니다. AssetBundle을 직접 만들면 잠기지 않은 셰이더가 제외될 수 있습니다. 검증 단계에서 빌드가 중단되면 ThryEditor 설치 상태와 Console 메시지를 확인하세요.</p>
           </details>
         </section>
         <section id="maintenance">
@@ -373,48 +383,48 @@
           <h3 id="maintenance-group-1" data-names="Compatibility &amp; Mesh Options|互換性・メッシュ設定|호환성 및 메시 옵션|Совместимость и настройки меша"><strong>호환성 및 메시 옵션</strong></h3>
           <details class="entry" id="overlap" data-names="Auto-fix overlapping layout|UV重なりを自動修正|겹치는 UV 자동 수정|Авто-исправление наложения UV" data-terms="overlapping UV unwrap развёртка наложение юви Auto-fix &amp; Generate 自動修正して生成 자동 수정 후 생성 Исправить и сгенерировать">
             <summary><span>겹치는 UV 자동 수정</span></summary>
-            <p>UV가 겹치면 다른 위치에 같은 주름이 생길 수 있습니다. 이 옵션을 켜고 생성하거나 경고에서 <strong>자동 수정 후 생성</strong>을 누르세요. 복사본에 새 UV를 만들며 원본 모델과 텍스처는 유지됩니다.</p>
+            <p>UV가 겹치면 다른 위치에 같은 주름이 생길 수 있습니다. 이 옵션을 켜고 생성하거나 경고에서 <strong>자동 수정 후 생성</strong> 버튼을 누르세요. 복사본에 새 UV를 만들며 원본 모델과 텍스처는 유지됩니다.</p>
           </details>
           <details class="entry" id="channels" data-names="Replace unused mesh data|未使用メッシュデータを再利用|미사용 메시 데이터 교체|Заменять неиспользуемые данные меша" data-terms="UV5 UV6 UV7 UV8 каналы channels Allow &amp; Generate 許可して生成 허용 후 생성 Разрешить и сгенерировать">
             <summary><span>미사용 메시 데이터 교체</span></summary>
-            <p>주름 데이터를 저장할 공간이 부족하면 셰이더가 추가 채널 UV5–UV8을 쓰는지 확인하세요. <strong>허용 후 생성</strong>으로 복사본의 미사용 채널을 재사용합니다. 특히 커스텀 셰이더에서는 생성 후 재질의 세부 표현을 확인하세요.</p>
+            <p>주름 데이터를 저장할 공간이 부족하면 셰이더가 추가 채널 UV5–UV8을 쓰는지 확인하세요. <strong>허용 후 생성</strong> 버튼으로 복사본의 미사용 채널을 재사용합니다. 특히 커스텀 셰이더에서는 생성 후 머티리얼의 세부 표현을 확인하세요.</p>
           </details>
           <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
             <summary><span>Android / Quest용 텍스처 경량화</span></summary>
-            <p>새로 생성한 맵의 Android 임포트 설정을 최대 512픽셀, ASTC 6×6으로 지정합니다. PC는 BC5를 유지합니다. 기기에서 작은 주름을 확인하고 셰이더의 플랫폼 지원 여부도 따로 확인하세요.</p>
+            <p>새로 생성한 맵의 Android 임포트 설정을 최대 512픽셀, ASTC 6×6으로 지정합니다. PC에서는 BC5를 유지합니다. 텍스처 임포트 설정만 바뀝니다. 1.0.0은 Windows PC에서 테스트했으며 Quest 단독 실행 환경과 모바일 셰이더는 검증하지 않았습니다.</p>
           </details>
           <h3 id="maintenance-group-2" data-names="">프로젝트 파일</h3>
-          <details class="entry" id="generated" data-names="Generated|生成済み|생성됨|Готовые" data-terms="generated originals папка файлы">
-            <summary><span>생성됨</span></summary>
+          <details class="entry" id="generated" data-names="Generated|出力先|결과 폴더|Результаты" data-terms="generated originals папка файлы">
+            <summary><span>결과 폴더</span></summary>
             <p>결과 폴더를 엽니다. 미리보기와 빌드에는 <code>Generated</code> 파일이 필요하므로 그대로 두세요. 원본 메시를 교체하거나 필요한 결과물을 삭제했다면 해당 행을 확인하고 다시 생성하세요.</p>
           </details>
           <details class="entry" id="clean" data-names="Clean|整理|정리|Очистить" data-terms="cleanup clean unused generated shaders мусор корзина очистка удалить папки Clean 整理 정리 Очистить Clear list 一覧を消去 목록 비우기 Очистить список">
             <summary><span>정리</span></summary>
-            <p>씬과 프리팹을 먼저 저장하세요. <strong>정리</strong>를 눌러 요약을 확인하고 정리를 승인합니다. 사용하지 않는 Generated 폴더와 생성된 미사용 Poiyomi 셰이더를 휴지통으로 옮깁니다. 씬이나 프리팹이 참조하는 결과와 사용 중인 공유 셰이더는 유지됩니다. <strong>목록 비우기</strong>는 메시 목록만 비웁니다.</p>
+            <p>씬과 프리팹을 저장하고 백업을 확인하세요. <strong>정리</strong> 버튼으로 개수와 용량을 확인하고 사용하지 않는 결과물을 휴지통으로 옮깁니다. 참조 중인 결과물, 알 수 없는 파일이 들어 있는 폴더, 관련 없는 셰이더는 건너뜁니다. 필요한 파일은 휴지통에서 복원하세요. <strong>목록 비우기</strong> 버튼은 메시 목록만 비웁니다.</p>
           </details>
           <details class="entry" id="shader-cleanup" data-names="Cleaning only Poiyomi shaders|Poiyomi シェーダーだけを整理|Poiyomi 셰이더만 정리하기|Очистка только шейдеров Poiyomi" data-terms="tools menu poiyomi shaders шейдеры меню Clean 整理 정리 Очистить">
             <summary><span>Poiyomi 셰이더만 정리하기</span></summary>
-            <p><code>Tools/Dynamic Folds/Clean Unused Generated Shaders</code>는 Assets 안의 머티리얼 참조를 확인하고 참조되지 않은 DF_Poi_ 생성 셰이더를 즉시 삭제합니다. Console에 삭제 수가 표시됩니다. 평소에는 인스펙터의 <strong>정리</strong>로 개수와 용량을 확인하고 정리하세요.</p>
+            <p><code>Tools/Dynamic Folds/Clean Unused Generated Shaders</code> 메뉴에서 생성된 Poiyomi 셰이더의 참조 상태를 확인합니다. 내역을 검토한 뒤 사용하지 않는 셰이더를 휴지통으로 옮기세요. 이동한 개수는 Console에 표시됩니다. 결과 폴더도 함께 정리하려면 인스펙터의 <strong>정리</strong> 버튼을 사용하세요.</p>
           </details>
-          <details class="entry" id="legacy" data-names="Migrating an older setup|旧バージョンからの移行|이전 버전에서 이전하기|Переход с предыдущей версии" data-terms="legacy migrate clean copy перенос старая версия Add earlier garment to the current workflow 以前の衣装を現在のワークフローに追加 이전 의상을 현재 워크플로우에 추가 Добавить предыдущую одежду в текущий рабочий процесс Make Clean Avatar Copy… クリーンなアバターコピーを作成… 클린 아바타 복사본 만들기… Создать чистую копию аватара…">
-            <summary><span>이전 버전에서 이전하기</span></summary>
-            <p>목록이 비어 있고 이전 의상이 남아 있다면 <strong>이전 의상을 현재 워크플로우에 추가</strong>를 누르세요. 구버전이 아바타에 파일을 직접 연결했다면 <strong>클린 아바타 복사본 만들기…</strong>를 사용하세요. 복사본에서 복원된 연결을 확인하고 다시 생성한 후 정리하세요.</p>
+          <details class="entry" id="legacy" data-names="Migrating an older setup|旧バージョンからの移行|이전 버전 설정 옮기기|Переход с предыдущей версии" data-terms="legacy migrate clean copy перенос старая версия Add earlier garment to the current workflow 以前の衣装を現在のワークフローに追加 이전 의상을 현재 워크플로우에 추가 Добавить предыдущую одежду в текущий рабочий процесс Make Clean Avatar Copy… クリーンなアバターコピーを作成… 클린 아바타 복사본 만들기… Создать чистую копию аватара…">
+            <summary><span>이전 버전 설정 옮기기</span></summary>
+            <p>목록이 비어 있고 이전 의상이 남아 있다면 <strong>이전 의상을 현재 워크플로우에 추가</strong> 버튼을 누르세요. 구버전이 아바타에 파일을 직접 연결했다면 <strong>클린 아바타 복사본 만들기…</strong> 버튼을 사용하세요. 복사본에서 복원된 연결을 확인하고 다시 생성한 후 정리하세요.</p>
           </details>
           <h3 id="maintenance-group-3" data-names="Dynamic Folds — Updates &amp; Diagnostics|Dynamic Folds — 更新と診断|Dynamic Folds — 업데이트 및 진단|Dynamic Folds — Обновления и логи"><strong>Dynamic Folds — 업데이트 및 진단</strong></h3>
-          <details class="entry" id="updates" data-names="Updates|アップデート|업데이트|Обновления" data-terms="booth update settings gear скачать обновить шестеренка Check for Updates アップデートを確認 업데이트 확인 Проверить обновления Open Booth Page Boothページを開く Booth 페이지 열기 Открыть страницу Booth Check for updates on project launch プロジェクト起動時に自動で更新を確認 프로젝트 실행 시 자동으로 업데이트 확인 Проверять обновления при открытии проекта">
+          <details class="entry" id="updates" data-names="Updates|アップデート|업데이트|Обновления" data-terms="booth update settings gear скачать обновить шестеренка Check for Updates アップデートを確認 업데이트 확인 Проверить обновления Check for updates on project launch プロジェクト起動時に自動で更新を確認 프로젝트 실행 시 자동으로 업데이트 확인 Проверять обновления при открытии проекта Open Booth Page Boothページを開く Booth 페이지 열기 Открыть страницу Booth">
             <summary><span>업데이트</span></summary>
-            <p>톱니바퀴에서 <strong>업데이트 확인</strong>을 누르세요. 새 버전이 있으면 톱니바퀴에 표시가 생기며 변경 내용과 <strong>Booth 페이지 열기</strong>가 나타납니다. 프로젝트를 저장하고 직접 다운로드한 뒤 임포트하세요. <strong>프로젝트 실행 시 자동으로 업데이트 확인</strong>을 켜면 프로젝트를 열 때 확인합니다. 기본값은 꺼짐입니다.</p>
+            <p>톱니바퀴 메뉴에서 <strong>업데이트 확인</strong> 버튼을 누르면 GitHub의 버전 정보를 확인합니다. <strong>프로젝트 실행 시 자동으로 업데이트 확인</strong> 옵션은 기본적으로 꺼져 있습니다. 새 버전이 있으면 프로젝트를 저장하고 <strong>Booth 페이지 열기</strong> 버튼을 눌러 BOOTH에서 다운로드하세요. <code>Generated</code> 폴더를 그대로 두고 같은 프로젝트에 패키지 전체를 임포트하세요.</p>
           </details>
           <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
             <summary><span>보고서 미리보기</span></summary>
-            <p>톱니바퀴에서 <strong>보고서 미리보기</strong>를 여세요. 프로젝트 정보는 <strong>환경 정보만</strong>을, 의상 문제는 해당 Garment Patch를 선택하세요. 문제를 재현하고 <strong>미리보기 새로고침</strong>을 눌러 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong>을 선택하세요. JSON 파일은 로컬에 저장됩니다. 지원팀과 공유하기 전에 내용을 확인하세요.</p>
+            <p>톱니바퀴 메뉴에서 <strong>보고서 미리보기</strong> 버튼을 누릅니다. 프로젝트 정보만 필요하면 <strong>환경 정보만</strong> 옵션을 선택하세요. 의상에 문제가 있다면 해당 Garment Patch를 선택하세요. 문제를 재현하고 <strong>미리보기 새로고침</strong> 버튼을 눌러 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong> 버튼을 누릅니다. JSON 파일은 내 PC에 저장됩니다. 지원팀에 보내기 전에 내용을 확인하세요.</p>
           </details>
         </section>
         <section id="help">
           <h2><span aria-hidden="true">11</span>문제 해결</h2>
           <details id="faq-1">
             <summary>설정이 보이지 않아요</summary>
-            <p>씬에서 Garment Patch 인스턴스를 선택합니다. 유효한 Humanoid Animator가 있는 아바타의 자식인지 확인합니다. 미리보기를 보려면 메시 행을 선택하고 노멀을 생성하세요.</p>
+            <p>씬에서 Garment Patch 인스턴스를 선택합니다. 유효한 Humanoid Animator가 있는 아바타의 자식인지 확인합니다. 미리보기를 보려면 메시 행을 선택하고 노멀 맵을 생성하세요.</p>
           </details>
           <details id="faq-2">
             <summary>영역이 잠겨 있거나 주름이 보이지 않아요</summary>
@@ -422,11 +432,15 @@
           </details>
           <details id="faq-3">
             <summary>생성 중 오류가 발생해요</summary>
-            <p>행에 표시된 메시지를 읽고 <strong>호환성 및 메시 옵션</strong>을 엽니다. 셰이더, 메시 읽기 설정, UV0을 확인합니다. UV 겹침 경고가 표시되면 <a class="lookup" href="#overlap"><strong>겹치는 UV 자동 수정</strong></a>을 켜고 다시 생성합니다. 수정은 복사본에 적용됩니다.</p>
+            <p>행에 표시된 메시지를 읽고 <strong>호환성 및 메시 옵션</strong> 항목을 엽니다. 셰이더, 메시 읽기 설정, UV0을 확인합니다. UV 겹침 경고가 표시되면 <a class="lookup" href="#overlap"><strong>겹치는 UV 자동 수정</strong></a> 옵션을 켜고 다시 생성합니다. 수정은 복사본에 적용됩니다.</p>
           </details>
           <details id="faq-4">
             <summary>진단 보고서가 필요해요</summary>
-            <p>ⓘ 옆의 톱니바퀴를 누르고 <a class="lookup" href="#diagnostics"><strong>보고서 미리보기</strong></a>를 선택합니다. 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong> 버튼을 누릅니다. 보고서는 컴퓨터에 저장되며 자동으로 전송되지 않습니다.</p>
+            <p>ⓘ 옆의 톱니바퀴를 누르고 <a class="lookup" href="#diagnostics"><strong>보고서 미리보기</strong></a> 버튼을 누릅니다. 내용을 확인한 뒤 <strong>JSON 로컬 저장</strong> 버튼을 누릅니다. 보고서는 컴퓨터에 저장되며 자동으로 전송되지 않습니다.</p>
+          </details>
+          <details id="faq-5">
+            <summary>머티리얼을 바꾼 뒤 주름이 사라졌어요</summary>
+            <p>의상의 원래 슬롯에 새 머티리얼을 할당하고 저장하세요. 기본 자세에서 기존 행을 선택한 후 <strong>노멀 맵 생성</strong> 버튼을 누르세요. 셰이더를 바꾸거나 <strong>기존 주름 움직이기</strong> 모드를 사용하면 다시 생성할 때까지 주름이 보이지 않을 수 있습니다. 자세한 내용은 <a href="#replacement" class="lookup">머티리얼 교체</a> 항목을 확인하세요.</p>
           </details>
         </section>
       </article>
