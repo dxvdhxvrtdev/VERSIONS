@@ -97,7 +97,7 @@
           <h2><span aria-hidden="true">01</span>シワを付けてみる</h2>
           <p><strong>Dynamic Folds 1.0.0</strong> は Windows PC 版 VRChat 向けです。Unity の Built-in Render Pipeline を使用します。作業前にアバターのプロジェクトをバックアップしてください。</p>
           <ol>
-            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> から <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> の Avatars プロジェクトを開きます。衣装の指定に合わせて <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> または <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> を導入します。アバターや衣装に <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> が必要な場合は、先に導入してください。動作確認に使用したバージョンは「<a href="#dependencies" class="lookup">1.0.0 の導入に必要なもの</a>」でご確認ください。</li>
+            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> から <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> の Avatars プロジェクトを開きます。衣装の作者が指定するシェーダーを導入してください。対応する Poiyomi Toon または Pro のマテリアルがすでにロックされている場合は、そのままお使いください。アバターや衣装に <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> が必要な場合は、先に導入してください。動作確認に使用したバージョンは「<a href="#dependencies" class="lookup">1.0.0 の導入に必要なもの</a>」でご確認ください。</li>
             <li>VRChat SDK の初期設定が終わったら、Unity の <strong>Assets → Import Package → Custom Package…</strong> で <code>dxvd_hxvrt_dynamic_folds.unitypackage</code> を選びます。すべての項目にチェックを入れてインポートし、コンパイルが終わるまで待ちます。</li>
             <li>Play Mode と Prefab Mode を終了し、通常のシーンを開きます。<strong>Project</strong> で次のプレハブを探します。<div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="プレハブのパスをコピー" title="プレハブのパスをコピー" data-done="コピーしました" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong> で、Humanoid の Animator があるアバターのルート直下にドラッグし、追加したオブジェクトを選びます。</li>
             <li>衣装のうち、<code>SkinnedMeshRenderer</code> が付いたオブジェクト（ここではストッキング）を <strong>Hierarchy</strong> からメッシュ一覧にドラッグします。「<strong>選択</strong>」を押して <strong>Scene</strong> ビューで衣装をクリックする方法もあります。<code>Esc</code> で選択を中止できます。</li>
@@ -107,7 +107,10 @@
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>最初は「<strong>標準 1K</strong>」がおすすめです。膝を曲げたところで一時停止し、横や後ろからシワを確認してみましょう。</span></p>
           <details class="entry" id="dependencies" data-names="What to install for 1.0.0|1.0.0 の導入に必要なもの|1.0.0 설치에 필요한 패키지|Что установить для 1.0.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
             <summary><span>1.0.0 の導入に必要なもの</span></summary>
-            <p>Unity 2022.3.22f1 と VRChat SDK Base・Avatars 3.10.7 で動作を確認しました。衣装の指定に合わせてシェーダーを導入してください。確認に使用したのは lilToon 2.4.1 と Poiyomi Toon 10.0.32（ThryEditor 2.74.4）です。衣装に両方のシェーダーが使われている場合は、どちらも導入してください。Modular Avatar 1.20.1 と NDMF 1.15.4 を併用した場合も確認済みです。Dynamic Folds 単体では SDK 経由で動作します。アバターや衣装がこれらのツールを必要とする場合は、先にパッケージマネージャーから導入してください。外部アセットは同梱していません。</p>
+            <p>Unity 2022.3.22f1 と VRChat SDK Base・Avatars 3.10.7 で動作を確認しました。</p>
+            <p>Unity で <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 と <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67、10.0.32 の動作を確認しました。Poiyomi では ThryEditor 2.74.4 を使用しました。衣装に lilToon と Poiyomi が混在する場合のみ、両方を導入してください。</p>
+            <p>ロック済みの Toon 9.2.80 と Pro 9.0.30、9.1.11 では、シワを生成する 2 つのモードを確認しました。ロック済みの Toon 9.1.20 はシェーダーの認識のみ確認済みです。<a href="../compatibility/ja/"><u>動作確認済みのシェーダーとモード</u></a></p>
+            <p>Modular Avatar 1.20.1 と NDMF 1.15.4 を併用した場合も確認済みです。Dynamic Folds 単体では SDK 経由で動作します。アバターや衣装がこれらのツールを必要とする場合は、先にパッケージマネージャーから導入してください。外部アセットは同梱していません。</p>
           </details>
         </section>
         <section id="inspector">
@@ -145,7 +148,8 @@
           </dl>
           <details class="entry" id="switch-mode" data-names="Normal Map Mode|ノーマルマップの設定|노멀 맵 모드|Режим карт нормалей" data-terms="keep folds only dynamic existing normal maps normalmap Advanced Fold Settings シワの詳細設定 고급 주름 설정 Расширенные настройки складок Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>ノーマルマップの設定</span></summary>
-            <p>「<strong>シワの詳細設定</strong>」を開き、同じポーズで 3 つのモードを比べます。「<strong>既存のシワを動かす</strong>」では強さが 0 以外の有効なノーマルマップからシワを検出します。縫い目や織り目をできるだけ残しながら、検出したシワの深さを変えます。該当するシワがなければ元のマテリアルをそのまま使います。新しいシワ用アトラスは作成しません。</p>
+            <p>「<strong>シワの詳細設定</strong>」を開き、使用できるモードを同じポーズで比べます。対応するロック済みの Poiyomi マテリアルでは「<strong>元のノーマル＋新しいシワ</strong>」または「<strong>生成したシワのみ</strong>」を選んでください。「<strong>既存のシワを動かす</strong>」は使用できません。</p>
+            <p>「<strong>既存のシワを動かす</strong>」では強さが 0 以外の有効なノーマルマップからシワを検出します。縫い目や織り目をできるだけ残しながら、検出したシワの深さを変えます。該当するシワがなければ元のマテリアルをそのまま使います。新しいシワ用アトラスは作成しません。</p>
           </details>
           <details class="entry" id="quality" data-names="Normal quality|ノーマルマップの品質|노멀 맵 품질|Качество нормалей" data-terms="resolution atlas normal quality детализация разрешение 1k 2k Standard 1K 標準 1K 표준 1K Стандарт 1K High 2K 高精細 2K 고화질 2K Высокое 2K">
             <summary><span>ノーマルマップの品質</span></summary>
@@ -379,7 +383,7 @@
           </details>
           <details class="entry" id="build" data-names="Before upload|アップロード前の確認|업로드 전 확인|Проверка перед загрузкой" data-terms="vrchat sdk ndmf upload сборка загрузка">
             <summary><span>アップロード前の確認</span></summary>
-            <p>コンポーネントが無効でもテストはできますが、ビルドには反映されません。オブジェクトとコンポーネントを有効にし、シーンを保存して VRChat SDK の Build &amp; Test で確認してください。Poiyomi では ThryEditor による通常の自動ロックが必要です。直接 AssetBundle を作成すると、未ロックのシェーダーが除外される場合があります。検証でビルドが止まったら、ThryEditor の導入状況と Console を確認してください。</p>
+            <p>コンポーネントが無効でもテストはできますが、ビルドには反映されません。オブジェクトとコンポーネントを有効にし、シーンを保存して VRChat SDK の Build &amp; Test で確認してください。対応する Poiyomi マテリアルがすでにロックされている場合は、解除する必要はありません。未ロックの Poiyomi Toon では、ThryEditor の自動ロックを有効にしておいてください。直接 AssetBundle を作成すると、未ロックのシェーダーが除外される場合があります。検証でビルドが止まったら、ThryEditor の導入状況と Console を確認してください。</p>
           </details>
         </section>
         <section id="maintenance">

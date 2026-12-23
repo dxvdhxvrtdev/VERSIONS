@@ -97,7 +97,7 @@
           <h2><span aria-hidden="true">01</span>처음 주름 만들기</h2>
           <p><strong>Dynamic Folds 1.0.0</strong>은 Windows PC용 VRChat 아바타를 위한 도구입니다. Unity의 Built-in Render Pipeline에서 사용할 수 있습니다. 작업을 시작하기 전에 아바타 프로젝트를 백업하세요.</p>
           <ol>
-            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a>에서 <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> 버전의 Avatars 프로젝트를 엽니다. 의상에 맞는 셰이더(<a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 또는 <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a>)를 설치합니다. 아바타나 의상에 <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a>가 필요하면 먼저 설치하세요. 테스트에 사용한 버전은 <a href="#dependencies" class="lookup">설치 안내</a>에서 확인할 수 있습니다.</li>
+            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a>에서 <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> 버전의 Avatars 프로젝트를 엽니다. 의상 제작자가 지정한 셰이더를 설치하세요. 호환되는 Poiyomi Toon 또는 Pro 머티리얼이 이미 잠겨 있다면 잠금을 유지하세요. 아바타나 의상에 <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a>가 필요하면 먼저 설치하세요. 테스트에 사용한 버전은 <a href="#dependencies" class="lookup">설치 안내</a>에서 확인할 수 있습니다.</li>
             <li>VRChat SDK 초기 설정이 끝나면 Unity에서 <strong>Assets → Import Package → Custom Package…</strong> 메뉴를 열고 <code>dxvd_hxvrt_dynamic_folds.unitypackage</code> 파일을 선택합니다. 모든 항목을 임포트하고 컴파일이 끝날 때까지 기다립니다.</li>
             <li>Play Mode와 Prefab Mode를 종료하고 일반 씬을 엽니다. <strong>Project</strong> 창에서 다음 프리팹을 찾습니다. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="프리팹 경로 복사" title="프리팹 경로 복사" data-done="복사됨" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong>에서 Humanoid Animator가 있는 아바타 루트 바로 아래에 프리팹을 드래그한 후 추가한 오브젝트를 선택합니다.</li>
             <li><strong>Hierarchy</strong>에서 <code>SkinnedMeshRenderer</code> 컴포넌트가 있는 의상 오브젝트(예시에서는 스타킹)를 메시 목록으로 드래그합니다. <strong>선택</strong> 버튼을 누른 후 <strong>Scene</strong> 뷰에서 스타킹을 클릭해도 됩니다. <code>Esc</code>를 누르면 선택을 취소할 수 있습니다.</li>
@@ -107,7 +107,10 @@
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>처음에는 <strong>표준 1K</strong>로 시작하세요. 무릎을 굽힌 상태에서 애니메이션을 일시 정지하고 옆과 뒤에서 주름을 살펴보세요.</span></p>
           <details class="entry" id="dependencies" data-names="What to install for 1.0.0|1.0.0 の導入に必要なもの|1.0.0 설치에 필요한 패키지|Что установить для 1.0.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
             <summary><span>1.0.0 설치에 필요한 패키지</span></summary>
-            <p>Unity 2022.3.22f1과 VRChat SDK Base 및 Avatars 3.10.7에서 테스트했습니다. 의상에 맞는 셰이더를 설치하세요. 테스트에 사용한 버전은 lilToon 2.4.1과 Poiyomi Toon 10.0.32(ThryEditor 2.74.4)입니다. 두 셰이더를 모두 쓰는 경우에만 둘 다 설치하면 됩니다. Modular Avatar 1.20.1 및 NDMF 1.15.4와의 연동도 확인했습니다. 아바타나 의상에 Modular Avatar 또는 NDMF가 필요하지 않다면 VRChat SDK를 통해 바로 빌드할 수 있습니다. 아바타나 의상에 이 도구들이 필요하면 패키지 관리자에서 먼저 설치하세요. 외부 에셋은 포함되어 있지 않습니다.</p>
+            <p>Unity 2022.3.22f1과 VRChat SDK Base 및 Avatars 3.10.7에서 테스트했습니다.</p>
+            <p>Unity에서 <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1과 <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67 및 10.0.32를 테스트했습니다. Poiyomi에는 ThryEditor 2.74.4를 사용했습니다. 의상에 두 셰이더가 모두 쓰인 경우에만 둘 다 설치하세요.</p>
+            <p>잠긴 Toon 9.2.80과 Pro 9.0.30 및 9.1.11에서는 새 주름을 생성하는 두 모드를 모두 테스트했습니다. 잠긴 Toon 9.1.20은 셰이더 인식만 확인했습니다. <a href="../compatibility/ko/"><u>테스트한 셰이더 및 모드</u></a></p>
+            <p>Modular Avatar 1.20.1 및 NDMF 1.15.4와의 연동도 확인했습니다. 아바타나 의상에 Modular Avatar 또는 NDMF가 필요하지 않다면 VRChat SDK를 통해 바로 빌드할 수 있습니다. 아바타나 의상에 이 도구들이 필요하면 패키지 관리자에서 먼저 설치하세요. 외부 에셋은 포함되어 있지 않습니다.</p>
           </details>
         </section>
         <section id="inspector">
@@ -145,7 +148,8 @@
           </dl>
           <details class="entry" id="switch-mode" data-names="Normal Map Mode|ノーマルマップの設定|노멀 맵 모드|Режим карт нормалей" data-terms="keep folds only dynamic existing normal maps normalmap Advanced Fold Settings シワの詳細設定 고급 주름 설정 Расширенные настройки складок Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>노멀 맵 모드</span></summary>
-            <p><strong>고급 주름 설정</strong> 항목을 열고 같은 자세에서 세 모드를 비교하세요. <strong>기존 주름 움직이기</strong> 모드는 강도가 0이 아닌 활성 노멀 맵에서 주름을 찾습니다. 봉제선이나 원단의 짜임은 최대한 유지하면서 감지된 주름의 깊이를 조절합니다. 적합한 주름을 찾지 못하면 원본 머티리얼을 그대로 사용합니다. 이 모드에서는 새 주름 아틀라스를 만들지 않습니다.</p>
+            <p>‘<strong>고급 주름 설정</strong>’을 열고 같은 자세에서 사용 가능한 모드를 비교하세요. 호환되는 잠긴 Poiyomi 머티리얼에서는 ‘<strong>원본 노멀 + 새 주름</strong>’ 또는 ‘<strong>생성한 주름만 사용</strong>’을 선택하세요. ‘<strong>기존 주름 움직이기</strong>’는 사용할 수 없습니다.</p>
+            <p><strong>기존 주름 움직이기</strong> 모드는 강도가 0이 아닌 활성 노멀 맵에서 주름을 찾습니다. 봉제선이나 원단의 짜임은 최대한 유지하면서 감지된 주름의 깊이를 조절합니다. 적합한 주름을 찾지 못하면 원본 머티리얼을 그대로 사용합니다. 이 모드에서는 새 주름 아틀라스를 만들지 않습니다.</p>
           </details>
           <details class="entry" id="quality" data-names="Normal quality|ノーマルマップの品質|노멀 맵 품질|Качество нормалей" data-terms="resolution atlas normal quality детализация разрешение 1k 2k Standard 1K 標準 1K 표준 1K Стандарт 1K High 2K 高精細 2K 고화질 2K Высокое 2K">
             <summary><span>노멀 맵 품질</span></summary>
@@ -379,7 +383,7 @@
           </details>
           <details class="entry" id="build" data-names="Before upload|アップロード前の確認|업로드 전 확인|Проверка перед загрузкой" data-terms="vrchat sdk ndmf upload сборка загрузка">
             <summary><span>업로드 전 확인</span></summary>
-            <p>컴포넌트가 꺼져 있어도 테스트는 가능하지만 빌드에는 반영되지 않습니다. 오브젝트와 컴포넌트를 켜고 씬을 저장한 뒤 VRChat SDK의 Build &amp; Test로 확인하세요. Poiyomi를 사용할 때는 ThryEditor의 기본 자동 잠금 절차가 필요합니다. AssetBundle을 직접 만들면 잠기지 않은 셰이더가 제외될 수 있습니다. 검증 단계에서 빌드가 중단되면 ThryEditor 설치 상태와 Console 메시지를 확인하세요.</p>
+            <p>컴포넌트가 꺼져 있어도 테스트는 가능하지만 빌드에는 반영되지 않습니다. 오브젝트와 컴포넌트를 켜고 씬을 저장한 뒤 VRChat SDK의 Build &amp; Test로 확인하세요. 호환되는 Poiyomi 머티리얼이 이미 잠겨 있다면 잠금을 해제할 필요가 없습니다. 잠기지 않은 Poiyomi Toon 머티리얼은 ThryEditor의 자동 잠금을 켜 두세요. AssetBundle을 직접 만들면 잠기지 않은 셰이더가 제외될 수 있습니다. 검증 단계에서 빌드가 중단되면 ThryEditor 설치 상태와 Console 메시지를 확인하세요.</p>
           </details>
         </section>
         <section id="maintenance">
