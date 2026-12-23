@@ -9,7 +9,7 @@
   <script src="../../guide.js?v=7e8358ff5b6c" defer></script>
 
   <link rel="stylesheet" href="../../manual.css?v=095ba07099c0">
-  <link rel="stylesheet" href="../../compatibility/style.css?v=roadlinks1">
+  <link rel="stylesheet" href="../../compatibility/style.css?v=shaders03">
 </head>
 <body id="top">
   <header class="mast">
@@ -33,32 +33,43 @@
     <nav><a href="../../ru/">Инструкция ↗</a><a href="../../product/ru/">О продукте ↗</a></nav>
     <p class="overline">Dynamic Folds 1.0.0 · Windows PC</p>
     <h1>Совместимость</h1>
-    <p class="compat-scope" style="margin-bottom: .8rem">Dynamic Folds должен работать со всеми базами аватаров, одеждой и аксессуарами, которые соответствуют требованиям инструмента. В таблице указаны только те базы, которые мы уже протестировали.</p>
+    <p class="compat-scope">Dynamic Folds работает с разными базами аватаров, одеждой и аксессуарами, которые соответствуют требованиям инструмента. Ниже перечислены проверенные версии шейдеров и базы аватаров. Другие сочетания тоже могут работать.</p>
     <p>Расскажите нам на BOOTH, какую базу, одежду или аксессуар вы попробовали и как всё работало. Даже если проблем не было, ваш отзыв поможет дополнить список.</p>
-    <table aria-label="Совместимость">
-      <tr><th scope="row">Шейдеры</th><td>
-        <div class="shader-list">
-          <div><strong>lilToon 2.4.1</strong><br>
-            Opaque<br>
-            Cutout<br>
-            Transparent Normal<br>
-            Transparent Normal Outline<br>
-            Transparent One Pass<br>
-            Transparent One Pass Outline<br>
-            Transparent Two Pass<br>
-            Transparent Two Pass Outline
-          </div>
-          <div><strong>lilToon 2.4.1 Multi</strong><br>
-            Multi<br>
-            Multi Cutout<br>
-            Multi Outline<br>
-            Multi Outline Transparent<br>
-            Multi Refraction
-          </div>
-          <strong>Poiyomi Toon 10.0.32</strong>
-        </div>
-      </td></tr>
-      <tr><th scope="row">Проверенные базы аватаров</th><td>MANUKA · Moe · Airi · Uruki · SiuSiu</td></tr>
+    <h2 id="shaders">Проверенные шейдеры</h2>
+    <table class="shaders" aria-labelledby="shaders" aria-describedby="recognition">
+      <thead><tr><th scope="col">Шейдер</th><th scope="col">Проверенные версии</th><th scope="col">Варианты</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">lilToon</th><td>2.4.1</td><td>Opaque, Cutout, Transparent (Normal, One Pass, Two Pass)<br>С контуром и без него</td></tr>
+        <tr><th scope="row">lilToon Multi</th><td>2.4.1</td><td>Multi, Multi Cutout, Multi Outline, Multi Outline Transparent, Multi Refraction</td></tr>
+        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32</td><td>Standard, Outline Early</td></tr>
+        <tr><th scope="row">Poiyomi Toon (Locked)</th><td>9.1.20<sup>*</sup>, 9.2.80</td><td>Заблокированные материалы</td></tr>
+        <tr><th scope="row">Poiyomi Pro (Locked)</th><td>9.0.30, 9.1.11</td><td>Заблокированные материалы</td></tr>
+      </tbody>
+    </table>
+    <p class="compat-note" id="recognition">* Для Locked Toon 9.1.20 проверено только распознавание шейдера.</p>
+    <p>Dynamic Folds проверяет структуру кода шейдеров Poiyomi. Другие версии со схожей структурой тоже могут работать.</p>
+    <h2 id="modes">Режимы материалов Poiyomi</h2>
+    <p>Совместимые материалы можно оставить заблокированными. При генерации складок Dynamic Folds сохраняет блокировку.</p>
+    <table class="modes" aria-labelledby="modes" aria-describedby="animate-note">
+      <thead><tr><th scope="col">Режим нормалей</th><th scope="col">Без блокировки</th><th scope="col">С блокировкой</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Исходные нормали + складки</th><td>Да</td><td>Да</td></tr>
+        <tr><th scope="row">Только новые складки</th><td>Да</td><td>Да</td></tr>
+        <tr><th scope="row">Анимация исходных складок</th><td>Да<sup>*</sup></td><td>Нет</td></tr>
+      </tbody>
+    </table>
+    <p class="compat-note" id="animate-note">* Анимация исходных складок доступна только для совместимых вариантов шейдера.</p>
+    <h2 id="avatars">Проверенные базы аватаров</h2>
+    <p>MANUKA · Moe · Airi · Uruki · SiuSiu</p>
+    <h2 id="environment">Условия проверки</h2>
+    <table class="environment" aria-labelledby="environment">
+      <tbody>
+        <tr><th scope="row">Unity</th><td>2022.3.22f1</td></tr>
+        <tr><th scope="row">VRChat SDK</th><td>3.10.7</td></tr>
+        <tr><th scope="row">ThryEditor</th><td>2.74.4</td></tr>
+        <tr><th scope="row">Графический конвейер</th><td>Built-in</td></tr>
+        <tr><th scope="row">Платформа</th><td>Windows PC</td></tr>
+      </tbody>
     </table>
     <h2 id="report">Как сообщить о проблеме</h2>
     <p>Напишите в магазин dxvd hxvrt на BOOTH. Подробно опишите, что вы сделали, чего ожидали и что произошло. Укажите аватар, одежду и версию шейдера. При необходимости добавьте скриншот. Приложите логи Dynamic Folds в формате JSON.</p>

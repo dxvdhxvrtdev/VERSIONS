@@ -9,7 +9,7 @@
   <script src="../../guide.js?v=7e8358ff5b6c" defer></script>
 
   <link rel="stylesheet" href="../../manual.css?v=095ba07099c0">
-  <link rel="stylesheet" href="../../compatibility/style.css?v=roadlinks1">
+  <link rel="stylesheet" href="../../compatibility/style.css?v=shaders03">
 </head>
 <body id="top">
   <header class="mast">
@@ -33,32 +33,43 @@
     <nav><a href="../../ja/">使い方ガイド ↗</a><a href="../../product/ja/">商品紹介 ↗</a></nav>
     <p class="overline">Dynamic Folds 1.0.0 · Windows PC</p>
     <h1>対応一覧</h1>
-    <p class="compat-scope" style="margin-bottom: .8rem">Dynamic Folds は、動作要件を満たすすべてのアバター素体、衣装、アクセサリーでの使用を想定しています。表には、これまでに動作を確認した素体のみを掲載しています。</p>
+    <p class="compat-scope">Dynamic Folds は、動作要件を満たすさまざまなアバター素体、衣装、アクセサリーに対応しています。これまでに動作を確認したシェーダーのバージョンとアバター素体を以下にまとめました。一覧にない組み合わせでも動作する場合があります。</p>
     <p>お使いの素体や衣装、アクセサリーの名前と動作状況を BOOTH のメッセージでお知らせください。問題なく使えたというご報告も、一覧の更新に役立ちます。</p>
-    <table aria-label="対応一覧">
-      <tr><th scope="row">シェーダー</th><td>
-        <div class="shader-list">
-          <div><strong>lilToon 2.4.1</strong><br>
-            Opaque<br>
-            Cutout<br>
-            Transparent Normal<br>
-            Transparent Normal Outline<br>
-            Transparent One Pass<br>
-            Transparent One Pass Outline<br>
-            Transparent Two Pass<br>
-            Transparent Two Pass Outline
-          </div>
-          <div><strong>lilToon 2.4.1 Multi</strong><br>
-            Multi<br>
-            Multi Cutout<br>
-            Multi Outline<br>
-            Multi Outline Transparent<br>
-            Multi Refraction
-          </div>
-          <strong>Poiyomi Toon 10.0.32</strong>
-        </div>
-      </td></tr>
-      <tr><th scope="row">動作確認済みのアバター素体</th><td>MANUKA · Moe · Airi · Uruki · SiuSiu</td></tr>
+    <h2 id="shaders">確認済みのシェーダー</h2>
+    <table class="shaders" aria-labelledby="shaders" aria-describedby="recognition">
+      <thead><tr><th scope="col">シェーダー</th><th scope="col">確認済みバージョン</th><th scope="col">種類</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">lilToon</th><td>2.4.1</td><td>Opaque, Cutout, Transparent (Normal, One Pass, Two Pass)<br>アウトラインの有無を問わず対応</td></tr>
+        <tr><th scope="row">lilToon Multi</th><td>2.4.1</td><td>Multi, Multi Cutout, Multi Outline, Multi Outline Transparent, Multi Refraction</td></tr>
+        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32</td><td>Standard, Outline Early</td></tr>
+        <tr><th scope="row">Poiyomi Toon (Locked)</th><td>9.1.20<sup>*</sup>, 9.2.80</td><td>ロック済みマテリアル</td></tr>
+        <tr><th scope="row">Poiyomi Pro (Locked)</th><td>9.0.30, 9.1.11</td><td>ロック済みマテリアル</td></tr>
+      </tbody>
+    </table>
+    <p class="compat-note" id="recognition">* Locked Toon 9.1.20 はシェーダーの認識のみ確認済みです。</p>
+    <p>Dynamic Folds は Poiyomi のシェーダーの内部構造を確認します。構造に互換性があれば、ほかのバージョンでも動作する場合があります。</p>
+    <h2 id="modes">Poiyomi のマテリアルとモード</h2>
+    <p>対応するマテリアルはロックを解除せずに使用できます。シワを生成した後もロックは維持されます。</p>
+    <table class="modes" aria-labelledby="modes" aria-describedby="animate-note">
+      <thead><tr><th scope="col">ノーマルのモード</th><th scope="col">ロックなし</th><th scope="col">ロック済み</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">元のノーマル＋新しいシワ</th><td>対応</td><td>対応</td></tr>
+        <tr><th scope="row">生成したシワのみ</th><td>対応</td><td>対応</td></tr>
+        <tr><th scope="row">既存のシワを動かす</th><td>対応<sup>*</sup></td><td>非対応</td></tr>
+      </tbody>
+    </table>
+    <p class="compat-note" id="animate-note">* 「既存のシワを動かす」は対応する種類のシェーダーでのみ使用できます。</p>
+    <h2 id="avatars">動作確認済みのアバター素体</h2>
+    <p>MANUKA · Moe · Airi · Uruki · SiuSiu</p>
+    <h2 id="environment">動作確認環境</h2>
+    <table class="environment" aria-labelledby="environment">
+      <tbody>
+        <tr><th scope="row">Unity</th><td>2022.3.22f1</td></tr>
+        <tr><th scope="row">VRChat SDK</th><td>3.10.7</td></tr>
+        <tr><th scope="row">ThryEditor</th><td>2.74.4</td></tr>
+        <tr><th scope="row">レンダーパイプライン</th><td>Built-in</td></tr>
+        <tr><th scope="row">プラットフォーム</th><td>Windows PC</td></tr>
+      </tbody>
     </table>
     <h2 id="report">不具合の報告方法</h2>
     <p>BOOTH のショップ「dxvd hxvrt」へメッセージをお送りください。操作手順、期待した動作、実際に起きたことを詳しくご記入ください。アバター名、衣装名、シェーダーのバージョンを明記し、Dynamic Folds のログ（JSON）と、必要に応じてスクリーンショットを添付してください。</p>
