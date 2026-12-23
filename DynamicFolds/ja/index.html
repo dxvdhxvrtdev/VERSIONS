@@ -109,7 +109,7 @@
             <summary><span>1.0.0 の導入に必要なもの</span></summary>
             <p>Unity 2022.3.22f1 と VRChat SDK Base・Avatars 3.10.7 で動作を確認しました。</p>
             <p>Unity で <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 と <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67、10.0.32 の動作を確認しました。Poiyomi では ThryEditor 2.74.4 を使用しました。衣装に lilToon と Poiyomi が混在する場合のみ、両方を導入してください。</p>
-            <p>ロック済みの Toon 9.2.80 と Pro 9.0.30、9.1.11 では、シワを生成する 2 つのモードを確認しました。ロック済みの Toon 9.1.20 はシェーダーの認識のみ確認済みです。<a href="../compatibility/ja/"><u>動作確認済みのシェーダーとモード</u></a></p>
+            <p>Poiyomi Toon 8.1.167 では、ベースにロックされていないマテリアルを使います。対応する Toon 9.x と Pro のマテリアルはロックしたまま使えます。 ロック済みの Toon 9.2.80 と Pro 9.0.30、9.1.11 では、シワを生成する 2 つのモードを確認しました。ロック済みの Toon 9.1.20 はシェーダーの認識のみ確認済みです。<a href="../compatibility/ja/"><u>動作確認済みのシェーダーとモード</u></a></p>
             <p>Modular Avatar 1.20.1 と NDMF 1.15.4 を併用した場合も確認済みです。Dynamic Folds 単体では SDK 経由で動作します。アバターや衣装がこれらのツールを必要とする場合は、先にパッケージマネージャーから導入してください。外部アセットは同梱していません。</p>
           </details>
         </section>
@@ -187,6 +187,12 @@
           <details class="entry" id="replacement" data-names="Replacing a material or shader|マテリアルやシェーダーの差し替え|머티리얼 또는 셰이더 교체|Замена материала или шейдера" data-terms="material replacement material swap change shader смена материала замена материала マテリアル 変更 差し替え 머티리얼 교체 셰이더 변경 Materials マテリアル 머티리얼 Материалы Generate Normals ノーマルマップを生成 노멀 맵 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>マテリアルやシェーダーの差し替え</span></summary>
             <p>テストを終了し、衣装の Skinned Mesh Renderer で元のスロットに新しいマテリアルを割り当てて保存します。「<strong>マテリアル</strong>」とマスクを確認し、基本姿勢に戻して同じ行で「<strong>ノーマルマップを生成</strong>」を押します。色だけを変えた場合は、プレビューでそのままシワを確認できます。「<strong>既存のシワを動かす</strong>」で元のシワを再利用するには、ノーマルマップと UV 設定が一致している必要があります。シェーダーやマップを変更した場合は、再生成後にシワを確認してください。<code>Generated</code> 内のファイルは手動で割り当てません。メッシュも差し替えた場合は、割り当てを確認し、必要に応じて衣装を追加し直します。</p>
+          </details>
+          <details class="entry" id="color-swaps" data-names="Switching clothing colors|衣装の色を切り替える|의상 색상 전환|Переключение цветов одежды" data-terms="NDMF FX Animator material swap color colour Poiyomi 8.1.167 смена цвета переключение материалов 色替え マテリアル切り替え 색상 변경 머티리얼 전환">
+            <summary><span>衣装の色を切り替える</span></summary>
+            <p>「マテリアル」で色変更のアニメーションが使うスロットを選びます。レンダラーにベースのマテリアルを割り当てたまま、基本姿勢で「ノーマルマップを生成」を押します。Poiyomi Toon 8.1.167 のベースにはロックされていない標準版を使います。色違いのマテリアルは、元のシェーダーとキーワードの情報が残っていればロックしたまま使えます。</p>
+            <p>NDMF 1.8 以降では、ビルド時にアバターのコピー上で、アニメーションの各キーが参照する対応マテリアルにシワを適用します。元のマテリアル、クリップ、コントローラーは変更されません。「既存のシワを動かす」を使う場合は、全色でノーマルマップ、マスク、UV 設定をそろえてください。</p>
+            <p><strong>VRChat SDK → Build &amp; Test</strong> で関節を曲げ、色を順に切り替えます。特定の色でシワが消える場合は、Unity のコンソールで警告に表示されるマテリアル名とスロット番号を確認してください。非対応のマテリアルを参照するキーは元のままです。</p>
           </details>
           <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
             <summary><span>生地の反応</span></summary>
