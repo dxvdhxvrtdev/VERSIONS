@@ -31,7 +31,7 @@
   </header>
   <main class="wrap support">
     <nav><a href="../../en/">User guide ↗</a><a href="../../product/en/">Product overview ↗</a></nav>
-    <p class="overline">Dynamic Folds 1.0.0 · Windows PC</p>
+    <p class="overline">Dynamic Folds 1.0.1 · Windows PC</p>
     <h1>Compatibility</h1>
     <p class="compat-scope">Dynamic Folds works with a wide range of avatar bases, clothing and accessories that meet the tool’s requirements. The tables below list the shader versions and avatar bases we’ve tested so far. Other combinations may also work.</p>
     <p>Message us on BOOTH with the avatar base, outfit or accessory you tried and how it worked. Even if everything went smoothly, your feedback helps us expand the list.</p>
@@ -42,7 +42,8 @@
         <tr><th scope="row">lilToon</th><td>2.4.1</td><td>Opaque, Cutout, Transparent (Normal, One Pass, Two Pass)<br>With and without Outline</td></tr>
         <tr><th scope="row">lilToon Multi</th><td>2.4.1</td><td>Multi, Multi Cutout, Multi Outline, Multi Outline Transparent, Multi Refraction</td></tr>
         <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>Standard · unlocked base material</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32</td><td>Standard, Outline Early</td></tr>
+        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
+        <tr><th scope="row">Poiyomi Pro</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
         <tr><th scope="row">Poiyomi Toon (Locked)</th><td>9.1.20<sup>*</sup>, 9.2.80</td><td>Locked materials</td></tr>
         <tr><th scope="row">Poiyomi Pro (Locked)</th><td>9.0.30, 9.1.11</td><td>Locked materials</td></tr>
       </tbody>
@@ -52,6 +53,7 @@
     <p><a href="../../en/#color-swaps">Switching clothing colors · NDMF 1.8+</a></p>
     <h2 id="modes">Poiyomi material modes</h2>
     <p>You can leave compatible materials locked. Dynamic Folds preserves the lock when generating folds.</p>
+    <p>For Toon and Pro 11.0.59, we tested locking the result with Thry after generation. For materials already locked before generation, see the Locked rows in the table. Poiyomi Fur, Tessellated, Two Pass and Grab Pass are unsupported.</p>
     <table class="modes" aria-labelledby="modes" aria-describedby="animate-note">
       <thead><tr><th scope="col">Normal mode</th><th scope="col">Unlocked</th><th scope="col">Locked</th></tr></thead>
       <tbody>
@@ -74,7 +76,8 @@
       </tbody>
     </table>
     <h2 id="report">How to report a problem</h2>
-    <p>Message dxvd hxvrt on BOOTH. Describe your steps, what you expected and what happened. Include the avatar, outfit and shader version. Add a screenshot if helpful and attach your Dynamic Folds logs as a JSON file.</p>
+    <p>Contact the dxvd hxvrt shop on BOOTH. Include the steps, the expected and actual results, and the Dynamic Folds and shader versions. Attach the reviewed JSON report and a screenshot if useful.</p>
+    <p>The <strong>support</strong> summary identifies the last failed attempt and shows mesh, mask and material states. A failed draft can leave the saved result working. <strong>Environment only</strong> omits garment data. If details were omitted to stay within 48 KiB, select the affected mesh and refresh the preview.</p>
     <ol>
       <li><div><h3>Open the report</h3><p>In Unity’s Hierarchy, select Dynamic Folds – Garment Patch. In the Inspector, click the gear next to ⓘ and choose Preview Report.</p></div>
         <svg viewBox="0 0 310 134" role="img" aria-label="Preview Report">

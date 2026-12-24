@@ -31,7 +31,7 @@
   </header>
   <main class="wrap support">
     <nav><a href="../../ja/">使い方ガイド ↗</a><a href="../../product/ja/">商品紹介 ↗</a></nav>
-    <p class="overline">Dynamic Folds 1.0.0 · Windows PC</p>
+    <p class="overline">Dynamic Folds 1.0.1 · Windows PC</p>
     <h1>対応一覧</h1>
     <p class="compat-scope">Dynamic Folds は、動作要件を満たすさまざまなアバター素体、衣装、アクセサリーに対応しています。これまでに動作を確認したシェーダーのバージョンとアバター素体を以下にまとめました。一覧にない組み合わせでも動作する場合があります。</p>
     <p>お使いの素体や衣装、アクセサリーの名前と動作状況を BOOTH のメッセージでお知らせください。問題なく使えたというご報告も、一覧の更新に役立ちます。</p>
@@ -42,7 +42,8 @@
         <tr><th scope="row">lilToon</th><td>2.4.1</td><td>Opaque, Cutout, Transparent (Normal, One Pass, Two Pass)<br>アウトラインの有無を問わず対応</td></tr>
         <tr><th scope="row">lilToon Multi</th><td>2.4.1</td><td>Multi, Multi Cutout, Multi Outline, Multi Outline Transparent, Multi Refraction</td></tr>
         <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>標準版（ベースはロックなし）</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32</td><td>Standard, Outline Early</td></tr>
+        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
+        <tr><th scope="row">Poiyomi Pro</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
         <tr><th scope="row">Poiyomi Toon (Locked)</th><td>9.1.20<sup>*</sup>, 9.2.80</td><td>ロック済みマテリアル</td></tr>
         <tr><th scope="row">Poiyomi Pro (Locked)</th><td>9.0.30, 9.1.11</td><td>ロック済みマテリアル</td></tr>
       </tbody>
@@ -52,6 +53,7 @@
     <p><a href="../../ja/#color-swaps">衣装の色を切り替える · NDMF 1.8+</a></p>
     <h2 id="modes">Poiyomi のマテリアルとモード</h2>
     <p>対応するマテリアルはロックを解除せずに使用できます。シワを生成した後もロックは維持されます。</p>
+    <p>Toon と Pro 11.0.59 では、生成後に Thry でロックした状態でも動作を確認しました。生成前からロックされているマテリアルについては表の Locked の行をご覧ください。Poiyomi の Fur、Tessellated、Two Pass、Grab Pass は対象外です。</p>
     <table class="modes" aria-labelledby="modes" aria-describedby="animate-note">
       <thead><tr><th scope="col">ノーマルのモード</th><th scope="col">ロックなし</th><th scope="col">ロック済み</th></tr></thead>
       <tbody>
@@ -74,7 +76,8 @@
       </tbody>
     </table>
     <h2 id="report">不具合の報告方法</h2>
-    <p>BOOTH のショップ「dxvd hxvrt」へメッセージをお送りください。操作手順、期待した動作、実際に起きたことを詳しくご記入ください。アバター名、衣装名、シェーダーのバージョンを明記し、Dynamic Folds のログ（JSON）と、必要に応じてスクリーンショットを添付してください。</p>
+    <p>BOOTH の dxvd hxvrt ショップまで、操作手順、期待した結果、実際の結果、Dynamic Folds とシェーダーのバージョンをお知らせください。内容を確認した JSON レポートと、必要に応じてスクリーンショットを添付してください。</p>
+    <p><strong>support</strong> 欄には直近の失敗とメッシュ、マスク、マテリアルの状態が表示されます。下書きからの生成に失敗しても、保存済みの結果は有効な場合があります。「<strong>環境情報のみ</strong>」には衣装の情報が含まれません。48 KiB の上限で詳細が省略された場合は、該当するメッシュを選択してプレビューを更新してください。</p>
     <ol>
       <li><div><h3>レポートを開く</h3><p>Unity の Hierarchy で「Dynamic Folds – Garment Patch」を選択します。Inspector の ⓘ の横にある歯車をクリックし、「レポートを表示」を選びます。</p></div>
         <svg viewBox="0 0 310 134" role="img" aria-label="レポートを表示">

@@ -31,7 +31,7 @@
   </header>
   <main class="wrap support">
     <nav><a href="../../ru/">Инструкция ↗</a><a href="../../product/ru/">О продукте ↗</a></nav>
-    <p class="overline">Dynamic Folds 1.0.0 · Windows PC</p>
+    <p class="overline">Dynamic Folds 1.0.1 · Windows PC</p>
     <h1>Совместимость</h1>
     <p class="compat-scope">Dynamic Folds работает с разными базами аватаров, одеждой и аксессуарами, которые соответствуют требованиям инструмента. Ниже перечислены проверенные версии шейдеров и базы аватаров. Другие сочетания тоже могут работать.</p>
     <p>Расскажите нам на BOOTH, какую базу, одежду или аксессуар вы попробовали и как всё работало. Даже если проблем не было, ваш отзыв поможет дополнить список.</p>
@@ -42,7 +42,8 @@
         <tr><th scope="row">lilToon</th><td>2.4.1</td><td>Opaque, Cutout, Transparent (Normal, One Pass, Two Pass)<br>С контуром и без него</td></tr>
         <tr><th scope="row">lilToon Multi</th><td>2.4.1</td><td>Multi, Multi Cutout, Multi Outline, Multi Outline Transparent, Multi Refraction</td></tr>
         <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>Стандартный вариант · базовый материал без блокировки</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32</td><td>Standard, Outline Early</td></tr>
+        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
+        <tr><th scope="row">Poiyomi Pro</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
         <tr><th scope="row">Poiyomi Toon (Locked)</th><td>9.1.20<sup>*</sup>, 9.2.80</td><td>Заблокированные материалы</td></tr>
         <tr><th scope="row">Poiyomi Pro (Locked)</th><td>9.0.30, 9.1.11</td><td>Заблокированные материалы</td></tr>
       </tbody>
@@ -52,6 +53,7 @@
     <p><a href="../../ru/#color-swaps">Переключение цветов одежды · NDMF 1.8+</a></p>
     <h2 id="modes">Режимы материалов Poiyomi</h2>
     <p>Совместимые материалы можно оставить заблокированными. При генерации складок Dynamic Folds сохраняет блокировку.</p>
+    <p>Для Toon и Pro 11.0.59 проверена блокировка результата через Thry после генерации. Для исходных материалов с блокировкой см. строки Locked в таблице. Варианты Poiyomi Fur, Tessellated, Two Pass и Grab Pass не поддерживаются.</p>
     <table class="modes" aria-labelledby="modes" aria-describedby="animate-note">
       <thead><tr><th scope="col">Режим нормалей</th><th scope="col">Без блокировки</th><th scope="col">С блокировкой</th></tr></thead>
       <tbody>
@@ -74,7 +76,8 @@
       </tbody>
     </table>
     <h2 id="report">Как сообщить о проблеме</h2>
-    <p>Напишите в магазин dxvd hxvrt на BOOTH. Подробно опишите, что вы сделали, чего ожидали и что произошло. Укажите аватар, одежду и версию шейдера. При необходимости добавьте скриншот. Приложите логи Dynamic Folds в формате JSON.</p>
+    <p>Напишите в магазин dxvd hxvrt на BOOTH. Укажите шаги, ожидаемый и фактический результат, версии Dynamic Folds и шейдера. Приложите проверенный JSON и при необходимости снимок экрана.</p>
+    <p>Сводка <strong>support</strong> показывает последнюю неудачную попытку, состояния мешей, масок и материалов. После ошибки в черновике сохранённый результат может по-прежнему работать. В режиме <strong>Только окружение</strong> данных одежды нет. Если часть сведений не поместилась в 48 КиБ, выберите проблемный меш и обновите отчёт.</p>
     <ol>
       <li><div><h3>Откройте отчёт</h3><p>В Unity выберите объект Dynamic Folds – Garment Patch в Hierarchy. В Inspector нажмите шестерёнку рядом с ⓘ и выберите «Предпросмотр отчёта».</p></div>
         <svg viewBox="0 0 310 134" role="img" aria-label="Предпросмотр отчёта">

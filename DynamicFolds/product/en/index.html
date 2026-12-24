@@ -40,10 +40,10 @@
   <main>
     <div class="hero wrap">
       <div class="lead">
-        <p class="overline"><span>Product overview</span> / <span>VRChat</span> / <span>v1.0.0</span></p>
+        <p class="overline"><span>Product overview</span> / <span>VRChat</span> / <span><a href="#version"><u>v1.0.1</u></a></span></p>
         <h1><img class="wordmark" src="../../assets/wordmark.png?v=88b0ed17926f" width="933" height="160" alt="Dynamic Folds"></h1>
         <p class="intro">Bend a knee and creases gather behind it. Straighten the leg and they soften. Dynamic Folds is a Unity tool that brings this effect to VRChat clothing in real time, using normal maps to change the shading while keeping the silhouette intact.</p>
-        <p class="platform">Windows PC · lilToon / Poiyomi Toon / Poiyomi Pro (locked only)</p>
+        <p class="platform">Windows PC · lilToon / Poiyomi Toon / Poiyomi Pro</p>
         <div class="actions">
           <a class="primary" href="#start">Explore features <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
           <a class="watch" href="#strength-preview" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h5m4 0h7M4 16h9m4 0h3M9 6v4h4V6zM13 14v4h4v-4z"/></svg> Try it</a>
@@ -125,11 +125,11 @@
         </section>
         <section id="dependencies">
           <h2><span aria-hidden="true">03</span>Before you buy</h2>
-          <p>For VRChat on Windows PC with Unity’s Built-in Render Pipeline. Android and standalone Quest are unsupported. Use a Humanoid avatar and clothing with a SkinnedMeshRenderer.</p><p>Folds follow the deformation of the mesh. Areas bound to a single bone may stay smooth. The effect changes shading and does not simulate cloth movement or collisions. lilToon Fur and Gem are unsupported.</p><p>Tested with Unity 2022.3.22f1 and VRChat SDK Base and Avatars 3.10.7.</p><p>We tested <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 and <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67 and 10.0.32 in Unity. We used ThryEditor 2.74.4 with Poiyomi. You only need both shader families if the outfit uses both.</p><p>We tested both fold generation modes on locked Toon 9.2.80 and locked Pro 9.0.30 and 9.1.11. For locked Toon 9.1.20, we verified shader recognition only. <a href="../../compatibility/en/"><u>Tested shaders and modes</u></a></p><p>We also tested Modular Avatar 1.20.1 with NDMF 1.15.4. If your avatar and outfit don’t require Modular Avatar or NDMF, Dynamic Folds can use the VRChat SDK build pipeline directly. If your avatar or clothing requires these tools, install them in your package manager before importing. Third-party assets are sold or distributed separately.</p><p><a href="../../en/#requirements"><u>Mesh and shader compatibility</u></a></p>
+          <p>For VRChat on Windows PC with Unity’s Built-in Render Pipeline. Android and standalone Quest are unsupported. Use a Humanoid avatar and clothing with a SkinnedMeshRenderer.</p><p>Folds follow the deformation of the mesh. Areas bound to a single bone may stay smooth. The effect changes shading and does not simulate cloth movement or collisions. lilToon Fur and Gem are unsupported.</p><p>Tested with Unity 2022.3.22f1 and VRChat SDK Base and Avatars 3.10.7.</p><p>We tested <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 and <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67 and 10.0.32 in Unity. We used ThryEditor 2.74.4 with Poiyomi. You only need both shader families if the outfit uses both.</p><p>We also tested Poiyomi Toon 11.0.59 and Poiyomi Pro 9.3.67, 10.0.32 and 11.0.59 in Unity with Standard and Outline Early. Start with an unlocked material. Regenerate after switching shaders.</p><p>We tested both fold generation modes on locked Toon 9.2.80 and locked Pro 9.0.30 and 9.1.11. For locked Toon 9.1.20, we verified shader recognition only. <a href="../../compatibility/en/"><u>Tested shaders and modes</u></a></p><p>We also tested Modular Avatar 1.20.1 with NDMF 1.15.4. If your avatar and outfit don’t require Modular Avatar or NDMF, Dynamic Folds can use the VRChat SDK build pipeline directly. If your avatar or clothing requires these tools, install them in your package manager before importing. Third-party assets are sold or distributed separately.</p><p><a href="../../en/#requirements"><u>Mesh and shader compatibility</u></a></p>
         </section>
         <section id="setup">
           <h2><span aria-hidden="true">04</span>Installation</h2>
-          <p><strong>Dynamic Folds 1.0.0</strong> is a Unity editor tool for VRChat avatars on Windows PC. It uses Unity’s Built-in Render Pipeline. Back up your avatar project first.</p><ol>
+          <p><strong>Dynamic Folds 1.0.1</strong> is a Unity editor tool for VRChat avatars on Windows PC. It uses Unity’s Built-in Render Pipeline. Back up your avatar project first.</p><ol>
             <li>In <a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a>, open an Avatars project with <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a>. Install the shader specified by the outfit creator. If the outfit already uses a compatible locked Poiyomi Toon or Pro material, leave it locked. Add <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> if the avatar or outfit requires it. See the <a href="../../en/#dependencies" class="lookup">installation notes</a> for the tested versions.</li>
             <li>Let the VRChat SDK finish setting up the project. In Unity, choose <strong>Assets → Import Package → Custom Package…</strong>, open <code>dxvd_hxvrt_dynamic_folds.unitypackage</code>, import all items and wait for compilation to finish.</li>
             <li>Open a regular scene and exit Play Mode and Prefab Mode. In the <strong>Project</strong> window, find this prefab. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="Copy prefab path" title="Copy prefab path" data-done="Copied" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> Drag it into the <strong>Hierarchy</strong> as a direct child of the avatar root with the Humanoid Animator. Select the new instance.</li>
@@ -159,7 +159,7 @@
             <li>Custom fold patterns and more tools for editing them.</li>
             <li>Baking folds into textures for use in your own commercial projects.</li>
           </ul>
-          <p class="remark">Texture baking is planned for a future release. The <a href="#terms"><u>terms of use</u></a> apply to version 1.0.0.</p>
+          <p class="remark">Texture baking is planned for a future release. The <a href="#terms"><u>terms of use</u></a> apply to version 1.0.1.</p>
           <p class="remark">Plans may change based on your feedback.</p>
           <div class="tip"><div><strong>Holiday support</strong>
           <p>From December 27, 2026 through January 3, 2027, we’ll be slower than usual to respond.</p>
@@ -167,6 +167,15 @@
         </section>
         <section id="version">
           <h2><span aria-hidden="true">07</span>Version history</h2>
+          <h3>What’s new in 1.0.1</h3>
+          <ul>
+            <li>Poiyomi 11.0.59. Toon and Pro now support Standard and Outline Early. Start with an unlocked material.</li>
+            <li>Material selection. Use automatic selection or choose individual slots. Exclude specific variants from animated material swaps.</li>
+            <li>Test bending. Open the gear menu and select Test bending to measure how the fabric responds and see what may be preventing folds.</li>
+            <li>Individual resets. Use the arrow beside a value to reset just that setting. In a saved area with no open draft, it inherits the mesh value again. Resetting the brush preserves your painted mask.</li>
+            <li>Support reports. The JSON report now includes the last failure and the state of meshes, materials and masks. Review it before saving or export only the environment information.</li>
+          </ul>
+          <p>To update from 1.0.0, save the scene, back up your project and import the new package over the existing installation. Keep the <code>Generated</code> folder. If your folds already work, you can keep using them without regenerating.</p>
           <p><strong>1.0.0</strong> · Initial release</p><p><a href="https://dxvd-hxvrt.booth.pm/items/9475501"><u>Dynamic Folds · BOOTH ↗</u></a></p>
         </section>
       </article>
