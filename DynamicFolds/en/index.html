@@ -38,7 +38,7 @@
   <main>
     <div class="hero wrap">
       <div class="lead">
-        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.0.0</span></p>
+        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.0.1</span></p>
         <h1><img class="wordmark" src="../assets/wordmark.png?v=88b0ed17926f" width="933" height="160" alt="Dynamic Folds"></h1>
         <p class="intro">Bend a knee, lean forward or lift a leg. Dynamic Folds changes how light falls on the fabric as you move. The silhouette stays the same.</p>
         <div class="actions">
@@ -95,7 +95,8 @@
       <article>
         <section id="start">
           <h2><span aria-hidden="true">01</span>Your first folds</h2>
-          <p><strong>Dynamic Folds 1.0.0</strong> is a Unity editor tool for VRChat avatars on Windows PC. It uses Unity’s Built-in Render Pipeline. Back up your avatar project first. <a href="../product/en/#terms"><u>Terms of use ↗</u></a></p>
+          <p><strong>Dynamic Folds 1.0.1</strong> is a Unity editor tool for VRChat avatars on Windows PC. It uses Unity’s Built-in Render Pipeline. Back up your avatar project first. <a href="../product/en/#terms"><u>Terms of use ↗</u></a></p>
+          <p>When updating from 1.0.0, save the scene and back up your project. Import the package into the same folder. Keep one installation of Dynamic Folds and retain the Generated folder. Check your existing folds in Preview before generating again.</p>
           <ol>
             <li>In <a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a>, open an Avatars project with <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a>. Install the shader specified by the outfit creator. If the outfit already uses a compatible locked Poiyomi Toon or Pro material, leave it locked. Add <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> if the avatar or outfit requires it. See the <a href="#dependencies" class="lookup">installation notes</a> for the tested versions.</li>
             <li>Let the VRChat SDK finish setting up the project. In Unity, choose <strong>Assets → Import Package → Custom Package…</strong>, open <code>dxvd_hxvrt_dynamic_folds.unitypackage</code>, import all items and wait for compilation to finish.</li>
@@ -105,8 +106,8 @@
             <li>Return the avatar to a neutral pose. Press <strong>Generate Normals</strong>. When a check mark appears beside the row, use the ‹ › arrows in the preview to select a knee and watch it bend. Save the scene.</li>
           </ol>
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>Start with <strong>Standard 1K</strong>. Pause the animation with the knee bent to inspect the folds from the side and back.</span></p>
-          <details class="entry" id="dependencies" data-names="What to install for 1.0.0|1.0.0 の導入に必要なもの|1.0.0 설치에 필요한 패키지|Что установить для 1.0.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
-            <summary><span>What to install for 1.0.0</span></summary>
+          <details class="entry" id="dependencies" data-names="What to install for 1.0.1|1.0.1 の導入に必要なもの|1.0.1 설치에 필요한 패키지|Что установить для 1.0.1" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
+            <summary><span>What to install for 1.0.1</span></summary>
             <p>Tested with Unity 2022.3.22f1 and VRChat SDK Base and Avatars 3.10.7.</p>
             <p>We tested <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 and <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67 and 10.0.32 in Unity. We used ThryEditor 2.74.4 with Poiyomi. You only need both shader families if the outfit uses both.</p>
             <p>Use an unlocked base material for Poiyomi Toon 8.1.167. Compatible locked Toon 9.x and Pro materials can stay locked. We tested both fold generation modes on locked Toon 9.2.80 and locked Pro 9.0.30 and 9.1.11. For locked Toon 9.1.20, we verified shader recognition only. <a href="../compatibility/en/"><u>Tested shaders and modes</u></a></p>
@@ -180,9 +181,9 @@
             <summary><span>Auto Fit</span></summary>
             <p>In either generated mode this estimates sensitivity, fold scale, density and softness from the fabric response, selected slots and mask. Compare a shallow bend with a deep bend. Fine-tune the values and save the settings or generate normals.</p>
           </details>
-          <details class="entry" id="slots" data-names="Materials|マテリアル|머티리얼|Материалы" data-terms="slots слоты материал">
+          <details class="entry" id="slots" data-names="Materials|マテリアル|머티리얼|Материалы" data-terms="material swaps マテリアル切替 머티리얼 교체 сменные материалы slots слоты материал">
             <summary><span>Materials</span></summary>
-            <p>In Advanced Fold Settings, select the fabric slots and deselect the slots used for metal parts. Leave at least one slot selected. Generate again to preview newly included slots. If a buckle shares a slot with fabric, mask the buckle.</p>
+            <p>Select the garment row. <strong>Materials</strong> appears below the list when there are multiple materials or detected swaps. Start with <strong>Auto</strong>. Under <strong>Material swaps</strong>, uncheck variants that should keep their original appearance. Animated swaps require NDMF 1.8 or later with Animator Services at build time.</p>
           </details>
           <details class="entry" id="replacement" data-names="Replacing a material or shader|マテリアルやシェーダーの差し替え|머티리얼 또는 셰이더 교체|Замена материала или шейдера" data-terms="material replacement material swap change shader смена материала замена материала マテリアル 変更 差し替え 머티리얼 교체 셰이더 변경 Materials マテリアル 머티리얼 Материалы Generate Normals ノーマルマップを生成 노멀 맵 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>Replacing a material or shader</span></summary>
@@ -194,8 +195,9 @@
             <p>NDMF 1.8 or later applies folds to compatible material keys on the build copy. The original materials, clips and controllers stay unchanged. With <strong>Animate Existing Folds</strong>, keep the same normal maps, masks and UV settings across colors.</p>
             <p>Run <strong>VRChat SDK → Build &amp; Test</strong>, bend a joint and cycle through the colors. If folds disappear on one color, check the Unity Console for the material name and slot. Dynamic Folds leaves incompatible keys unchanged.</p>
           </details>
-          <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
+          <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="Test bending 曲がりを確認 굽힘 확인 проверить сгиб response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
             <summary><span>Fabric response</span></summary>
+            <p>Select the garment, open the gear menu and check the garment name. Click <strong>Test bending</strong> to start the measurement. If the cloth does not respond, check the skin weights, selected materials, mask and enabled zones.</p>
             <p>Expand the report under advanced settings. It shows responsive vertices and their share of the selected slots, followed by the torso count and median response. If a slot has no response, check weights, mask and enabled areas. After Auto Fit, ΔRGB indicates how visible the change is in the preview. <strong>Geometry only, render unavailable</strong> means only the shape could be evaluated.</p>
           </details>
         </section>
@@ -203,6 +205,8 @@
           <h2><span aria-hidden="true">05</span>Slider reference</h2>
           <button hidden class="expand" type="button" data-more="Expand all sliders" data-less="Collapse all sliders">Expand all sliders</button>
           <p>Select a mesh row. Open <strong>Advanced Fold Settings</strong> for additional sliders. Type exact values beside numeric sliders. Compare one change at a time in the same pose.</p>
+          <p>Click the arrow above or beside an edited number. In a saved zone with no open draft, resetting sensitivity, width, density or softness restores inheritance from the mesh. For example, after resetting softness, the zone follows later changes to mesh softness. In an open draft only the selected number changes. Save edits made in the zone window.</p>
+          <p>Resetting brush settings or overlay opacity preserves the painted mask. In <strong>Play Test</strong>, the strength arrow restores the value from the start of the current test.</p>
           <h3 id="sliders-group-1" data-names="">Pattern and depth</h3>
           <p>For <strong>Original + Generated Folds</strong> and <strong>Generated Folds Only</strong>.</p>
           <details class="entry" id="fabric" data-names="Fabric type|生地タイプ|원단 종류|Тип ткани" data-terms="fabric presets thin stretch soft fabric fine stretch anime stretch тип ткани пресеты Fine 薄手 얇은 원단 Тонкая Standard 標準 스탠다드 Стандартная Soft ソフト 부드러운 원단 Мягкая Stylized アニメ調 애니메이션풍 Стилизованная">
@@ -411,7 +415,7 @@
           </details>
           <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
             <summary><span>Compact textures for Android / Quest</span></summary>
-            <p>This texture import override limits new Android maps to 512 pixels with ASTC 6×6. PC keeps BC5. This setting only affects texture import. Version 1.0.0 is for VRChat on Windows PC. Android and standalone Quest are unsupported.</p>
+            <p>This texture import override limits new Android maps to 512 pixels with ASTC 6×6. PC keeps BC5. This setting only affects texture import. Version 1.0.1 is for VRChat on Windows PC. Android and standalone Quest are unsupported.</p>
           </details>
           <h3 id="maintenance-group-2" data-names="">Project files</h3>
           <details class="entry" id="generated" data-names="Generated|出力先|결과 폴더|Результаты" data-terms="generated originals папка файлы">
@@ -435,9 +439,10 @@
             <summary><span>Updates</span></summary>
             <p>Open the gear menu and click <strong>Check for Updates</strong> to read the version file on GitHub. <strong>Check for updates on project launch</strong> is off by default. When an update is available, save your project and use <strong>Open Booth Page</strong> to download it from BOOTH. Import the whole package into the same project and keep the <code>Generated</code> folder.</p>
           </details>
-          <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
+          <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="support lastFailureSequence masks slots report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
             <summary><span>Preview Report</span></summary>
             <p>Open the gear menu and select <strong>Preview Report</strong>. Choose <strong>Environment only</strong> for project details or select the affected Garment Patch for a clothing issue. Reproduce the problem, click <strong>Refresh preview</strong>, review the text and choose <strong>Save JSON locally</strong>. The JSON file stays local. Review it before sharing with support. <a href="../compatibility/en/#report"><u>How to report a problem ↗</u></a></p>
+            <p>The <strong>support</strong> summary identifies the last failed attempt and shows mesh, mask and material states. A failed draft can leave the saved result working. <strong>Environment only</strong> omits garment data. If details were omitted to stay within 48 KiB, select the affected mesh and refresh the preview.</p>
           </details>
         </section>
         <section id="help">
