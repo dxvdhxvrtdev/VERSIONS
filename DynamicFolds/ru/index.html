@@ -38,7 +38,7 @@
   <main>
     <div class="hero wrap">
       <div class="lead">
-        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.0.1</span></p>
+        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.0.0</span></p>
         <h1><img class="wordmark" src="../assets/wordmark.png?v=88b0ed17926f" width="933" height="160" alt="Dynamic Folds"></h1>
         <p class="intro">Согните колено, наклонитесь или поднимите ногу. Dynamic Folds меняет то, как свет ложится на ткань при движении. Силуэт одежды остаётся прежним.</p>
         <div class="actions">
@@ -95,8 +95,7 @@
       <article>
         <section id="start">
           <h2><span aria-hidden="true">01</span>Первые складки</h2>
-          <p><strong>Dynamic Folds 1.0.1</strong> рассчитан на VRChat для Windows и встроенный рендерер Unity (Built-in). Перед установкой сделайте резервную копию проекта. <a href="../product/ru/#terms"><u>Условия использования ↗</u></a></p>
-          <p>При обновлении с 1.0.0 сохраните сцену и сделайте резервную копию. Импортируйте пакет в ту же папку. Оставьте одну установку Dynamic Folds и сохраните папку Generated. Проверьте прежний результат в превью, прежде чем запускать генерацию.</p>
+          <p><strong>Dynamic Folds 1.0.0</strong> рассчитан на VRChat для Windows и встроенный рендерер Unity (Built-in). Перед установкой сделайте резервную копию проекта. <a href="../product/ru/#terms"><u>Условия использования ↗</u></a></p>
           <ol>
             <li>В <a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> откройте проект Avatars на <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a>. Установите шейдер, указанный автором одежды. Если материал уже использует совместимый заблокированный Poiyomi Toon или Pro, оставьте его заблокированным. Если аватару или одежде нужен <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a>, добавьте его заранее. Версии для проверки указаны в <a href="#dependencies" class="lookup">списке зависимостей</a>.</li>
             <li>Дождитесь первичной настройки проекта в VRChat SDK. В Unity выберите <strong>Assets → Import Package → Custom Package…</strong>, откройте <code>dxvd_hxvrt_dynamic_folds.unitypackage</code>, отметьте все компоненты и дождитесь завершения импорта и компиляции.</li>
@@ -106,8 +105,8 @@
             <li>Верните аватар в нейтральную позу. Нажмите «<strong>Сгенерировать нормали</strong>». Когда рядом со строкой появится галочка, выберите в превью колено стрелками ‹ › и проследите за сгибом. Сохраните сцену.</li>
           </ol>
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>Для первого сравнения выберите качество «<strong>Стандарт 1K</strong>». Остановите анимацию на согнутом колене, чтобы рассмотреть складки сбоку и сзади.</span></p>
-          <details class="entry" id="dependencies" data-names="What to install for 1.0.1|1.0.1 の導入に必要なもの|1.0.1 설치에 필요한 패키지|Что установить для 1.0.1" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
-            <summary><span>Что установить для 1.0.1</span></summary>
+          <details class="entry" id="dependencies" data-names="What to install for 1.0.0|1.0.0 の導入に必要なもの|1.0.0 설치에 필요한 패키지|Что установить для 1.0.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
+            <summary><span>Что установить для 1.0.0</span></summary>
             <p>Проверено в Unity 2022.3.22f1 с VRChat SDK Base и Avatars 3.10.7.</p>
             <p>В Unity проверены <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 и <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67 и 10.0.32 с ThryEditor 2.74.4. Устанавливайте lilToon и Poiyomi вместе, только если одежда использует оба шейдера.</p>
             <p>Для Poiyomi Toon 8.1.167 нужен разблокированный базовый материал. Совместимые заблокированные материалы Toon 9.x и Pro можно оставить как есть. Оба режима генерации проверены на Locked Toon 9.2.80 и Locked Pro 9.0.30 и 9.1.11. Для Locked Toon 9.1.20 проверено только распознавание шейдера. <a href="../compatibility/ru/"><u>Проверенные шейдеры и режимы</u></a></p>
@@ -181,9 +180,9 @@
             <summary><span>Автоподбор</span></summary>
             <p>В режимах генерации кнопка подбирает четыре параметра по отклику ткани, выбранным материалам и маске. Это чувствительность, ширина, плотность и мягкость. Сравните небольшой и глубокий сгиб, уточните значения вручную и сохраните настройки или сгенерируйте нормали.</p>
           </details>
-          <details class="entry" id="slots" data-names="Materials|マテリアル|머티리얼|Материалы" data-terms="material swaps マテリアル切替 머티리얼 교체 сменные материалы slots слоты материал">
+          <details class="entry" id="slots" data-names="Materials|マテリアル|머티리얼|Материалы" data-terms="slots слоты материал">
             <summary><span>Материалы</span></summary>
-            <p>Выберите строку одежды. Если у меша несколько материалов или найдены сменные варианты, под списком появится раздел <strong>Материалы</strong>. Для начала оставьте <strong>Авто</strong>. В разделе <strong>Сменные материалы</strong> снимите галочку у вариантов, на которых не нужны складки. Для анимированных замен при сборке нужен NDMF 1.8 или новее с Animator Services.</p>
+            <p>В расширенных настройках оставьте галочки у ткани и снимите их с металлических деталей. Хотя бы один слот должен остаться выбранным. Повторите генерацию, чтобы увидеть новые слоты. Если ткань и пряжка используют один слот, защитите пряжку маской.</p>
           </details>
           <details class="entry" id="replacement" data-names="Replacing a material or shader|マテリアルやシェーダーの差し替え|머티리얼 또는 셰이더 교체|Замена материала или шейдера" data-terms="material replacement material swap change shader смена материала замена материала マテリアル 変更 差し替え 머티리얼 교체 셰이더 변경 Materials マテリアル 머티리얼 Материалы Generate Normals ノーマルマップを生成 노멀 맵 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>Замена материала или шейдера</span></summary>
@@ -195,9 +194,8 @@
             <p>При сборке через NDMF 1.8 или новее складки применяются к совместимым материалам в ключах анимации на копии аватара. Исходные материалы, клипы и контроллеры остаются без изменений. В режиме <strong>Анимация исходных складок</strong> у всех цветов должны совпадать карты нормалей, маски и настройки UV.</p>
             <p>Запустите <strong>VRChat SDK → Build &amp; Test</strong>, согните сустав и переключите цвета. Если складки пропали на одном из цветов, найдите в консоли Unity предупреждение с названием материала и номером слота. Для несовместимых материалов ключи остаются без изменений.</p>
           </details>
-          <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="Test bending 曲がりを確認 굽힘 확인 проверить сгиб response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
+          <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
             <summary><span>Отклик ткани</span></summary>
-            <p>Выберите одежду и откройте шестерёнку → <strong>Проверить сгиб</strong>. Сверьте имя одежды в окне. Проверка начнётся только после нажатия кнопки. Если ткань не реагирует, проверьте веса, выбранные материалы, маску и включённые зоны.</p>
             <p>В расширенных настройках разверните отчёт. Сначала показаны реагирующие вершины и их доля в выбранных слотах, затем число вершин корпуса и медианный отклик. Если слот не реагирует, проверьте веса, маску и включённые зоны. После автоподбора ΔRGB показывает, насколько заметна разница в превью. «<strong>Только геометрия, рендер недоступен</strong>» означает, что оценивалась только геометрия.</p>
           </details>
         </section>
@@ -205,8 +203,6 @@
           <h2><span aria-hidden="true">05</span>Справочник ползунков</h2>
           <button hidden class="expand" type="button" data-more="Раскрыть все ползунки" data-less="Свернуть все ползунки">Раскрыть все ползунки</button>
           <p>Выберите строку меша. Остальные ползунки находятся в разделе «<strong>Расширенные настройки складок</strong>». Рядом с числовым ползунком можно ввести точное значение. Для сравнения меняйте по одному параметру в одной позе.</p>
-          <p>Нажмите стрелку над изменённым числом или справа от него. В сохранённой зоне без открытого черновика сброс чувствительности, ширины складок, плотности или мягкости возвращает наследование от меша. Например, после сброса мягкости в зоне она снова меняется вместе с мягкостью меша. В открытом черновике меняется только выбранное число. В окне зон сохраните правки.</p>
-          <p>Сброс параметров кисти или непрозрачности слоя сохраняет рисунок маски. В <strong>Тесте в Play Mode</strong> стрелка возвращает силу складок к значению в начале текущего теста.</p>
           <h3 id="sliders-group-1" data-names="">Рисунок и глубина</h3>
           <p>Для режимов «<strong>Исходные нормали + складки</strong>» и «<strong>Только новые складки</strong>».</p>
           <details class="entry" id="fabric" data-names="Fabric type|生地タイプ|원단 종류|Тип ткани" data-terms="fabric presets thin stretch soft fabric fine stretch anime stretch тип ткани пресеты Fine 薄手 얇은 원단 Тонкая Standard 標準 스탠다드 Стандартная Soft ソフト 부드러운 원단 Мягкая Stylized アニメ調 애니메이션풍 Стилизованная">
@@ -415,7 +411,7 @@
           </details>
           <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
             <summary><span>Компактные текстуры для Android / Quest</span></summary>
-            <p>Этот параметр задаёт для новых карт в Android предел 512 пикселей и ASTC 6×6. Для ПК остаётся BC5. Эта настройка влияет только на импорт текстур. Версия 1.0.1 предназначена для VRChat на ПК с Windows. Android и автономный режим Quest не поддерживаются. Это ограничение не распространяется на Quest в режиме PCVR через Link или Air Link.</p>
+            <p>Этот параметр задаёт для новых карт в Android предел 512 пикселей и ASTC 6×6. Для ПК остаётся BC5. Эта настройка влияет только на импорт текстур. Версия 1.0.0 предназначена для VRChat на ПК с Windows. Android и автономный режим Quest не поддерживаются. Это ограничение не распространяется на Quest в режиме PCVR через Link или Air Link.</p>
           </details>
           <h3 id="maintenance-group-2" data-names="">Файлы проекта</h3>
           <details class="entry" id="generated" data-names="Generated|出力先|결과 폴더|Результаты" data-terms="generated originals папка файлы">
@@ -439,10 +435,9 @@
             <summary><span>Обновления</span></summary>
             <p>В меню шестерёнки нажмите «<strong>Проверить обновления</strong>». Проверка читает файл версии с GitHub. Автоматическая проверка при запуске выключена по умолчанию. Если есть новая версия, сохраните проект, нажмите «<strong>Открыть страницу Booth</strong>» и скачайте обновление с BOOTH. Импортируйте пакет целиком в тот же проект. Сохраните папку <code>Generated</code>.</p>
           </details>
-          <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="support lastFailureSequence masks slots report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
+          <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
             <summary><span>Предпросмотр отчёта</span></summary>
             <p>Откройте шестерёнку и выберите «<strong>Предпросмотр отчёта</strong>». Для сведений о проекте выберите «<strong>Только окружение</strong>». Для ошибки одежды укажите нужный Garment Patch. После воспроизведения ошибки нажмите «<strong>Обновить отчёт</strong>», проверьте текст и выберите «<strong>Сохранить JSON</strong>». JSON сохраняется локально. Перед отправкой в поддержку проверьте содержимое. <a href="../compatibility/ru/#report"><u>Как сообщить о проблеме ↗</u></a></p>
-            <p>Сводка <strong>support</strong> показывает последнюю неудачную попытку, состояния мешей, масок и материалов. После ошибки в черновике сохранённый результат может по-прежнему работать. В режиме <strong>Только окружение</strong> данных одежды нет. Если часть сведений не поместилась в 48 КиБ, выберите проблемный меш и обновите отчёт.</p>
           </details>
         </section>
         <section id="help">

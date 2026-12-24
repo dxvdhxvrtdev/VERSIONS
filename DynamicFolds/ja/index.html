@@ -38,7 +38,7 @@
   <main>
     <div class="hero wrap">
       <div class="lead">
-        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.0.1</span></p>
+        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.0.0</span></p>
         <h1><img class="wordmark" src="../assets/wordmark.png?v=88b0ed17926f" width="933" height="160" alt="Dynamic Folds"></h1>
         <p class="intro">膝を曲げたり、前かがみになったり、脚を上げたりしてみましょう。Dynamic Folds は動きに合わせて布への光の当たり方を変え、衣装のシルエットを保ったままシワを表現します。</p>
         <div class="actions">
@@ -95,10 +95,9 @@
       <article>
         <section id="start">
           <h2><span aria-hidden="true">01</span>シワを付けてみる</h2>
-          <p><strong>Dynamic Folds 1.0.1</strong> は Windows PC 版 VRChat 向けです。Unity の Built-in Render Pipeline を使用します。作業前にアバターのプロジェクトをバックアップしてください。 <a href="../product/ja/#terms"><u>利用規約 ↗</u></a></p>
-          <p>1.0.0 から更新する場合は、シーンを保存し、プロジェクトをバックアップしてから同じフォルダーにインポートしてください。Dynamic Folds は重複してインストールせず、Generated フォルダーは残してください。再生成する前に、既存のシワをプレビューで確認します。</p>
+          <p><strong>Dynamic Folds 1.0.0</strong> は Windows PC 版 VRChat 向けです。Unity の Built-in Render Pipeline を使用します。作業前にアバターのプロジェクトをバックアップしてください。 <a href="../product/ja/#terms"><u>利用規約 ↗</u></a></p>
           <ol>
-            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> から <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> の Avatars プロジェクトを開きます。衣装の作者が指定するシェーダーを導入してください。対応する Poiyomi Toon または Pro のマテリアルがすでにロックされている場合は、そのままお使いください。アバターや衣装に <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> が必要な場合は、先に導入してください。動作確認に使用したバージョンは「<a href="#dependencies" class="lookup">1.0.1 の導入に必要なもの</a>」でご確認ください。</li>
+            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> から <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> の Avatars プロジェクトを開きます。衣装の作者が指定するシェーダーを導入してください。対応する Poiyomi Toon または Pro のマテリアルがすでにロックされている場合は、そのままお使いください。アバターや衣装に <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> が必要な場合は、先に導入してください。動作確認に使用したバージョンは「<a href="#dependencies" class="lookup">1.0.0 の導入に必要なもの</a>」でご確認ください。</li>
             <li>VRChat SDK の初期設定が終わったら、Unity の <strong>Assets → Import Package → Custom Package…</strong> で <code>dxvd_hxvrt_dynamic_folds.unitypackage</code> を選びます。すべての項目にチェックを入れてインポートし、コンパイルが終わるまで待ちます。</li>
             <li>Play Mode と Prefab Mode を終了し、通常のシーンを開きます。<strong>Project</strong> で次のプレハブを探します。<div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="プレハブのパスをコピー" title="プレハブのパスをコピー" data-done="コピーしました" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong> で、Humanoid の Animator があるアバターのルート直下にドラッグし、追加したオブジェクトを選びます。</li>
             <li>衣装のうち、<code>SkinnedMeshRenderer</code> が付いたオブジェクト（ここではストッキング）を <strong>Hierarchy</strong> からメッシュ一覧にドラッグします。「<strong>選択</strong>」を押して <strong>Scene</strong> ビューで衣装をクリックする方法もあります。<code>Esc</code> で選択を中止できます。</li>
@@ -106,8 +105,8 @@
             <li>アバターを基本姿勢に戻し、「<strong>ノーマルマップを生成</strong>」を押します。行にチェックマークが付いたら、プレビューの ‹ › で膝を選び、曲げたときのシワを確認します。シーンを保存します。</li>
           </ol>
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>最初は「<strong>標準 1K</strong>」がおすすめです。膝を曲げたところで一時停止し、横や後ろからシワを確認してみましょう。</span></p>
-          <details class="entry" id="dependencies" data-names="What to install for 1.0.1|1.0.1 の導入に必要なもの|1.0.1 설치에 필요한 패키지|Что установить для 1.0.1" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
-            <summary><span>1.0.1 の導入に必要なもの</span></summary>
+          <details class="entry" id="dependencies" data-names="What to install for 1.0.0|1.0.0 の導入に必要なもの|1.0.0 설치에 필요한 패키지|Что установить для 1.0.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
+            <summary><span>1.0.0 の導入に必要なもの</span></summary>
             <p>Unity 2022.3.22f1 と VRChat SDK Base・Avatars 3.10.7 で動作を確認しました。</p>
             <p>Unity で <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 と <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67、10.0.32 の動作を確認しました。Poiyomi では ThryEditor 2.74.4 を使用しました。衣装に lilToon と Poiyomi が混在する場合のみ、両方を導入してください。</p>
             <p>Poiyomi Toon 8.1.167 では、ベースにロックされていないマテリアルを使います。対応する Toon 9.x と Pro のマテリアルはロックしたまま使えます。 ロック済みの Toon 9.2.80 と Pro 9.0.30、9.1.11 では、シワを生成する 2 つのモードを確認しました。ロック済みの Toon 9.1.20 はシェーダーの認識のみ確認済みです。<a href="../compatibility/ja/"><u>動作確認済みのシェーダーとモード</u></a></p>
@@ -181,9 +180,9 @@
             <summary><span>自動調整</span></summary>
             <p>生成モードで、布の反応、選択したスロットとマスクを基に感度、シワの幅、密度、柔らかさを調整します。浅い曲げと深い曲げを比較し、微調整して設定を保存するかノーマルマップを生成します。</p>
           </details>
-          <details class="entry" id="slots" data-names="Materials|マテリアル|머티리얼|Материалы" data-terms="material swaps マテリアル切替 머티리얼 교체 сменные материалы slots слоты материал">
+          <details class="entry" id="slots" data-names="Materials|マテリアル|머티리얼|Материалы" data-terms="slots слоты материал">
             <summary><span>マテリアル</span></summary>
-            <p>衣装の行を選択します。マテリアルが複数ある場合や切替先が検出された場合は、一覧の下に「<strong>マテリアル</strong>」が表示されます。最初は「<strong>自動</strong>」のままにします。「<strong>マテリアル切替</strong>」でシワを付けない切替先のチェックを外します。アニメーションによる切替には、ビルド時に Animator Services 対応の NDMF 1.8 以降が必要です。</p>
+            <p>詳細設定で布を選び、金属のスロットを外します。最低1つは残します。追加したスロットは再生成後に確認できます。バックルと布が同じスロットならバックルにマスクを塗ります。</p>
           </details>
           <details class="entry" id="replacement" data-names="Replacing a material or shader|マテリアルやシェーダーの差し替え|머티리얼 또는 셰이더 교체|Замена материала или шейдера" data-terms="material replacement material swap change shader смена материала замена материала マテリアル 変更 差し替え 머티리얼 교체 셰이더 변경 Materials マテリアル 머티리얼 Материалы Generate Normals ノーマルマップを生成 노멀 맵 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>マテリアルやシェーダーの差し替え</span></summary>
@@ -195,9 +194,8 @@
             <p>NDMF 1.8 以降では、ビルド時にアバターのコピー上で、アニメーションの各キーが参照する対応マテリアルにシワを適用します。元のマテリアル、クリップ、コントローラーは変更されません。「既存のシワを動かす」を使う場合は、全色でノーマルマップ、マスク、UV 設定をそろえてください。</p>
             <p><strong>VRChat SDK → Build &amp; Test</strong> で関節を曲げ、色を順に切り替えます。特定の色でシワが消える場合は、Unity のコンソールで警告に表示されるマテリアル名とスロット番号を確認してください。非対応のマテリアルを参照するキーは元のままです。</p>
           </details>
-          <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="Test bending 曲がりを確認 굽힘 확인 проверить сгиб response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
+          <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
             <summary><span>生地の反応</span></summary>
-            <p>衣装を選択して歯車メニューを開き、衣装名を確認します。「<strong>曲がりを確認</strong>」を押すと測定が始まります。生地が反応しない場合は、ウェイト、選択したマテリアル、マスク、有効な部位を確認してください。</p>
             <p>詳細設定でレポートを開きます。選択したスロットの反応する頂点数と割合、胴体の頂点数、反応の中央値の順に表示します。反応がなければウェイト、マスク、有効な部位を確認します。自動調整後の ΔRGB はプレビューでの変化の見えやすさを示します。「<strong>レンダー不可のため形状のみ</strong>」は形状だけで推定した場合に表示されます。</p>
           </details>
         </section>
@@ -205,8 +203,6 @@
           <h2><span aria-hidden="true">05</span>スライダー一覧</h2>
           <button hidden class="expand" type="button" data-more="すべての項目を開く" data-less="すべての項目を閉じる">すべての項目を開く</button>
           <p>メッシュの行を選び、「<strong>シワの詳細設定</strong>」で追加のスライダーを開きます。数値は横の欄に直接入力できます。同じポーズで一つずつ比べてください。</p>
-          <p>変更した数値の上または右にある矢印を押します。編集中の下書きがない場合、保存済みの部位で感度、シワの幅、密度、柔らかさをリセットすると、その項目が再びメッシュの値に連動します。例えば、柔らかさをリセットした部位には、以後のメッシュの柔らかさの変更も反映されます。下書きの編集中は選択した数値だけが変わります。部位の編集ウィンドウでは変更を保存してください。</p>
-          <p>ブラシの設定やオーバーレイの不透明度をリセットしても、描いたマスクは残ります。プレイモードのテスト中に強さの矢印を押すと、今回のテスト開始時の値に戻ります。</p>
           <h3 id="sliders-group-1" data-names="">形と深さ</h3>
           <p>「<strong>元のノーマル＋新しいシワ</strong>」と「<strong>生成したシワのみ</strong>」用です。</p>
           <details class="entry" id="fabric" data-names="Fabric type|生地タイプ|원단 종류|Тип ткани" data-terms="fabric presets thin stretch soft fabric fine stretch anime stretch тип ткани пресеты Fine 薄手 얇은 원단 Тонкая Standard 標準 스탠다드 Стандартная Soft ソフト 부드러운 원단 Мягкая Stylized アニメ調 애니메이션풍 Стилизованная">
@@ -415,7 +411,7 @@
           </details>
           <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
             <summary><span>Android / Quest 用にテクスチャを軽量化</span></summary>
-            <p>新しく生成したマップの Android 向けインポート設定を、最大 512 ピクセル、ASTC 6×6 にします。PC では BC5 のままです。この設定で変わるのはテクスチャのインポート設定だけです。バージョン 1.0.1 は Windows PC 版 VRChat 専用です。Android 版および Quest 単体での利用はサポート対象外です。</p>
+            <p>新しく生成したマップの Android 向けインポート設定を、最大 512 ピクセル、ASTC 6×6 にします。PC では BC5 のままです。この設定で変わるのはテクスチャのインポート設定だけです。バージョン 1.0.0 は Windows PC 版 VRChat 専用です。Android 版および Quest 単体での利用はサポート対象外です。</p>
           </details>
           <h3 id="maintenance-group-2" data-names="">プロジェクトのファイル</h3>
           <details class="entry" id="generated" data-names="Generated|出力先|결과 폴더|Результаты" data-terms="generated originals папка файлы">
@@ -439,10 +435,9 @@
             <summary><span>アップデート</span></summary>
             <p>歯車メニューの「<strong>アップデートを確認</strong>」で GitHub のバージョン情報を確認します。「<strong>プロジェクト起動時に自動で更新を確認</strong>」は初期設定ではオフです。更新がある場合はプロジェクトを保存し、「<strong>Boothページを開く</strong>」から BOOTH で最新版をダウンロードしてください。<code>Generated</code> フォルダーを残したまま、同じプロジェクトにパッケージ全体をインポートします。</p>
           </details>
-          <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="support lastFailureSequence masks slots report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
+          <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
             <summary><span>レポートを表示</span></summary>
             <p>歯車アイコンをクリックし、「<strong>レポートを表示</strong>」を選びます。プロジェクトの情報だけを調べる場合は「<strong>環境情報のみ</strong>」、衣装に問題がある場合は対象の Garment Patch を選択します。問題を再現した後、「<strong>プレビュー更新</strong>」で内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。JSON ファイルはお使いの PC に保存されます。サポートに送る前に内容を確認してください。 <a href="../compatibility/ja/#report"><u>不具合の報告方法 ↗</u></a></p>
-            <p><strong>support</strong> 欄には直近の失敗とメッシュ、マスク、マテリアルの状態が表示されます。下書きからの生成に失敗しても、保存済みの結果は有効な場合があります。「<strong>環境情報のみ</strong>」には衣装の情報が含まれません。48 KiB の上限で詳細が省略された場合は、該当するメッシュを選択してプレビューを更新してください。</p>
           </details>
         </section>
         <section id="help">
