@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dynamic Folds · Compatibility</title>
+  <title>Dynamic Folds 1.1.0 · Compatibility</title>
+  <meta name="description" content="Check your VRChat outfit, shader variant and normal map mode. Explore 11 tested avatar bases and see when PhysBones or NDMF are needed.">
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../../guide.js?v=64ff1604b5de" defer></script>
+  <script src="../../guide.js?v=5c08fb4494e1" defer></script>
 
   <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
   <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
@@ -60,7 +61,7 @@
     </nav>
     <div class="block" id="avatars">
       <h2><span aria-hidden="true">01</span>Tested avatar bases</h2>
-      <p class="desc">We ran in-depth Unity tests on these <strong>11 bases</strong>. Folds should also work on other avatars that meet the <a class="textlink" href="#environment">avatar, clothing and shader requirements</a>.</p>
+      <p class="desc">We ran in-depth Unity tests on these <strong>11 bases</strong>. Other bases should work too when your setup meets the <a class="textlink" href="#environment">avatar, clothing and shader requirements</a>.</p>
       <div class="bases">
         <div>
           <h3>Folds on clothing <small>7 bases</small></h3>
@@ -100,14 +101,14 @@
         </div>
         <details>
           <summary>Which builds did you test? What should I check on MANUKA?</summary>
-          <p>In 1.0.1, we also tested Keep generation and builds with Modular Avatar and NDMF on MANUKA, Airi and Chocolat. Dynamic Folds generated folds for both material slots on each base.</p>
+          <p>In 1.0.1, we generated folds in Keep mode and tested builds with Modular Avatar and NDMF on MANUKA, Airi and Chocolat. Dynamic Folds generated folds for both material slots on each base.</p>
           <p>If the stockings are barely visible on MANUKA after building, check the outfit menu and the value of the blend shape <b>Shrink_stocking (default)</b>. In our test, a value of 100 hid the fabric even without Dynamic Folds.</p>
         </details>
       </div>
     </div>
     <div class="block" id="shaders">
       <h2><span aria-hidden="true">02</span>Tested shaders</h2>
-      <p class="desc">Check the garment’s material settings for the shader name and version. Some variants support only certain normal map modes.</p>
+      <p class="desc">Check the shader name and variant on the garment’s material, then find the installed version below. Poiyomi requires ThryEditor. Some variants support only certain <a class="textlink" href="#modes">normal map modes</a>.</p>
       <div class="shader-pick" role="group" aria-label="Shader family">
         <button type="button" aria-pressed="true" data-family="lil" aria-controls="liltoon">lilToon</button>
         <button type="button" aria-pressed="false" data-family="poi" aria-controls="poiyomi">Poiyomi Toon and Pro</button>
@@ -124,12 +125,12 @@
           <tr><th scope="row">Other variants</th><td>2.4.1</td><td>Fur, Fur Cutout, Fur Two Pass, Gem, Refraction Blur, Overlay and Overlay One Pass.</td></tr>
         </tbody>
       </table>
-      <div class="aside-text"><p>We checked that the Opaque variant of <b>lilToon_FresnelAlphaEx</b> compiles with Keep and DynamicExisting. For transparent materials, use Keep or FoldsOnly. <a class="textlink" href="#stockings">See 487+Style Stockings ↑</a></p></div>
+      <div class="aside-text"><p>We verified that the Opaque variant of <b>lilToon_FresnelAlphaEx</b> compiles with Keep and DynamicExisting. For transparent materials, use Keep or FoldsOnly. <a class="textlink" href="#stockings">See 487+Style Stockings ↑</a></p></div>
       <details><summary>Which channels can I use for ID Mask?</summary><p>Use UV0–UV3 for ID Mask. UV4 is available only in DynamicExisting. UV5–UV7 are already in use. VertexID works as long as seam repair doesn’t need to add vertices.</p></details>
       </div>
       <div id="poiyomi" data-panel="poi">
         <h3 class="sr">Poiyomi Toon and Pro</h3>
-        <p class="aside-text">For <b>56 variants</b>, we checked whether Dynamic Folds accepted the material in each of the three normal map modes. We compared sleeve renders on Toon 9.3.67, 10.0.32, 11.0.59 and Pro 11.0.59. Compatibility with other builds depends on the shader structure.</p>
+        <p class="aside-text">We checked <b>56 variants</b> for material compatibility in each of the three normal map modes. We compared sleeve renders on Toon 9.3.67, 10.0.32, 11.0.59 and Pro 11.0.59. Compatibility with other builds depends on the shader structure.</p>
         <table class="shaders" aria-label="Tested Poiyomi variants">
           <thead><tr><th scope="col">Shader</th><th scope="col">Versions</th><th scope="col">Tested variants</th></tr></thead>
           <tbody>
@@ -140,7 +141,7 @@
           </tbody>
         </table>
         <div class="alert"><p><b>Grab Pass in Pro 10.0.32 and 11.0.59 is incompatible with Dynamic Folds.</b> Raymarching uses UV6–UV8. If you can switch shaders, try Pro Self Grab, Toon Grab Pass or Standard.</p></div>
-        <details><summary>Which other Pro variants have limitations?</summary><p>Pro 9.3.67 does not support Fur, World Fur, Tessellated, Tessellated Geom, ShatterWave, Wireframe or Geom with Dynamic Folds. We tested Lil Fur and Lil Fur Two Pass separately and listed them above.</p><p>Particle, Two Pass Particle, Geometric Dissolve and Tessellated Geometric Dissolve are incompatible in the Pro versions we tested. For Pro Tessellated Geom 10.0.32 and 11.0.59, we’ve only reviewed the code structure. We haven’t verified generation or rendering yet.</p></details>
+        <details><summary>Which other Pro variants have limitations?</summary><p>On Pro 9.3.67, Dynamic Folds is incompatible with Fur, World Fur, Tessellated, Tessellated Geom, ShatterWave, Wireframe and Geom. We tested Lil Fur and Lil Fur Two Pass separately and listed them above.</p><p>Particle, Two Pass Particle, Geometric Dissolve and Tessellated Geometric Dissolve are incompatible in the Pro versions we tested. For Pro Tessellated Geom 10.0.32 and 11.0.59, we’ve only reviewed the code structure. We haven’t verified generation or rendering yet.</p></details>
         <details><summary>What if Thry has already locked my material?</summary><p>Compatible Poiyomi materials can stay locked for Keep and FoldsOnly. For DynamicExisting, use an unlocked copy.</p><p>In 1.1.0, we tested Keep with locked Toon 9.1.20 and Pro 9.1.11 materials. In the previous version, we tested both generation modes with locked Toon 9.2.80 and Pro 9.0.30 and 9.1.11.</p><p>Generation is unavailable on locked Pro Fur, Pro Particle and Pro Geom materials. We tested locking after generation separately. On Pro 11.0.59, we verified that PhysBone bindings still worked after locking with Thry.</p></details>
       </div>
     </div>
@@ -156,10 +157,10 @@
     </div>
     <div class="block" id="physbones">
       <h2><span aria-hidden="true">04</span>When you need PhysBones and NDMF</h2>
-      <p class="desc">PhysBone response is off by default. If your avatar already has PhysBones, you can use their motion in two ways.</p>
+      <p class="desc">PhysBone response is off by default. If your avatar already has PhysBones, select a garment and try <a class="textlink" href="../../en/#phys-autosetup">Auto Setup</a>. The two modes below use different kinds of motion.</p>
       <div class="features">
         <div><h3>Cloth compression</h3><b>No NDMF required</b><p>Use this for skirts, dresses and coats already weighted to PhysBone chains. Folds appear where the fabric compresses.</p></div>
-        <div><h3>Link to a PhysBone</h3><b>NDMF 1.8+ with Animator Services</b><p>On fitted clothing, folds respond to the angle of a PhysBone. You can set up to four bindings per mesh.</p></div>
+        <div><h3>Link to a PhysBone</h3><b>NDMF 1.8+ with Animator Services</b><p>On fitted clothing, folds respond to the angle of a PhysBone. Each mesh supports up to four bindings. NDMF is required at build time.</p></div>
       </div>
       <p class="aside-text">Keeping folds during animated material swaps also requires NDMF 1.8 or later with Animator Services. Install Modular Avatar if your avatar or outfit requires it.</p>
       <a class="textlink" href="../../en/#color-swaps">Changing clothing colors ↗</a>
@@ -167,7 +168,7 @@
     <div class="block" id="environment">
       <h2><span aria-hidden="true">05</span>Requirements and test setup</h2>
       <div class="features">
-        <div><h3>Avatar and clothing</h3><p>Use an avatar with a Humanoid Animator and clothing with a SkinnedMeshRenderer. Check that the mesh has bone weights, normals and UV0, and that Unity can read it. Install the shader used by the garment. Folds may be barely visible where the fabric follows a single bone.</p></div>
+        <div><h3>Avatar and clothing</h3><p>Your avatar needs a Humanoid Animator and a VRC Avatar Descriptor. The garment needs a SkinnedMeshRenderer, bone weights, normals and UV0. Check Read/Write on the mesh, install the garment’s shader and review any warnings about extra UV channels. Folds may be subtle where the fabric follows just one bone.</p></div>
         <div><h3>Platform</h3><p>Dynamic Folds supports VRChat on Windows PC with Unity’s Built-in Render Pipeline. On Quest, you can run PC VRChat via Link or Air Link. Standalone Quest and Android are unsupported.</p></div>
       </div>
       <h3 class="subhead">Versions tested with 1.1.0</h3>

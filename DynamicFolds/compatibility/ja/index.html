@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dynamic Folds · 対応一覧</title>
+  <meta name="description" content="Dynamic Folds 1.1.0 の動作条件とテスト結果。11種類の素体で確認した衣装、lilToon・Poiyomi の対応モード、PhysBones と NDMF が必要な場合をまとめました。">
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../../guide.js?v=64ff1604b5de" defer></script>
+  <script src="../../guide.js?v=5c08fb4494e1" defer></script>
 
   <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
   <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
@@ -60,7 +61,7 @@
     </nav>
     <div class="block" id="avatars">
       <h2><span aria-hidden="true">01</span>動作確認済みの素体</h2>
-      <p class="desc">以下の<strong>11種類の素体</strong>で Unity 上の詳しいテストを行いました。ほかのアバターでも、<a class="textlink" href="#environment">アバター・衣装・シェーダーの条件</a>を満たしていればシワが付くはずです。</p>
+      <p class="desc">以下の<strong>11種類の素体</strong>で Unity 上の詳しいテストを行いました。ほかの素体でも、<a class="textlink" href="#environment">アバター・衣装・シェーダーの条件</a>を満たせばシワが付くはずです。素体名を押すと、テストした衣装と機能を確認できます。</p>
       <div class="bases">
         <div>
           <h3>衣装のシワ <small>7種類</small></h3>
@@ -95,7 +96,7 @@
         </div>
         <div class="proof">
           <p>Dynamic Folds はストッキングのシェーダー lilToon_FresnelAlphaEx に直接対応しています。生地の質感を残すには<b>「元のノーマル＋新しいシワ」（Keep）</b>を、元のノーマルマップを使わない場合は「生成したシワのみ」（FoldsOnly）を選んでください。</p>
-          <p>1.1.0 では、<strong>17個のプレハブ</strong>を付属のマテリアルのままテストしました。どちらのモードでも、<strong>全34マテリアルスロット</strong>がシェーダーを手動で変更せずにチェックを通過しました。</p>
+          <p>1.1.0 では、<strong>17個のプレハブ</strong>を付属のマテリアルのままテストしました。どちらのモードでも、シェーダーを手動で変更せずに<strong>全34マテリアルスロット</strong>が互換性チェックを通過しました。</p>
           <p>この2つのモードは<b>半透明の lilToon_FresnelAlphaEx</b>でも使えます。「既存のシワを動かす」（DynamicExisting）には Opaque 版（輪郭線の有無は不問）と、シワの凹凸が入ったノーマルマップが必要です。</p>
         </div>
         <details>
@@ -124,7 +125,7 @@
           <tr><th scope="row">その他</th><td>2.4.1</td><td>Fur、Fur Cutout、Fur Two Pass、Gem、Refraction Blur、Overlay、Overlay One Pass。</td></tr>
         </tbody>
       </table>
-      <div class="aside-text"><p>また、<b>lilToon_FresnelAlphaEx</b> の Opaque 版では Keep と DynamicExisting でコンパイルを確認しました。半透明マテリアルには Keep または FoldsOnly をお使いください。<a class="textlink" href="#stockings">487+Style Stockings の例 ↑</a></p></div>
+      <div class="aside-text"><p><b>lilToon_FresnelAlphaEx</b> の Opaque 版では Keep と DynamicExisting でコンパイルを確認しました。半透明マテリアルには Keep または FoldsOnly をお使いください。<a class="textlink" href="#stockings">487+Style Stockings の例 ↑</a></p></div>
       <details><summary>ID Mask に使えるチャンネルは？</summary><p>ID Mask には UV0～UV3 をお使いください。UV4 は DynamicExisting でのみ使用可能です。UV5～UV7 は使用済みです。縫い目の補正で頂点を追加する必要がない場合は VertexID も使えます。</p></details>
       </div>
       <div id="poiyomi" data-panel="poi">
@@ -156,7 +157,7 @@
     </div>
     <div class="block" id="physbones">
       <h2><span aria-hidden="true">04</span>PhysBones と NDMF が必要な場合</h2>
-      <p class="desc">初期設定では PhysBones への反応はオフです。すでにアバターに PhysBones を設定している場合、次の2通りの方法で動きに合わせてシワを付けられます。</p>
+      <p class="desc">関節の曲げ伸ばしによるシワに PhysBones は不要です。すでにアバターに PhysBones を設定している場合は、下の2つのモードを使えます。初期設定はオフです。衣装を選び、PhysBones の「<a class="textlink" href="../../ja/#phys-autosetup">自動設定</a>」からお試しください。</p>
       <div class="features">
         <div><h3>生地の圧縮</h3><b>NDMF 不要</b><p>PhysBone のウェイトが設定されているスカート、ワンピース、コートなどに向いています。生地が縮んだところにシワが寄ります。</p></div>
         <div><h3>PhysBone に連動</h3><b>Animator Services 対応の NDMF 1.8 以降</b><p>体にフィットする衣装では、PhysBone の傾きに応じてシワが変わります。1メッシュにつき最大4か所を連動させられます。</p></div>
@@ -167,7 +168,7 @@
     <div class="block" id="environment">
       <h2><span aria-hidden="true">05</span>動作条件とテスト環境</h2>
       <div class="features">
-        <div><h3>アバターと衣装</h3><p>Humanoid の Animator があるアバターと、SkinnedMeshRenderer を使った衣装が必要です。メッシュにボーンウェイト、法線、UV0 があり、Unity で読み込めることを確認してください。衣装に使われているシェーダーを導入します。1本のボーンに追従するだけの部分では、シワがほとんど見えないことがあります。</p></div>
+        <div><h3>アバターと衣装</h3><p>アバターには Humanoid 設定の Animator と VRC Avatar Descriptor、衣装には SkinnedMeshRenderer が必要です。メッシュの Read/Write、ボーンウェイト、法線、UV0 を確認し、衣装の作者が指定するシェーダーを導入してください。1本のボーンに追従するだけの部分ではシワがほとんど見えないことがあります。</p></div>
         <div><h3>対応プラットフォーム</h3><p>Windows PC 版 VRChat と Unity の Built-in Render Pipeline に対応しています。Quest では Link または Air Link 経由で PC 版 VRChat を使えます。Quest 単体と Android 版には対応していません。</p></div>
       </div>
       <h3 class="subhead">1.1.0 のテスト環境</h3>

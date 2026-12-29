@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dynamic Folds · Product overview</title>
-  <meta name="description" content="Bend a knee and creases gather behind it. Straighten the leg and they soften. Dynamic Folds is a Unity tool that brings this effect to VRChat clothing in real time, using normal maps to change the shading while keeping the silhouette intact.">
+  <title>Dynamic Folds 1.1.0 · Product overview</title>
+  <meta name="description" content="Add real-time folds to VRChat clothing in Unity. Dynamic Folds 1.1.0 includes 10 patterns, optional PhysBone controls and saved variations for Windows PC.">
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../../wordmark.js?v=764998777416" defer></script>
-  <script src="../../guide.js?v=64ff1604b5de" defer></script>
+  <script src="../../guide.js?v=5c08fb4494e1" defer></script>
   <script src="../../compare.js?v=64424fb0ae72" defer></script>
 
   <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
-  <link rel="stylesheet" href="../product.css?v=6b39f7a4a8db">
+  <link rel="stylesheet" href="../product.css?v=06c6663e7b3f">
   <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
   <script defer src="../pricing.js?v=fdc28bf9ca3a"></script>
 </head>
@@ -43,7 +43,7 @@
       <div class="lead">
         <p class="overline"><span>Product overview</span> / <span>VRChat</span> / <span><a href="#version"><u>v1.1.0</u></a></span></p>
         <h1><img class="wordmark" src="../../assets/wordmark.png?v=88b0ed17926f" width="933" height="160" alt="Dynamic Folds"></h1>
-        <p class="intro">Bend a knee and creases gather behind it. Straighten the leg and they soften. Dynamic Folds is a Unity tool that brings this effect to VRChat clothing in real time, using normal maps to change the shading while keeping the silhouette intact.</p>
+        <p class="intro">Bend a knee and creases gather behind it. Straighten the leg and they soften. With Dynamic Folds 1.1.0, you can choose from 10 patterns in Unity and make folds respond to PhysBones as your VRChat avatar moves.</p>
         <p class="platform">Windows PC · lilToon / Poiyomi Toon / Poiyomi Pro</p>
         <div class="actions">
           <a class="primary" href="#start">Explore features <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
@@ -75,7 +75,7 @@
           <button type="button" class="play-take" aria-label="Play" data-play="Play" data-pause="Pause"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14"/></svg><span>Play</span></button>
         </figcaption>
         <div role="status" hidden>Could not load the preview. Try again.</div>
-        <p class="asset-credit">Stockings in the preview · <a href="https://booth.pm/en/items/6407457">487+Style Stockings — AdamEve桜 <span aria-hidden="true">↗</span></a><br>These stockings show how the folds change as the knee bends.<br><strong>The avatars, tights, stockings, other clothing and accessories shown in the previews are not included.</strong></p>
+        <p class="asset-credit">Stockings in the preview · <a href="https://booth.pm/en/items/6407457">487+Style Stockings — AdamEve桜 <span aria-hidden="true">↗</span></a><br><a href="../../compatibility/en/#stockings"><u>See the results for 17 stocking prefabs ↗</u></a><br><strong>The avatars, tights, stockings, other clothing and accessories shown in the previews are not included.</strong></p>
       </figure>
     </div>
     <dl class="pricing wrap" aria-label="Pricing">
@@ -102,7 +102,13 @@
       <article>
         <section id="start">
           <h2><span aria-hidden="true">01</span>Fabric in motion</h2>
-          <p>Keep the weave and seams of the original normal map, use only new folds, or animate existing creases. Compatible locked Poiyomi materials support both modes for generating new folds. You can’t animate existing folds on these materials. When generating new folds, choose from four fabric types and ten patterns, then adjust depth, width and spacing. You can also use <a href="../../en/#physbones"><u>PhysBones</u></a> to make folds react to fabric compression or the movement of a specific bone.</p><figure class="tester" id="strength-preview" hidden>
+          <dl class="feature-list">
+            <div><dt>10 patterns, 17 areas</dt><dd>Give a sweater broad folds at the waist and softer creases at the elbows. Pick from four fabric types, then adjust the depth, width and spacing. <a href="../../en/#pattern"><u>Compare patterns</u></a></dd></div>
+            <div><dt>Two PhysBone modes</dt><dd>Use Cloth compression for a skirt that bunches as it swings. For a fitted top, choose Link to a PhysBone and set up to four bindings per mesh. <a href="../../en/#physbones"><u>Set up PhysBones</u></a></dd></div>
+            <div><dt>Masks and saved variations</dt><dd><a href="../../en/#mask"><u>Paint a mask</u></a> to keep buttons and buckles smooth. Pin a favorite result before trying a new pattern, then restore it from <a href="../../en/#archives"><u>Archives</u></a>.</dd></div>
+          </dl>
+          <p>Dynamic Folds changes how light falls on the fabric while keeping the silhouette intact. Start with <strong>Original + Generated Folds</strong> to keep the weave and seams. You can also use only the new folds or animate creases in an existing normal map. <a href="../../compatibility/en/#modes"><u>Compare normal map modes</u></a></p>
+          <figure class="tester" id="strength-preview" hidden>
             <figcaption>Try the Play Test controls</figcaption>
             <div class="workbench">
               <div class="sample" role="img" aria-label="Knee" data-src="../../assets/strength.webp?v=fc391fe7498a"></div>
@@ -115,35 +121,50 @@
             </div>
             <p>Move the slider to change fold depth. Switch folds off to compare the same pose.</p>
             <p>This demo uses pre-rendered images of one pose. You can test your own outfit in Unity.</p>
-          </figure><p>Select a garment and material slot. Paint a mask over buttons and buckles to keep them smooth. Bend a joint in Unity and toggle the effect without changing the pose.</p><figure class="example" id="demo">
+          </figure>
+          <p>In Unity, pause the preview at a bent elbow and toggle the folds to see what changed. For a closer look, open the compression map to see where the sleeve bunches up.</p>
+          <figure class="example" id="demo">
             <video width="1280" height="720" controls playsinline muted loop preload="none" poster="../../assets/elbow.jpg" aria-label="Folds on a sleeve as the elbow bends" src="../../assets/elbow.mp4"></video>
             <figcaption><span class="cross"></span>Folds on a sleeve as the elbow bends</figcaption>
           </figure>
         </section>
         <section id="package">
           <h2><span aria-hidden="true">02</span>Package contents</h2>
-          <ul><li>A Unity package with the Garment Patch prefab and editor tools. The <code>.unitypackage</code> filename ends with a unique ID.</li><li><code>signature.ed25519</code></li></ul>
+          <p>On the BOOTH downloads page, choose the ZIP whose name starts with <code>DynFolds_v1.1.0-</code>. Extract it, then import only the <code>.unitypackage</code> file into Unity.</p>
+          <ul>
+            <li>The <code>.unitypackage</code> contains the Garment Patch prefab and Unity editor tools. Its filename ends with a unique ID.</li>
+            <li>Leave the separate signature file, <code>signature.ed25519</code>, outside Unity.</li>
+            <li>Four quick-start guides. For English, open <code>README_EN.txt</code>.</li>
+          </ul>
           <p><a href="../../en/#start"><u>Open the English guide ↗</u></a></p>
           <p>Avatars, clothing, shaders and the VRChat SDK are not included.</p>
         </section>
         <section id="dependencies">
           <h2><span aria-hidden="true">03</span>Before you buy</h2>
-          <p>For VRChat on Windows PC with Unity’s Built-in Render Pipeline. Android and standalone Quest are unsupported. Use a Humanoid avatar and clothing with a SkinnedMeshRenderer.</p><p>Folds follow the deformation of the mesh. Areas bound to a single bone may stay smooth. The effect changes shading and does not simulate cloth movement or collisions. Check the <a href="../../compatibility/en/#liltoon"><u>tested lilToon variants</u></a> for Fur, Gem and Multi materials.</p><p>Tested with Unity 2022.3.22f1 and VRChat SDK Base and Avatars 3.10.7.</p><p>Install the shaders your outfit uses. We tested <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 and <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon and Pro</u></a> 9.3.67, 10.0.32 and 11.0.59. Poiyomi requires ThryEditor. We tested versions 2.74.4 and 3.0.0.</p><p>Check the exact shader variant before generating. For example, Grab Pass in Poiyomi Pro 10.0.32 and 11.0.59 uses UV channels needed for folds. Try Standard or Self Grab if the garment allows it. Regenerate after switching shaders.</p><p>In 1.1.0, we tested <strong>Original + Generated Folds</strong> with locked Toon 9.1.20 and Pro 9.1.11. Both generation modes were also tested with locked Toon 9.2.80 and Pro 9.0.30 and 9.1.11 in the previous release. For <strong>Animate Existing Folds</strong>, use an unlocked copy. <a href="../../compatibility/en/"><u>Tested shaders and modes</u></a></p><p>Ordinary joint folds and Cloth compression work without NDMF. Linking to a PhysBone and keeping folds during animated material swaps require NDMF 1.8 or later with Animator Services at build time. We tested NDMF 1.15.3 with Modular Avatar 1.20.0-rc.0 and NDMF 1.15.4 with Modular Avatar 1.20.2. Install Modular Avatar if your avatar or outfit requires it. Third-party assets are distributed separately.</p><p><a href="../../en/#requirements"><u>Mesh and shader compatibility</u></a></p>
+          <p><strong>Platform.</strong> Use VRChat on Windows PC with Unity’s Built-in Render Pipeline. A Quest headset works with PC VRChat via Link or Air Link. Android and standalone Quest are unsupported.</p>
+          <p><strong>Avatar.</strong> You need a Humanoid Animator and a VRC Avatar Descriptor. Dynamic Folds works with e-girl bases from Gumroad and Jinxxy. We ran in-depth Unity tests on <a href="../../compatibility/en/#avatars"><u>11 avatar bases</u></a>. Other bases should work when the avatar, garment and shader meet the same requirements.</p>
+          <p><strong>Clothing.</strong> Bend an elbow or knee. Folds appear where the mesh compresses. Areas following a single bone may stay smooth. Your garment needs a <code>SkinnedMeshRenderer</code>. Check that the mesh has bone weights, normals and UV0, with Read/Write enabled. Your avatar controls fabric movement and collisions. <a href="../../en/#requirements"><u>Check your mesh</u></a></p>
+          <p><strong>Shaders.</strong> Install the shader your garment uses. We tested <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 and <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon and Pro</u></a> 9.3.67, 10.0.32 and 11.0.59. Poiyomi requires ThryEditor. Compatible locked Poiyomi materials can generate new folds. To animate existing folds, use an unlocked copy.</p>
+          <p>Check your <a href="../../compatibility/en/#liltoon"><u>lilToon</u></a> or <a href="../../compatibility/en/#poiyomi"><u>Poiyomi</u></a> variant. For example, Grab Pass in Poiyomi Pro 10.0.32 and 11.0.59 uses UV channels needed for folds. Try Standard or Self Grab if the garment allows a shader change.</p>
+          <p><strong>Optional dependencies.</strong> Ordinary joint folds work without PhysBones or NDMF. Cloth compression uses the garment’s existing PhysBone weights and works without NDMF. Linking an area to a PhysBone or keeping folds during animated material swaps requires NDMF 1.8 or later with Animator Services at build time.</p>
+          <p>We tested Unity 2022.3.22f1 with VRChat SDK Base and Avatars 3.10.7. <a href="../../compatibility/en/#environment"><u>See all tested package versions</u></a></p>
         </section>
         <section id="setup">
           <h2><span aria-hidden="true">04</span>Installation</h2>
-          <p><strong>Dynamic Folds 1.1.0</strong> is a Unity editor tool for VRChat avatars on Windows PC. It uses Unity’s Built-in Render Pipeline. Back up your avatar project first.</p><ol>
-            <li>In <a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a>, open an Avatars project with <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a>. Install the shader specified by the outfit creator. Compatible locked Poiyomi Toon or Pro materials can stay locked when generating new folds. Add <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> if the avatar or outfit requires it. See the <a href="../../en/#dependencies" class="lookup">installation notes</a> for the tested versions.</li>
-            <li>Wait for the VRChat SDK to finish setup. Extract the ZIP. In Unity, choose <strong>Assets → Import Package → Custom Package…</strong> and select the included <code>.unitypackage</code>. Import all items and wait for compilation to finish. Leave <code>signature.ed25519</code> outside Unity.</li>
-            <li>Open a regular scene and exit Play Mode and Prefab Mode. In the <strong>Project</strong> window, find this prefab. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="Copy prefab path" title="Copy prefab path" data-done="Copied" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> Drag it into the <strong>Hierarchy</strong> as a direct child of the avatar root with the Humanoid Animator. Select the new instance.</li>
-            <li>For example, drag a stocking object with a <code>SkinnedMeshRenderer</code> from the <strong>Hierarchy</strong> into the mesh list. You can also press <strong>Pick</strong> and click the stocking in the <strong>Scene</strong> view. Press <code>Esc</code> to cancel picking.</li>
+          <p><a href="#upgrade"><u>Updating from 1.0.1?</u></a> Keep your existing Garment Patch. For a first installation, back up your avatar project and follow these steps.</p>
+          <ol>
+            <li>Open an Avatars project in <a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a>. We tested <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a>. Install the shader and dependencies specified by the outfit creator. Add <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> if your avatar or outfit requires it. <a href="../../en/#dependencies" class="lookup">Check dependencies</a></li>
+            <li>Let the VRChat SDK finish setup. Extract the ZIP and choose <strong>Assets → Import Package → Custom Package…</strong> in Unity. Select the <code>.unitypackage</code>, import all items and wait for compilation to finish.</li>
+            <li>Open the scene containing your avatar. Exit Play Mode and Prefab Mode. For a new setup, find the prefab in the <strong>Project</strong> window. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="Copy prefab path" title="Copy prefab path" data-done="Copied" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> Drag it directly under the avatar root in the <strong>Hierarchy</strong>. Select the Garment Patch. Use one per avatar.</li>
+            <li>Drag the garment’s <code>SkinnedMeshRenderer</code> object from the <strong>Hierarchy</strong> into the mesh list, or click <strong>Pick</strong> and select the garment in the <strong>Scene</strong> view.</li>
             <li>Click the garment row and expand <strong>Advanced Fold Settings</strong>. Under <a class="lookup" href="../../en/#switch-mode"><strong>Normal Map Mode</strong></a>, choose <strong>Original + Generated Folds</strong>. If the mesh has several materials, check only the slots you want under <a class="lookup" href="../../en/#slots"><strong>Materials</strong></a>.</li>
-            <li>Return the avatar to a neutral pose. Press <strong>Generate Normals</strong>. When a check mark appears beside the row, use the ‹ › arrows in the preview to select a knee and watch it bend. Save the scene.</li>
+            <li>Return the avatar to a neutral pose and click <strong>Generate Normals</strong>. Once the row shows a check mark, save the scene. Select a joint in the preview and watch the fabric as the joint bends.</li>
 
-            <li>Press <strong>Play Test</strong>. In the <strong>Scene</strong> view, select a joint dot and use <strong>Rotate</strong> to bend the leg. Toggle <strong>Show folds</strong> while holding the same pose to compare the result.</li>
-            <li>Click <strong>Reset pose</strong> to return to the starting pose, then <strong>Stop</strong> to exit. If you adjusted the settings or garment fit, generate normals again in the neutral pose.</li>
-            <li>Keep the Dynamic Folds component enabled and check the avatar with <strong>Build &amp; Test</strong> in the VRChat SDK. During the build, the SDK or NDMF applies the result to a copy of the avatar. There is no need to assign the files in <code>Generated</code> manually.</li>
-          </ol><p><a href="../../en/"><u>User guide</u></a></p>
+            <li>Click <strong>Play Test</strong>. In the <strong>Scene</strong> view, select a joint dot and use <strong>Rotate</strong> to bend it. Hold the pose and toggle <strong>Show folds</strong> to compare.</li>
+            <li>Click <strong>Reset pose</strong>, then <strong>Stop</strong>. If you change the settings or fit, return the avatar to a neutral pose and click <strong>Regenerate</strong> on the affected row.</li>
+            <li>Leave the component enabled and run <strong>Build &amp; Test</strong> in the VRChat SDK. The SDK or NDMF applies the result to a copy of the avatar during the build. Keep the files in <code>Generated</code> in place.</li>
+          </ol>
+          <p><a href="../../en/"><u>User guide</u></a> · <a href="../../report/en/#troubleshooting"><u>Troubleshooting</u></a></p>
         </section>
         <section id="terms">
           <h2><span aria-hidden="true">05</span>Terms of use</h2>
@@ -184,7 +205,8 @@
           <p><strong>Choosing a pattern.</strong> Draped creates broad, asymmetric creases that taper at the ends. The Layered folds pattern adds short, fine creases along larger ones. Soft fan splits an elbow crease into two unequal branches and keeps the front of the knee smooth. Try Loose gathers on soft sleeves and socks for unevenly spaced bunches of fabric.</p>
           <p><strong>Tested avatar bases.</strong> We expanded in-depth Unity testing from five bases to eleven. Sio, Kirsch, Chocolat, MAYO, Shinano and Galnera join MANUKA, Moe, Airi, Uruki and SiuSiu. Dynamic Folds has no avatar base restrictions and works with e-girl bases from Gumroad and Jinxxy. Other avatars should work when they meet the <a href="../../compatibility/en/#environment"><u>avatar, clothing and shader requirements</u></a>.</p>
           <p>We also tested the <a href="https://booth.pm/en/items/6407457"><u>487+Style Stockings by AdamEve桜</u></a> shown in the preview. All 34 material slots across 17 prefabs passed the shader checks in Original + Generated Folds and Generated Folds Only. Start with the first mode to keep the fabric texture. <a href="../../compatibility/en/#stockings"><u>Stockings and shader compatibility</u></a></p>
-          <p><strong>Updating from 1.0.1.</strong> Save the scene and back up your project. Import the full 1.1.0 package over your current installation and keep the <code>Generated</code> folder. When the import finishes, reopen the saved scene. Keep existing results that are current and look right. If you select a new pattern, adjust a binding or see an outdated result, return the avatar to a neutral pose and regenerate the affected garment.</p>
+          <p id="upgrade"><strong>Updating from 1.0.1.</strong> Save your scene and back up the project. In a copy of the project, import the full 1.1.0 package over the existing installation. Keep your <code>Generated</code> folder, original clothing materials and existing Garment Patch.</p>
+          <p>Once compilation finishes, reopen your saved scene. If the results are current and look right, you’re done. If you choose a new pattern, change a binding or see an outdated result, return the avatar to a neutral pose and click <strong>Regenerate</strong> on that garment’s row.</p>
           <h3>What’s new in 1.0.1</h3>
           <ul>
             <li>Poiyomi 11.0.59. Toon and Pro now support Standard and Outline Early. Start with an unlocked material.</li>

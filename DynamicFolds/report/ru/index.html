@@ -7,7 +7,7 @@
   <meta name="description" content="Напишите мне на BOOTH. Опишите, что вы сделали, чего ожидали и что произошло. При необходимости приложите скриншоты и логи.">
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../../guide.js?v=64ff1604b5de" defer></script>
+  <script src="../../guide.js?v=5c08fb4494e1" defer></script>
 
   <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
   <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
@@ -143,7 +143,7 @@
     <section id="logs">
       <h2>Где найти логи</h2>
       <div class="log-info">
-        <p>Если ошибка возникла при генерации или сборке аватара, нажмите <strong>Логи</strong> в окне шестерёнки. Откроется папка <strong>Logs/DynamicFolds</strong> в проекте Unity. Кнопка появляется, когда есть сохранённые логи. Сверьте время файла со временем ошибки.</p>
+        <p>Если ошибка возникла при генерации или сборке аватара, нажмите <strong>Логи</strong> в окне шестерёнки. Unity покажет один из файлов в папке <strong>Logs/DynamicFolds</strong>. Кнопка появляется, когда есть сохранённые логи. Выделенный файл может относиться к другой операции. Выберите нужный лог по списку ниже и сверьте его время со временем ошибки.</p>
         <button type="button" class="shot files" data-title="Где найти логи" data-focus="1" aria-haspopup="dialog" aria-label="Увеличить снимок · Кнопка «Логи» справа от кнопки «Предпросмотр отчёта».">
             <span class="shot-frame" style="--height:218; --offset:-169.72477%">
               <img src="../../assets/report/utility-ru.png?v=7c0cfd9be1af" alt="Кнопка «Логи» справа от кнопки «Предпросмотр отчёта»." width="690" height="588">
@@ -193,7 +193,7 @@
         </details>
         <details id="json">
           <summary>Как прочитать отчёт и найти пропущенные данные</summary>
-          <p>В <strong>support</strong> ищите последнюю ошибку, в <strong>meshRows</strong> — состояние материалов, масок и зон, в <strong>operations</strong> — недавние действия. Если отчёт достиг лимита в 48 КиБ, выберите проблемный меш в Inspector, заново откройте и обновите отчёт. В режиме <strong>Только окружение</strong> данные одежды исключены.</p>
+          <p>Поле <strong>buildFingerprint</strong> помогает определить сборку. В <strong>support</strong> ищите последнюю ошибку, в <strong>meshRows</strong> — состояние материалов, масок и зон, в <strong>operations</strong> — недавние действия. Если отчёт достиг лимита в 48 КиБ, выберите проблемный меш в Inspector, заново откройте и обновите отчёт. В режиме <strong>Только окружение</strong> данные одежды исключены.</p>
         </details>
       </div>
     </section>

@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dynamic Folds · 호환 목록</title>
+  <meta name="description" content="Dynamic Folds 1.1.0의 아바타, 의상, 셰이더 요구 사항을 확인하세요. 테스트한 베이스 11종, lilToon과 Poiyomi의 모드별 호환성, PhysBones와 NDMF가 필요한 경우를 안내합니다.">
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../../guide.js?v=64ff1604b5de" defer></script>
+  <script src="../../guide.js?v=5c08fb4494e1" defer></script>
 
   <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
   <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
@@ -60,7 +61,7 @@
     </nav>
     <div class="block" id="avatars">
       <h2><span aria-hidden="true">01</span>테스트한 아바타 베이스</h2>
-      <p class="desc">아래 <strong>11종의 베이스</strong>로 Unity에서 심층 테스트를 진행했습니다. 목록에 없는 아바타도 <a class="textlink" href="#environment">아바타, 의상 및 셰이더 요구 사항</a>을 충족하면 주름이 적용될 것으로 예상합니다.</p>
+      <p class="desc">Unity에서 <strong>아바타 베이스 11종</strong>을 집중적으로 테스트했습니다. 목록에 없는 아바타에서도 <a class="textlink" href="#environment">아바타, 의상 및 셰이더 요구 사항</a>을 충족하면 주름이 적용될 것으로 예상합니다. 각 베이스를 펼치면 테스트한 의상과 기능을 볼 수 있습니다.</p>
       <div class="bases">
         <div>
           <h3>의상 주름 테스트 <small>7종</small></h3>
@@ -85,7 +86,7 @@
           </div>
         </div>
       </div>
-      <p class="smallprint">두 그룹을 합쳐 베이스 9종에서 의상과 프리팹 17가지 조합으로 자동 설정과 생성을 테스트했습니다. 아바타를 업로드하기 전에 VRChat SDK에서 <strong>Build &amp; Test</strong>를 실행하세요.</p>
+      <p class="smallprint">위 11종 중 9종에서는 의상과 프리팹을 17가지로 조합해 PhysBones 자동 설정과 주름 생성을 확인했습니다. 업로드하기 전에 본인의 아바타로 VRChat SDK의 <strong>Build &amp; Test</strong>를 실행하세요.</p>
       <div id="stockings" role="region" aria-labelledby="stockings-title">
         <div>
           <p class="overline">시연에 사용한 스타킹</p>
@@ -95,7 +96,7 @@
         </div>
         <div class="proof">
           <p>Dynamic Folds는 이 스타킹의 lilToon_FresnelAlphaEx 셰이더를 직접 지원합니다. 원단의 질감을 유지하려면 <b>‘원본 노멀 + 새 주름’(Keep)</b>을 선택하세요. 원본 노멀 맵을 사용하지 않으려면 ‘생성한 주름만 사용’(FoldsOnly)을 선택하세요.</p>
-          <p>1.1.0에서는 <strong>프리팹 17개</strong>의 기본 머티리얼을 테스트했습니다. 두 모드 모두 <strong>머티리얼 슬롯 34개 전체</strong>가 셰이더를 직접 교체할 필요 없이 검사를 통과했습니다.</p>
+          <p>1.1.0에서 <strong>프리팹 17개</strong>에 포함된 기본 머티리얼을 확인했습니다. 프리팹당 슬롯 2개씩, <strong>총 34개 슬롯</strong>이 셰이더를 교체하지 않고도 두 모드의 검사를 모두 통과했습니다.</p>
           <p>두 모드 모두 <b>lilToon_FresnelAlphaEx의 Transparent 버전</b>에서 사용할 수 있습니다. ‘기존 주름 움직이기’(DynamicExisting)에는 Opaque 버전(외곽선 유무 무관)과 적합한 노멀 맵이 필요합니다.</p>
         </div>
         <details>
@@ -156,7 +157,7 @@
     </div>
     <div class="block" id="physbones">
       <h2><span aria-hidden="true">04</span>PhysBones와 NDMF가 필요한 경우</h2>
-      <p class="desc">PhysBones 반응은 기본적으로 꺼져 있습니다. 아바타에 PhysBones가 이미 설정되어 있다면 그 움직임을 두 가지 방식으로 활용할 수 있습니다.</p>
+      <p class="desc">일반 주름에는 PhysBones가 필요하지 않습니다. 이미 설정된 PhysBones의 움직임을 활용하려면 새 주름을 만드는 두 모드 중 하나를 선택한 뒤 <a class="textlink" href="../../ko/#phys-autosetup">PhysBones의 자동 설정</a>을 눌러 보세요. 기본적으로는 꺼져 있습니다.</p>
       <div class="features">
         <div><h3>원단 압축</h3><b>NDMF 불필요</b><p>PhysBone의 웨이트가 이미 적용된 치마, 원피스, 코트에 적합합니다. 원단이 압축되는 부분에 주름이 생깁니다.</p></div>
         <div><h3>PhysBone 연결</h3><b>Animator Services가 포함된 NDMF 1.8 이상</b><p>몸에 밀착되는 옷의 주름이 PhysBone의 기울기에 따라 달라집니다. 메시 하나에 최대 4개까지 연결할 수 있습니다.</p></div>
@@ -167,7 +168,7 @@
     <div class="block" id="environment">
       <h2><span aria-hidden="true">05</span>요구 사항 및 테스트 환경</h2>
       <div class="features">
-        <div><h3>아바타와 의상</h3><p>Humanoid Animator가 있는 아바타와 SkinnedMeshRenderer가 있는 의상이 필요합니다. 메시에 본 웨이트, 노멀, UV0이 있고 Unity에서 메시 데이터를 읽을 수 있는지 확인하세요. 의상에 사용된 셰이더도 설치하세요. 원단이 본 하나만 따라 움직이는 부분에는 주름이 거의 보이지 않을 수 있습니다.</p></div>
+        <div><h3>아바타와 의상</h3><p>아바타에는 Humanoid Animator와 VRC Avatar Descriptor가, 의상에는 SkinnedMeshRenderer가 필요합니다. 본 웨이트, 노멀, UV0과 메시의 Read/Write 설정을 확인하세요. 추가 UV 채널 경고가 있다면 생성 전에 내용을 확인하세요. 본 하나만 따라 움직이는 부분에는 주름이 거의 보이지 않을 수 있습니다.</p></div>
         <div><h3>플랫폼</h3><p>Unity Built-in Render Pipeline을 사용하는 Windows PC용 VRChat을 지원합니다. Quest에서는 Link 또는 Air Link를 통해 PC 버전 VRChat을 이용할 수 있습니다. Quest 단독 실행과 Android는 지원하지 않습니다.</p></div>
       </div>
       <h3 class="subhead">1.1.0 테스트에 사용한 버전</h3>
@@ -181,11 +182,11 @@
           <tr><th scope="row">Light Volumes</th><td>3.0.1</td><td>3.0.1</td></tr>
         </tbody>
       </table>
-      <p class="smallprint">테스트에 사용한 버전입니다. 의상을 설치할 때는 제작자가 안내한 패키지를 설치하세요.</p>
+      <p class="smallprint">위 표는 테스트 환경입니다. 의상에 쓰는 셰이더와 아바타 또는 의상 제작자가 지정한 패키지를 설치하세요. Poiyomi에는 ThryEditor도 필요합니다.</p>
     </div>
     <div class="block" id="report">
       <h2><span aria-hidden="true">06</span>지원</h2>
-      <p class="desc">BOOTH에서 메시지를 보내 주세요. 필요하면 스크린샷과 로그도 첨부해 주세요.</p>
+      <p class="desc">BOOTH에서 메시지를 보내 주세요. 필요하면 스크린샷과 로그도 첨부해 주세요. 아래 안내에서 보고서 저장 방법과 증상별 점검 항목을 확인할 수 있습니다.</p>
       <a class="compat-link" href="../../report/ko/index.html">문제 신고 →</a>
     </div>
   </main>
