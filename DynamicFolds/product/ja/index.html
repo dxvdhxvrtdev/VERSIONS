@@ -8,13 +8,13 @@
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../../wordmark.js?v=764998777416" defer></script>
-  <script src="../../guide.js?v=7e8358ff5b6c" defer></script>
+  <script src="../../guide.js?v=64ff1604b5de" defer></script>
   <script src="../../compare.js?v=64424fb0ae72" defer></script>
 
-  <link rel="stylesheet" href="../../manual.css?v=thanks1">
-  <link rel="stylesheet" href="../product.css?v=launch2">
-  <link rel="stylesheet" href="../../compatibility/style.css?v=roadlinks1">
-  <script defer src="../pricing.js"></script>
+  <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
+  <link rel="stylesheet" href="../product.css?v=6b39f7a4a8db">
+  <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
+  <script defer src="../pricing.js?v=fdc28bf9ca3a"></script>
 </head>
 <body id="top">
   <header class="mast">
@@ -27,6 +27,7 @@
       <div class="df-links">
         <a class="compat-link" href="../../compatibility/ja/">対応一覧 <span aria-hidden="true">→</span></a>
         <a class="compat-link roadmap-link" href="#roadmap">ロードマップ <span aria-hidden="true">→</span></a>
+        <a class="compat-link report-link" href="../../report/ja/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM3 6l9 7 9-7"/></svg>不具合報告</a>
       </div>
       <nav class="languages" aria-label="言語">
         <a href="../en/" lang="en" hreflang="en">English</a>
@@ -40,7 +41,7 @@
   <main>
     <div class="hero wrap">
       <div class="lead">
-        <p class="overline"><span>商品紹介</span> / <span>VRChat</span> / <span><a href="#version"><u>v1.0.1</u></a></span></p>
+        <p class="overline"><span>商品紹介</span> / <span>VRChat</span> / <span><a href="#version"><u>v1.1.0</u></a></span></p>
         <h1><img class="wordmark" src="../../assets/wordmark.png?v=88b0ed17926f" width="933" height="160" alt="Dynamic Folds"></h1>
         <p class="intro">膝を曲げるとタイツに細かなシワが寄り、脚を伸ばすとすっと消える。Dynamic Folds は、VRChat アバターの動きに合わせて衣装のシワを表現する Unity ツールです。ノーマルマップで光の当たり方を変えるので、衣装のシルエットはそのままです。</p>
         <p class="platform">Windows PC · lilToon / Poiyomi Toon / Poiyomi Pro</p>
@@ -101,7 +102,7 @@
       <article>
         <section id="start">
           <h2><span aria-hidden="true">01</span>動きに合わせて変わるシワ</h2>
-          <p>縫い目や織り目を残したまま新しいシワを重ねる、生成したシワだけを使う、元のノーマルマップにあるシワを動かす。衣装に合わせて3つのモードから選べます。対応するロック済みの Poiyomi マテリアルでは、新しいシワを生成する 2 つのモードが使えます。「既存のシワを動かす」は使用できません。新しいシワを生成する場合は、4種類の生地タイプと6種類のシワのパターンから選べます。深さや幅、密度も調整できます。</p><figure class="tester" id="strength-preview" hidden>
+          <p>縫い目や織り目を残したまま新しいシワを重ねる、生成したシワだけを使う、元のノーマルマップにあるシワを動かす。衣装に合わせて3つのモードから選べます。対応するロック済みの Poiyomi マテリアルでは、新しいシワを生成する 2 つのモードが使えます。「既存のシワを動かす」は使用できません。新しいシワを生成する場合は、4種類の生地タイプと10種類のシワのパターンから選べます。深さや幅、密度も調整できます。</p><figure class="tester" id="strength-preview" hidden>
             <figcaption>プレイテストの操作を試す</figcaption>
             <div class="workbench">
               <div class="sample" role="img" aria-label="ひざ" data-src="../../assets/strength.webp?v=fc391fe7498a"></div>
@@ -121,18 +122,20 @@
         </section>
         <section id="package">
           <h2><span aria-hidden="true">02</span>同梱内容</h2>
-          <ul><li>Garment Patch プレハブとエディター拡張を収録した Unity パッケージ<br><code>dxvd_hxvrt_dynamic_folds.unitypackage</code></li><li>日本語、英語、韓国語、ロシア語の導入手順書<br><code>README_EN.md · README_JA.md · README_KO.md · README_RU.md</code></li></ul><p>アバター、衣装、シェーダー、VRChat SDK は付属しません。</p>
+          <ul><li>Garment Patch プレハブとエディター拡張を収録した Unity パッケージです。<code>.unitypackage</code> のファイル名の末尾には固有の ID が付いています。</li><li><code>signature.ed25519</code></li></ul>
+          <p><a href="../../ja/#start"><u>日本語のガイドを開く ↗</u></a></p>
+          <p>アバター、衣装、シェーダー、VRChat SDK は付属しません。</p>
         </section>
         <section id="dependencies">
           <h2><span aria-hidden="true">03</span>ご購入前に</h2>
-          <p>Windows PC 版 VRChat 専用です。Unity の Built-in Render Pipeline に対応しています。Android 版・Quest 単体はサポート対象外です。Humanoid のアバターと、SkinnedMeshRenderer を使った衣装が必要です。</p><p>シワの見え方は、関節を曲げたときのメッシュの変形やウェイト、照明によって変わります。1本のボーンに固定された部分にはシワが出ない場合があります。布の揺れや衝突を計算する機能はありません。lilToon のファー・宝石は対象外です。</p><p>Unity 2022.3.22f1 と VRChat SDK Base・Avatars 3.10.7 で動作を確認しました。</p><p>Unity で <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 と <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67、10.0.32 の動作を確認しました。Poiyomi では ThryEditor 2.74.4 を使用しました。衣装に lilToon と Poiyomi が混在する場合のみ、両方を導入してください。</p><p>Poiyomi Toon 11.0.59 と Poiyomi Pro 9.3.67、10.0.32、11.0.59 の Standard と Outline Early も Unity で動作を確認しました。ロックを解除したマテリアルで生成してください。シェーダーを変更した場合は再生成してください。</p><p>ロック済みの Toon 9.2.80 と Pro 9.0.30、9.1.11 では、シワを生成する 2 つのモードを確認しました。ロック済みの Toon 9.1.20 はシェーダーの認識のみ確認済みです。<a href="../../compatibility/ja/"><u>動作確認済みのシェーダーとモード</u></a></p><p>Modular Avatar 1.20.1 と NDMF 1.15.4 を併用した場合も確認済みです。Dynamic Folds 単体では SDK 経由で動作します。アバターや衣装がこれらのツールを必要とする場合は、先にパッケージマネージャーから導入してください。外部アセットは同梱していません。</p><p><a href="../../ja/#requirements"><u>メッシュの条件と対応シェーダー</u></a></p>
+          <p>Windows PC 版 VRChat 専用です。Unity の Built-in Render Pipeline に対応しています。Android 版・Quest 単体はサポート対象外です。Humanoid のアバターと、SkinnedMeshRenderer を使った衣装が必要です。</p><p>シワの見え方は、関節を曲げたときのメッシュの変形やウェイト、照明によって変わります。1本のボーンに固定された部分にはシワが出ない場合があります。布の揺れや衝突を計算する機能はありません。lilToon の Fur と Gem に加え、Multi Fur と Multi Gem でもシワの生成とコンパイルを確認しました。</p><p>Unity 2022.3.22f1 と VRChat SDK Base・Avatars 3.10.7 で動作を確認しました。</p><p>Unity で <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 と <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67、10.0.32、11.0.59 の動作を確認しました。Poiyomi には ThryEditor が必要です。テストには 2.74.4 と 3.0.0 を使いました。衣装に lilToon と Poiyomi が混在する場合のみ、両方を導入してください。</p><p>Poiyomi Pro 9.3.67、10.0.32、11.0.59 でもマテリアルの対応状況を確認しました。Pro 10.0.32 と 11.0.59 の Grab Pass は使用できません。シェーダーを変更した場合は再生成してください。</p><p>対応するロック済みの Poiyomi マテリアルには「元のノーマル＋新しいシワ」または「生成したシワのみ」を使えます。1.1.0 ではロック済みの Toon 9.1.20 と Pro 9.1.11 で「元のノーマル＋新しいシワ」を確認しました。「既存のシワを動かす」には、マテリアルを複製してロックを解除してください。<a href="../../compatibility/ja/"><u>動作確認済みのシェーダーとモード</u></a></p><p>関節のシワと「生地の圧縮」に NDMF は不要です。「PhysBone に連動」やアニメーションによるマテリアル切替には、ビルド時に Animator Services 対応の NDMF 1.8 以降が必要です。Modular Avatar はアバターや衣装が必要とする場合に導入してください。テスト環境では Modular Avatar 1.20.0-rc.0 と NDMF 1.15.3、開発環境では 1.20.2 と 1.15.4 を使用しました。外部アセットは同梱していません。</p><p><a href="../../ja/#requirements"><u>メッシュの条件と対応シェーダー</u></a></p>
         </section>
         <section id="setup">
           <h2><span aria-hidden="true">04</span>導入方法</h2>
-          <p><strong>Dynamic Folds 1.0.1</strong> は Windows PC 版 VRChat 向けです。Unity の Built-in Render Pipeline を使用します。作業前にアバターのプロジェクトをバックアップしてください。</p><ol>
-            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> から <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> の Avatars プロジェクトを開きます。衣装の作者が指定するシェーダーを導入してください。対応する Poiyomi Toon または Pro のマテリアルがすでにロックされている場合は、そのままお使いください。アバターや衣装に <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> が必要な場合は、先に導入してください。動作確認に使用したバージョンは「<a href="../../ja/#dependencies" class="lookup">1.0.1 の導入に必要なもの</a>」でご確認ください。</li>
-            <li>VRChat SDK の初期設定が終わったら、Unity の <strong>Assets → Import Package → Custom Package…</strong> で <code>dxvd_hxvrt_dynamic_folds.unitypackage</code> を選びます。すべての項目にチェックを入れてインポートし、コンパイルが終わるまで待ちます。</li>
-            <li>Play Mode と Prefab Mode を終了し、通常のシーンを開きます。<strong>Project</strong> で次のプレハブを探します。<div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="プレハブのパスをコピー" title="プレハブのパスをコピー" data-done="コピーしました" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong> で、Humanoid の Animator があるアバターのルート直下にドラッグし、追加したオブジェクトを選びます。</li>
+          <p><strong>Dynamic Folds 1.1.0</strong> は Windows PC 版 VRChat 向けです。Unity の Built-in Render Pipeline を使用します。作業前にアバターのプロジェクトをバックアップしてください。</p><ol>
+            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> から <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> の Avatars プロジェクトを開きます。衣装の作者が指定するシェーダーを導入してください。対応するロック済みの Poiyomi Toon・Pro マテリアルは、新しいシワを生成する2つのモードならそのまま使えます。アバターや衣装に <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> が必要な場合は、先に導入してください。動作確認に使用したバージョンは「<a href="../../ja/#dependencies" class="lookup">1.1.0 の導入に必要なもの</a>」でご確認ください。</li>
+            <li>VRChat SDK の初期設定が終わったら、ZIP を展開します。Unity の <strong>Assets → Import Package → Custom Package…</strong> で、ファイル名の末尾に固有の ID が付いた <code>.unitypackage</code> ファイルを選びます。すべての項目をインポートし、コンパイルが終わるまで待ちます。<code>signature.ed25519</code> は Unity プロジェクトの外に置いてください。</li>
+            <li>Play Mode と Prefab Mode を終了し、通常のシーンを開きます。設定済みの場合は既存の Garment Patch を選んでください。初めて設定する場合は <strong>Project</strong> で次のプレハブを探します。<div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="プレハブのパスをコピー" title="プレハブのパスをコピー" data-done="コピーしました" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong> で、Humanoid の Animator があるアバターのルート直下にドラッグし、追加したオブジェクトを選びます。</li>
             <li>衣装のうち、<code>SkinnedMeshRenderer</code> が付いたオブジェクト（ここではストッキング）を <strong>Hierarchy</strong> からメッシュ一覧にドラッグします。「<strong>選択</strong>」を押して <strong>Scene</strong> ビューで衣装をクリックする方法もあります。<code>Esc</code> で選択を中止できます。</li>
             <li>ストッキングの行をクリックし、「<strong>シワの詳細設定</strong>」を開きます。「<a class="lookup" href="../../ja/#switch-mode"><strong>ノーマルマップの設定</strong></a>」で「<strong>元のノーマル＋新しいシワ</strong>」を選びます。複数のマテリアルがある場合は「<a class="lookup" href="../../ja/#slots"><strong>マテリアル</strong></a>」でシワを付けたいスロットだけにチェックを入れます。</li>
             <li>アバターを基本姿勢に戻し、「<strong>ノーマルマップを生成</strong>」を押します。行にチェックマークが付いたら、プレビューの ‹ › で膝を選び、曲げたときのシワを確認します。シーンを保存します。</li>
@@ -151,15 +154,15 @@
           <h3>今後のアップデート</h3>
           <ul>
             <li>皆さまからのフィードバックをもとに、不具合を速やかに修正します。</li>
-            <li>対応するアバターの素体とシェーダーを増やします。</li>
-            <li>Gumroad や Jinxxy で販売されているアバターにも対応します。</li>
+            <li>さまざまな素体や衣装でテストを重ね、動作確認済みのシェーダーを増やします。</li>
+
           </ul>
           <h3>追加予定の機能</h3>
           <ul>
             <li>オリジナルのシワのパターンを使えるようにし、編集の幅を広げます。</li>
             <li>シワをテクスチャに焼き込み、ご自身の商用作品に利用できるようにします。</li>
           </ul>
-          <p class="remark">シワをテクスチャに焼き込む機能は今後のアップデートで追加する予定です。バージョン 1.0.1 には<a href="#terms"><u>利用規約</u></a>が適用されます。</p>
+          <p class="remark">シワをテクスチャに焼き込む機能は今後のアップデートで追加する予定です。バージョン 1.1.0 には<a href="#terms"><u>利用規約</u></a>が適用されます。</p>
           <p class="remark">皆さまのご意見に応じて、開発予定は変更になる場合があります。</p>
           <div class="tip"><div><strong>年末年始のサポートについて</strong>
           <p>2026年12月27日から2027年1月3日までは、お問い合わせへの返信に通常よりお時間をいただきます。</p>
@@ -167,6 +170,37 @@
         </section>
         <section id="version">
           <h2><span aria-hidden="true">07</span>更新履歴</h2>
+          <h3>1.1.0 の更新内容</h3>
+          <p>Unity でアバターの向きを変え、スカートの裾を見てみてください。PhysBones でスカートが揺れると、生地が縮んだところにシワが寄ります。体にフィットする衣装では、選んだ範囲のシワを体のボーンの動きに連動させられます。</p>
+          <p><strong>衣装ごとに PhysBones を設定</strong></p>
+          <p>衣装を選び、PhysBones の「自動設定」を押します。衣装と体のボーンウェイトを調べてモードを選び、連動先や生地が縮む範囲が見つかるとシワを生成します。候補が複数ある場合は、連動先と左右を手動で選べます。</p>
+          <ul>
+            <li>PhysBone のウェイトがあるスカートやコートには「生地の圧縮」をお試しください。NDMF は不要です。</li>
+            <li>体にフィットする衣装には「PhysBone に連動」が向いています。1メッシュにつき最大4か所で、左右、高さ、幅、強さを個別に設定できます。ビルドには Animator Services 対応の NDMF 1.8 以降が必要です。</li>
+          </ul>
+          <p>初期設定では PhysBones への反応はオフです。使う場合は「元のノーマル＋新しいシワ」か「生成したシワのみ」を選んでください。</p>
+          <p><strong>シワのパターンを4種類追加</strong></p>
+          <p>全6種類から10種類に増えました。どのパターンも17部位で使えます。例えば、トップス全体に同じパターンを設定し、肘だけ別のパターンに変更できます。生地タイプは引き続き4種類です。</p>
+          <ul>
+            <li>「ドレープ」では、幅広く左右非対称のシワが両端で細くなります。</li>
+            <li>「重なりジワ」では、大きなシワの縁に沿って短く細かいシワが入ります。</li>
+            <li>「扇状のシワ」では、肘のシワが長さの違う2本に分かれます。膝の正面は滑らかに保ちます。</li>
+            <li>「ゆるいギャザー」では、大きなシワの間に短いシワが不規則に入ります。柔らかい袖やハイソックスにおすすめです。</li>
+          </ul>
+          <p><strong>プレビューとマスク</strong></p>
+          <p>スライダーを動かすとすぐに凹凸が変わり、指を離すと最後の値でマップを仕上げます。半袖、肩、腰まわりのシワの形も調整しました。</p>
+          <p>「プレビューで確認」で PhysBones のチャンネルを選び、角度を変えてみてください。アバターを動かしたときの反応を見るには「プレイテスト」を開始し、PhysBones をオンにして「移動」を選びます。</p>
+          <p>マスクの編集画面でチャンネルごとの範囲が分かるようになりました。「PhysBone 範囲を解除」を押すと、連動設定を残したまま、選択範囲だけマスクの保護を解除できます。通常のシワと PhysBones は1枚のマスクを共有します。</p>
+          <p><strong>気に入った仕上がりを保存</strong></p>
+          <p>「出力先」でアーカイブを開き、残しておきたい結果に名前を付けて「固定」します。別のパターンを試した後は「適用」で復元でき、Ctrl+Z で復元を取り消せます。固定した結果は「整理」しても残ります。復元にはスナップショットと互換性のある元のメッシュ、保存されたファイルが必要です。スナップショットのない古いフォルダーでは「適用」を使えません。</p>
+          <p><strong>1着だけでも、まとめてでも生成</strong></p>
+          <p>1着だけ処理する場合は、その行の「生成」または「再生成」を押します。「ノーマルマップを生成」は PhysBones の設定を含むすべての下書きを保存し、未生成の衣装と更新が必要な衣装を処理します。Ctrl+Z を1回押すと一括操作を取り消せます。</p>
+          <p><strong>詳しくテストした素体は5種類から11種類に</strong></p>
+          <p>MANUKA、Moe、Airi、Uruki、SiuSiu に加え、Sio、Kirsch、Chocolat、MAYO、Shinano、Galnera の衣装も確認しました。素体に制限はありません。Gumroad や Jinxxy の e-girl 系素体でも使えます。一覧にないアバターでも、衣装やシェーダーなどの条件を満たせばシワが付くはずです。</p>
+          <p>デモで使用した AdamEve桜 の <a href="https://booth.pm/en/items/6407457"><u>487+Style Stockings ↗</u></a> では、17個のプレハブに含まれる全34マテリアルスロットが「元のノーマル＋新しいシワ」と「生成したシワのみ」の両方でシェーダーのチェックを通過しました。生地の質感を残すには「元のノーマル＋新しいシワ」からお試しください。</p>
+          <p><a href="../../compatibility/ja/"><u>素体ごとにテストした衣装と機能、lilToon・Poiyomi の対応モード ↗</u></a></p>
+          <p><strong>1.0.1 からの更新手順</strong></p>
+          <p>シーンを保存してプロジェクトをバックアップします。<code>Generated</code> フォルダーを残し、同じプロジェクトに 1.1.0 のパッケージ全体を上書きインポートします。完了後に保存したシーンを開き、以前の結果を確認してください。結果が最新で、仕上がりに問題がなければ再生成は不要です。パターンや連動設定を変えた場合や、更新が必要と表示された場合は、アバターを基本姿勢に戻し、該当する衣装で「再生成」を押します。</p>
           <h3>1.0.1 の更新内容</h3>
           <ul>
             <li>Poiyomi 11.0.59 の Toon と Pro に対応しました。Standard と Outline Early が対象です。生成にはロックを解除したマテリアルを使用してください。</li>

@@ -63,7 +63,7 @@
   const translations = document.querySelectorAll('.languages a[hreflang]');
   function localizeSection() {
     const target = document.getElementById(location.hash.slice(1));
-    const hash = target?.matches('section, details, #strength-preview, #report, #thanks') ? location.hash : '';
+    const hash = target?.matches('section, details, .support .block, [data-panel], #stockings, #strength-preview, #report, #thanks') ? location.hash : '';
     translations.forEach(link => { link.hash = hash; });
   }
   localizeSection();

@@ -6,10 +6,12 @@
   <title>Dynamic Folds · Совместимость</title>
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../../guide.js?v=7e8358ff5b6c" defer></script>
+  <script src="../../guide.js?v=64ff1604b5de" defer></script>
 
-  <link rel="stylesheet" href="../../manual.css?v=095ba07099c0">
-  <link rel="stylesheet" href="../../compatibility/style.css?v=shaders03">
+  <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
+  <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
+  <link rel="stylesheet" href="../details.css?v=566a48d20b4b">
+  <script src="../details.js?v=102930e97226" defer></script>
 </head>
 <body id="top">
   <header class="mast">
@@ -19,7 +21,8 @@
         <span>dxvd hxvrt</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
       </a>
       <span class="guide-label">Совместимость</span>
-      <div class="df-links"><a class="compat-link roadmap-link" href="../../product/ru/#roadmap">Планы развития <span aria-hidden="true">→</span></a></div>
+      <div class="df-links"><a class="compat-link roadmap-link" href="../../product/ru/#roadmap">Планы развития <span aria-hidden="true">→</span></a>
+        <a class="compat-link report-link" href="../../report/ru/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM3 6l9 7 9-7"/></svg>Сообщить о проблеме</a></div>
       <nav class="languages" aria-label="Язык">
         <a href="../en/" lang="en" hreflang="en">English</a>
         <a href="../ja/" lang="ja" hreflang="ja">日本語</a>
@@ -30,86 +33,161 @@
     </div>
   </header>
   <main class="wrap support">
-    <nav><a href="../../ru/">Инструкция ↗</a><a href="../../product/ru/">О продукте ↗</a></nav>
-    <p class="overline">Dynamic Folds 1.0.1 · Windows PC</p>
-    <h1>Совместимость</h1>
-    <p class="compat-scope">Dynamic Folds работает с разными базами аватаров, одеждой и аксессуарами, которые соответствуют требованиям инструмента. Ниже перечислены проверенные версии шейдеров и базы аватаров. Другие сочетания тоже могут работать.</p>
-    <p>Расскажите нам на BOOTH, какую базу, одежду или аксессуар вы попробовали и как всё работало. Даже если проблем не было, ваш отзыв поможет дополнить список.</p>
-    <h2 id="shaders">Проверенные шейдеры</h2>
-    <table class="shaders" aria-labelledby="shaders" aria-describedby="recognition">
-      <thead><tr><th scope="col">Шейдер</th><th scope="col">Проверенные версии</th><th scope="col">Варианты</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">lilToon</th><td>2.4.1</td><td>Opaque, Cutout, Transparent (Normal, One Pass, Two Pass)<br>С контуром и без него</td></tr>
-        <tr><th scope="row">lilToon Multi</th><td>2.4.1</td><td>Multi, Multi Cutout, Multi Outline, Multi Outline Transparent, Multi Refraction</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>Стандартный вариант · базовый материал без блокировки</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
-        <tr><th scope="row">Poiyomi Pro</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
-        <tr><th scope="row">Poiyomi Toon (Locked)</th><td>9.1.20<sup>*</sup>, 9.2.80</td><td>Заблокированные материалы</td></tr>
-        <tr><th scope="row">Poiyomi Pro (Locked)</th><td>9.0.30, 9.1.11</td><td>Заблокированные материалы</td></tr>
-      </tbody>
-    </table>
-    <p class="compat-note" id="recognition">* Для Locked Toon 9.1.20 проверено только распознавание шейдера.</p>
-    <p>Dynamic Folds проверяет структуру кода шейдеров Poiyomi. Другие версии со схожей структурой тоже могут работать.</p>
-    <p><a href="../../ru/#color-swaps">Переключение цветов одежды · NDMF 1.8+</a></p>
-    <h2 id="modes">Режимы материалов Poiyomi</h2>
-    <p>Совместимые материалы можно оставить заблокированными. При генерации складок Dynamic Folds сохраняет блокировку.</p>
-    <p>Для Toon и Pro 11.0.59 проверена блокировка результата через Thry после генерации. Для исходных материалов с блокировкой см. строки Locked в таблице. Варианты Poiyomi Fur, Tessellated, Two Pass и Grab Pass не поддерживаются.</p>
-    <table class="modes" aria-labelledby="modes" aria-describedby="animate-note">
-      <thead><tr><th scope="col">Режим нормалей</th><th scope="col">Без блокировки</th><th scope="col">С блокировкой</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Исходные нормали + складки</th><td>Да</td><td>Да</td></tr>
-        <tr><th scope="row">Только новые складки</th><td>Да</td><td>Да</td></tr>
-        <tr><th scope="row">Анимация исходных складок</th><td>Да<sup>*</sup></td><td>Нет</td></tr>
-      </tbody>
-    </table>
-    <p class="compat-note" id="animate-note">* Анимация исходных складок доступна только для совместимых вариантов шейдера.</p>
-    <h2 id="avatars">Проверенные базы аватаров</h2>
-    <p>MANUKA · Moe · Airi · Uruki · SiuSiu</p>
-    <h2 id="environment">Условия проверки</h2>
-    <table class="environment" aria-labelledby="environment">
-      <tbody>
-        <tr><th scope="row">Unity</th><td>2022.3.22f1</td></tr>
-        <tr><th scope="row">VRChat SDK</th><td>3.10.7</td></tr>
-        <tr><th scope="row">ThryEditor</th><td>2.74.4</td></tr>
-        <tr><th scope="row">Графический конвейер</th><td>Built-in</td></tr>
-        <tr><th scope="row">Платформа</th><td>Windows PC</td></tr>
-      </tbody>
-    </table>
-    <h2 id="report">Как сообщить о проблеме</h2>
-    <p>Напишите в магазин dxvd hxvrt на BOOTH. Укажите шаги, ожидаемый и фактический результат, версии Dynamic Folds и шейдера. Приложите проверенный JSON и при необходимости снимок экрана.</p>
-    <p>Сводка <strong>support</strong> показывает последнюю неудачную попытку, состояния мешей, масок и материалов. После ошибки в черновике сохранённый результат может по-прежнему работать. В режиме <strong>Только окружение</strong> данных одежды нет. Если часть сведений не поместилась в 48 КиБ, выберите проблемный меш и обновите отчёт.</p>
-    <ol>
-      <li><div><h3>Откройте отчёт</h3><p>В Unity выберите объект Dynamic Folds – Garment Patch в Hierarchy. В Inspector нажмите шестерёнку рядом с ⓘ и выберите «Предпросмотр отчёта».</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="Предпросмотр отчёта">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Inspector</text>
-          <text x="16" y="61">Garment Patch</text>
-          <text x="225" y="62" font-size="21">ⓘ</text><rect x="258" y="38" width="36" height="32" rx="5" fill="#ff459c"/><text x="276" y="62" text-anchor="middle" fill="#111" font-size="23">⚙</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">Предпросмотр отчёта</text>
-        </svg></li>
-      <li><div><h3>Обновите данные</h3><p>Повторите действия, при которых возникает проблема. В списке выберите Garment Patch нужной одежды или «Только окружение» для общей ошибки. Нажмите «Обновить отчёт».</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="Обновить отчёт">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Dynamic Folds</text>
-          <text x="16" y="61">Garment Patch    ▾</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">Обновить отчёт</text>
-        </svg></li>
-      <li><div><h3>Сохраните логи</h3><p>Проверьте текст отчёта и нажмите «Сохранить JSON». Выберите папку, например рабочий стол, оставьте расширение .json и нажмите «Сохранить».</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="Сохранить JSON">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Dynamic Folds</text>
-          <text x="16" y="61">{   …   }</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">Сохранить JSON</text>
-        </svg></li>
-      <li><div><h3>Отправьте сообщение</h3><p>Войдите на BOOTH и откройте сообщения магазина. Приложите сохранённый файл к описанию проблемы. Если BOOTH не принимает JSON, вставьте ссылку на файл с доступом для чтения. Отчёт не отправляется автоматически.</p></div></li>
-    </ol>
-    <a class="compat-link" href="https://dxvd-hxvrt.booth.pm/">Открыть магазин на BOOTH ↗</a>
+    <div class="opening">
+      <div>
+        <p class="overline">Dynamic Folds 1.1.0 · Windows PC</p>
+        <h1>Совместимость</h1>
+        <p class="intro"><strong>Ограничений по базе аватара нет.</strong> Dynamic Folds работает и на e-girl-базах с Gumroad и Jinxxy. Для обычных складок на сгибах PhysBones не нужны.</p>
+        <nav class="guides" aria-label="Ссылки на сайт"><a href="../../ru/">Инструкция ↗</a><a href="../../product/ru/">О продукте ↗</a></nav>
+      </div>
+      <figure class="comparison">
+        <div class="stage">
+          <div class="take"><img width="1600" height="900" src="../../assets/off.webp?v=9e397c791962" alt="Чулок на согнутом колене без эффекта"><img width="1600" height="900" class="with" src="../../assets/on.webp?v=8670480ea220" alt="То же колено со складками"></div>
+          <span class="tag off">Без складок</span><span class="tag on">Со складками</span>
+          <span class="divider" aria-hidden="true"><span><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></span>
+          <input type="range" min="0" max="100" value="34" aria-label="Сравнить колено без складок и со складками">
+        </div>
+        <figcaption>Чулки в примере · <a class="textlink" href="#stockings">487+Style Stockings от AdamEve桜 ↓</a></figcaption>
+      </figure>
+    </div>
+    <nav class="jumps" aria-label="На этой странице">
+      <a href="#avatars" aria-current="location">Базы аватаров</a>
+      <a href="#shaders">Шейдеры</a>
+      <a href="#modes"><span>Режимы нормалей</span><span>Нормали</span></a>
+      <a href="#physbones">PhysBones</a>
+      <a href="#environment">Требования</a>
+      <a href="#report">Поддержка</a>
+    </nav>
+    <div class="block" id="avatars">
+      <h2><span aria-hidden="true">01</span>Проверенные базы аватаров</h2>
+      <p class="desc">На этих <strong>11 базах</strong> мы провели углублённые тесты в Unity. На других аватарах складки тоже должны работать, если соблюдены <a class="textlink" href="#environment">требования к аватару, одежде и шейдеру</a>.</p>
+      <div class="bases">
+        <div>
+          <h3>Складки на одежде <small>7 баз</small></h3>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h6v10l-4 6a2.1 2.1 0 0 1-3.5-2.2l2-4.3L4 3ZM4.3 6H10M14 3h6v10l-4 6a2.1 2.1 0 0 1-3.5-2.2l2-4.3L14 3ZM14.3 6H20"/></svg><strong>MANUKA</strong><span>Чулки, рубашка, шорты</span></summary><p>На чулках сравнили новые рисунки при сгибе и после выпрямления ноги. На рубашке и шортах проверили автоподбор привязок PhysBones. Также проверили анимированную смену материалов.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.8 3.2 4.7 5 1.8 10.1 6 12.4 7 11v9h10v-9l1 1.4 4.2-2.3L19.3 5l-4.1-1.8a3.3 3.3 0 0 1-6.4 0Z"/></svg><strong>Moe</strong><span>Рубашка, юбка, гольфы, верхняя одежда</span></summary><p>На рубашке проверили привязки к телу, на юбке — сжатие ткани. На гольфах и верхней одежде сравнили складки в движении и в покое.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h2a2 2 0 1 0 4 0h2l1 4-2 3.5 4.8 9.2Q12 22 4.2 19.7L9 10.5 7 7 8 3ZM9 10.5h6"/></svg><strong>Airi</strong><span>Платье, короткий рукав, бельё</span></summary><p>На платье проверили сжатие ткани в версиях аватара с lilToon и Poiyomi. На версии с lilToon отдельно проверили короткий рукав, сгиб корпуса и привязки на белье.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.6 3H6.5l-.1 3.5Q6 9 4.5 9.6l2 5L6 20q6 1.4 12 0l-.5-5 2-5Q18 9 17.6 6.5L17.5 3h-2.1c.1 7-6.9 7-6.8 0Z"/></svg><strong>Uruki</strong><span>Топ и колготки</span></summary><p>Проверили складки у обоих плеч на топе C_top в предпросмотре и после генерации. На C_top и C_tights проверили реакцию при наклоне корпуса.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>SiuSiu</strong><span>Кардиган и жакет</span></summary><p>На кардигане проверили плечи и рукава, на кардигане и жакете — складки при наклоне корпуса. На SiuSiu_Kisekae проверили, как при подготовке тестовой копии обрабатываются обрезка и объединение мешей ног.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12l2 17-5.7.7L12 10l-2.3 10.7L4 20 6 3Zm0 3h12M12 6v2"/></svg><strong>Sio</strong><span>Топ, брюки, куртка</span></summary><p>На топе и брюках проверили парные привязки, на куртке — сжатие ткани. Отдельно проверили обработку узкой кромки на UV-развёртке и повторную генерацию.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>Kirsch</strong><span>Рукава и пальто</span></summary><p>На рукавах проверили оба локтя в предпросмотре и после генерации. На пальто проверили сжатие ткани.</p></details>
+        </div>
+        <div>
+          <h3>Автоподбор PhysBones и генерация <small>4 базы</small></h3>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.8 3.2 4.7 5 1.8 10.1 6 12.4 7 11v9h10v-9l1 1.4 4.2-2.3L19.3 5l-4.1-1.8a3.3 3.3 0 0 1-6.4 0Z"/></svg><strong>Chocolat</strong><span>Рубашка</span></summary><p>Две привязки на рубашке.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h2a2 2 0 1 0 4 0h2l1 4-2 3.5 4.8 9.2Q12 22 4.2 19.7L9 10.5 7 7 8 3ZM9 10.5h6"/></svg><strong>MAYO</strong><span>Платье и шорты</span></summary><p>Сжатие ткани на платье и две привязки на шортах.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4h10l.5 3L22 19Q12 21 2 19L6.5 7 7 4Zm-.5 3h11M10 7 8 19.4M14 7l2 12.4"/></svg><strong>Shinano</strong><span>Юбка</span></summary><p>Сжатие ткани на юбке.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>Galnera</strong><span>Костюм и пальто</span></summary><p>Четыре привязки на основном костюме и сжатие ткани на пальто.</p></details>
+          <div class="missing">
+          <h4>Вашей базы нет в списке?</h4>
+          <p>Согните локоть или колено в Unity. Если ткань сжимается на сгибе, сравните одну и ту же позу со складками и без них.</p>
+          <a class="textlink" href="#environment">Требования к одежде ↓</a>
+          </div>
+        </div>
+      </div>
+      <p class="smallprint">С учётом обеих групп автоподбор и генерацию проверили на 9 базах в 17 сочетаниях одежды и префабов. Перед загрузкой аватара запустите <strong>Build &amp; Test</strong> в VRChat SDK.</p>
+      <div id="stockings" role="region" aria-labelledby="stockings-title">
+        <div>
+          <p class="overline">Чулки из демонстрации</p>
+          <h3 id="stockings-title">487+Style Stockings</h3>
+          <a class="textlink" href="https://booth.pm/en/items/6407457">AdamEve桜 на BOOTH ↗</a>
+          <p class="credit">Чулки продаются отдельно.</p>
+        </div>
+        <div class="proof">
+          <p>Dynamic Folds напрямую поддерживает шейдер чулок lilToon_FresnelAlphaEx. Чтобы сохранить фактуру ткани, выберите <b>«Исходные нормали + складки» (Keep)</b>. Для рельефа без исходной карты выберите «Только новые складки» (FoldsOnly).</p>
+          <p>В версии 1.1.0 мы проверили <strong>17 префабов</strong> со штатными материалами. В обоих режимах <strong>все 34 слота материалов</strong> прошли проверку без ручной замены шейдера.</p>
+          <p>На <b>прозрачном lilToon_FresnelAlphaEx</b> доступны оба режима. Для «Анимации исходных складок» (DynamicExisting) нужны вариант Opaque с контуром или без него и подходящая карта нормалей.</p>
+        </div>
+        <details>
+          <summary>Где проверяли сборку и что учесть на MANUKA?</summary>
+          <p>В версии 1.0.1 на MANUKA, Airi и Chocolat также проверили генерацию в режиме Keep и сборку через Modular Avatar и NDMF. На каждой базе складки сгенерировались для обоих слотов материала.</p>
+          <p>Если после сборки на MANUKA чулки почти не видны, проверьте меню одежды и значение BlendShape <b>Shrink_stocking (default)</b>. В тесте при значении 100 эта форма скрывала ткань даже без Dynamic Folds.</p>
+        </details>
+      </div>
+    </div>
+    <div class="block" id="shaders">
+      <h2><span aria-hidden="true">02</span>Проверенные шейдеры</h2>
+      <p class="desc">Найдите шейдер одежды и его версию в настройках материала. У некоторых вариантов есть ограничения по режимам нормалей.</p>
+      <div class="shader-pick" role="group" aria-label="Семейство шейдера">
+        <button type="button" aria-pressed="true" data-family="lil" aria-controls="liltoon">lilToon</button>
+        <button type="button" aria-pressed="false" data-family="poi" aria-controls="poiyomi">Poiyomi Toon и Pro</button>
+      </div>
+      <div id="liltoon" data-panel="lil">
+      <h3 class="sr">lilToon 2.4.1</h3>
+      <table class="shaders" aria-label="Проверенные варианты lilToon">
+        <thead><tr><th scope="col">Шейдер</th><th scope="col">Версия</th><th scope="col">Варианты и режимы</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">lilToon Standard</th><td>2.4.1</td><td>Opaque, Cutout и Transparent (Normal, One Pass, Two Pass). С контуром и без него.</td></tr>
+          <tr><th scope="row">Tessellation</th><td>2.4.1</td><td>Opaque, Cutout и те же три варианта Transparent. С контуром и без него.</td></tr>
+          <tr><th scope="row">Lite</th><td>2.4.1</td><td>Opaque, Cutout и три варианта Transparent с контуром и без него. Также Overlay и Overlay One Pass. Доступны <b>Keep</b> и <b>FoldsOnly</b>.</td></tr>
+          <tr><th scope="row">Multi</th><td>2.4.1</td><td>Для Multi Fur и Multi Gem проверили генерацию и компиляцию. В 1.0.1 проверяли Multi, Multi Cutout, Multi Outline, Multi Outline Transparent и Multi Refraction.</td></tr>
+          <tr><th scope="row">Другие варианты</th><td>2.4.1</td><td>Fur, Fur Cutout, Fur Two Pass, Gem, Refraction Blur, Overlay и Overlay One Pass.</td></tr>
+        </tbody>
+      </table>
+      <div class="aside-text"><p>Для <b>lilToon_FresnelAlphaEx</b> в варианте Opaque проверили компиляцию с Keep и DynamicExisting. Для прозрачных материалов используйте Keep или FoldsOnly. <a class="textlink" href="#stockings">Пример на 487+Style Stockings ↑</a></p></div>
+      <details><summary>Какие каналы подходят для ID Mask?</summary><p>Если используется ID Mask, выбирайте UV0–UV3. UV4 доступен только в DynamicExisting. UV5–UV7 заняты. VertexID можно использовать, пока исправление швов не требует добавления вершин.</p></details>
+      </div>
+      <div id="poiyomi" data-panel="poi">
+        <h3 class="sr">Poiyomi Toon и Pro</h3>
+        <p class="aside-text">На <b>56 вариантах</b> проверили, принимает ли Dynamic Folds материал в каждом из трёх режимов нормалей. Рендер рукава сравнили на Toon 9.3.67, 10.0.32, 11.0.59 и Pro 11.0.59. Совместимость других сборок зависит от структуры шейдера.</p>
+        <table class="shaders" aria-label="Проверенные варианты Poiyomi">
+          <thead><tr><th scope="col">Шейдер</th><th scope="col">Версии</th><th scope="col">Проверенные варианты</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Early Outline, World, Two Pass, Grab Pass, Lil Fur и Lil Fur Two Pass.</td></tr>
+            <tr><th scope="row">Poiyomi Pro</th><td>9.3.67</td><td>Standard, Early Outline, World, Two Pass, Grab Pass, Lil Fur и Lil Fur Two Pass.</td></tr>
+            <tr><th scope="row">Poiyomi Pro</th><td>10.0.32, 11.0.59</td><td>Standard, Early Outline, World, Two Pass, Self Grab, Lil Fur, Lil Fur Two Pass, Fur, World Fur, Tessellated, ShatterWave и Geom.<br>В <b>10.0.32</b> также проверили Wireframe и Triplanar Projection, в <b>11.0.59</b> — Triple Outline и Projection.</td></tr>
+            <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>Базовый разблокированный материал Standard проверяли в 1.0.1.</td></tr>
+          </tbody>
+        </table>
+        <div class="alert"><p><b>Grab Pass в Pro 10.0.32 и 11.0.59 несовместим с Dynamic Folds.</b> Raymarching занимает каналы UV6–UV8. Если можно сменить шейдер, попробуйте Pro Self Grab, Toon Grab Pass или Standard.</p></div>
+        <details><summary>Какие ещё варианты Pro имеют ограничения?</summary><p>Для Pro 9.3.67 не подходят Fur, World Fur, Tessellated, Tessellated Geom, ShatterWave, Wireframe и Geom. Варианты Lil Fur и Lil Fur Two Pass проверены отдельно и входят в список выше.</p><p>В проверенных версиях Pro не подходят Particle, Two Pass Particle, Geometric Dissolve и Tessellated Geometric Dissolve. Для Pro Tessellated Geom 10.0.32 и 11.0.59 пока проверена только структура кода. Генерацию и рендер для этих двух вариантов ещё предстоит подтвердить.</p></details>
+        <details><summary>Что делать, если материал заблокирован в Thry?</summary><p>Совместимый материал Poiyomi можно оставить заблокированным для Keep и FoldsOnly. Для DynamicExisting используйте разблокированную копию.</p><p>В 1.1.0 режим Keep проверили на материалах с заблокированными шейдерами Toon 9.1.20 и Pro 9.1.11. В предыдущей версии оба режима генерации проверялись на Locked Toon 9.2.80 и Locked Pro 9.0.30 и 9.1.11.</p><p>Для заблокированных Pro Fur, Pro Particle и Pro Geom генерация недоступна. Блокировка результата после генерации проверяется отдельно. В частности, для Pro 11.0.59 проверили работу привязок PhysBones после блокировки через Thry.</p></details>
+      </div>
+    </div>
+    <div class="block" id="modes">
+      <h2><span aria-hidden="true">03</span>Режимы нормалей</h2>
+      <p class="desc">Dynamic Folds меняет освещение поверхности с помощью карт нормалей. Силуэт одежды сохраняется. За движение ткани и столкновения отвечают настройки аватара.</p>
+      <div class="features">
+        <div><h3>Исходные нормали + складки</h3><b>Keep</b><p>Сохраняет швы и фактуру ткани, добавляет новые складки. Попробуйте этот режим первым.</p></div>
+        <div><h3>Только новые складки</h3><b>FoldsOnly</b><p>Показывает сгенерированный рельеф без исходной карты нормалей.</p></div>
+        <div><h3>Анимация исходных складок</h3><b>DynamicExisting</b><p>Использует рельеф исходной карты. Нужна активная карта с подходящими деталями и совместимый шейдер. Для Poiyomi разблокируйте копию материала.</p></div>
+      </div>
+      <div class="alert"><p>Для реакции на PhysBones и рисования маски выберите <b>Keep</b> или <b>FoldsOnly</b>. Эти же два режима доступны для lilToon Lite и совместимых заблокированных материалов Poiyomi.</p></div>
+    </div>
+    <div class="block" id="physbones">
+      <h2><span aria-hidden="true">04</span>Когда нужны PhysBones и NDMF</h2>
+      <p class="desc">По умолчанию реакция на PhysBones выключена. Если на аватаре уже настроены PhysBones, их движение можно использовать двумя способами.</p>
+      <div class="features">
+        <div><h3>Сжатие ткани</h3><b>Без NDMF</b><p>Подходит для юбок, платьев и пальто, если кости PhysBones уже влияют на ткань через веса вершин. Складки появляются там, где ткань сжимается.</p></div>
+        <div><h3>Привязка к PhysBone</h3><b>NDMF 1.8+ с Animator Services</b><p>На облегающей одежде складки реагируют на угол отклонения PhysBone. На одном меше доступно до четырёх привязок.</p></div>
+      </div>
+      <p class="aside-text">Чтобы складки сохранялись, когда анимация переключает материалы одежды, тоже нужен NDMF 1.8 или новее с Animator Services. Установите Modular Avatar, если этого требует аватар или одежда.</p>
+      <a class="textlink" href="../../ru/#color-swaps">Переключение цветов одежды ↗</a>
+    </div>
+    <div class="block" id="environment">
+      <h2><span aria-hidden="true">05</span>Требования и условия проверки</h2>
+      <div class="features">
+        <div><h3>Аватар и одежда</h3><p>Нужны аватар с Humanoid Animator и одежда с компонентом SkinnedMeshRenderer. Проверьте, что у меша есть веса костей, нормали и UV0, а Unity разрешает читать данные меша. Установите шейдер, который использует одежда. Если ткань целиком движется за одной костью, складки на этом участке могут быть почти незаметны.</p></div>
+        <div><h3>Платформа</h3><p>Поддерживается VRChat для Windows PC со встроенным рендерером Unity (Built-in). На Quest можно использовать ПК-версию VRChat через Link или Air Link. Автономный режим Quest и Android не поддерживаются.</p></div>
+      </div>
+      <h3 class="subhead">В каких версиях проверяли 1.1.0</h3>
+      <p class="aside-text">Unity 2022.3.22f1 · Built-in Render Pipeline · Direct3D 11 · Windows PC<br>VRChat SDK Base и Avatars 3.10.7</p>
+      <table class="systems" aria-label="Версии зависимостей">
+        <thead><tr><th scope="col">Пакет</th><th scope="col">Тестовый проект</th><th scope="col">Проект разработки</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">NDMF</th><td>1.15.3</td><td>1.15.4</td></tr>
+          <tr><th scope="row">Modular Avatar</th><td>1.20.0-rc.0</td><td>1.20.2</td></tr>
+          <tr><th scope="row">ThryEditor</th><td>2.74.4</td><td>3.0.0</td></tr>
+          <tr><th scope="row">Light Volumes</th><td>3.0.1</td><td>3.0.1</td></tr>
+        </tbody>
+      </table>
+      <p class="smallprint">Это версии, на которых мы проводили проверки. Для вашей одежды установите те зависимости, которые указал её автор.</p>
+    </div>
+    <div class="block" id="report">
+      <h2><span aria-hidden="true">06</span>Поддержка</h2>
+      <p class="desc">Напишите мне на BOOTH. При необходимости приложите скриншоты и логи.</p>
+      <a class="compat-link" href="../../report/ru/index.html">Сообщить о проблеме →</a>
+    </div>
   </main>
   <footer>
     <div class="wrap colophon">

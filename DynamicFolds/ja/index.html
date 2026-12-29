@@ -8,11 +8,11 @@
   <link rel="icon" type="image/png" href="../assets/heart.png">
   <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../wordmark.js?v=764998777416" defer></script>
-  <script src="../guide.js?v=7e8358ff5b6c" defer></script>
+  <script src="../guide.js?v=64ff1604b5de" defer></script>
   <script src="../compare.js?v=64424fb0ae72" defer></script>
   <script src="../find.js?v=07f31c7072a2" defer></script>
-  <link rel="stylesheet" href="../manual.css?v=thanks1">
-  <link rel="stylesheet" href="../compatibility/style.css?v=roadlinks1">
+  <link rel="stylesheet" href="../manual.css?v=d8d259ed3423">
+  <link rel="stylesheet" href="../compatibility/style.css?v=9efbf01b8bc0">
 </head>
 <body id="top">
   <header class="mast">
@@ -25,6 +25,7 @@
       <div class="df-links">
         <a class="compat-link" href="../compatibility/ja/">対応一覧 <span aria-hidden="true">→</span></a>
         <a class="compat-link roadmap-link" href="../product/ja/#roadmap">ロードマップ <span aria-hidden="true">→</span></a>
+        <a class="compat-link report-link" href="../report/ja/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM3 6l9 7 9-7"/></svg>不具合報告</a>
       </div>
       <nav class="languages" aria-label="言語">
         <a href="../en/" lang="en" hreflang="en">English</a>
@@ -38,7 +39,7 @@
   <main>
     <div class="hero wrap">
       <div class="lead">
-        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.0.1</span></p>
+        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.1.0</span></p>
         <h1><img class="wordmark" src="../assets/wordmark.png?v=88b0ed17926f" width="933" height="160" alt="Dynamic Folds"></h1>
         <p class="intro">膝を曲げたり、前かがみになったり、脚を上げたりしてみましょう。Dynamic Folds は動きに合わせて布への光の当たり方を変え、衣装のシルエットを保ったままシワを表現します。</p>
         <div class="actions">
@@ -85,34 +86,35 @@
             <li><a href="#tuning"><span>04</span>生地の質感と反応<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
             <li><a href="#sliders"><span>05</span>スライダー一覧<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
             <li><a href="#areas"><span>06</span>領域とマスク<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#mask"><span>07</span>マスクの編集<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#save"><span>08</span>設定の保存と一括生成<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#test"><span>09</span>動作確認<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#maintenance"><span>10</span>互換性とツール<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#help"><span>11</span>困ったときは<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#physbones"><span>07</span>PhysBones<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#mask"><span>08</span>マスクの編集<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#save"><span>09</span>保存・アーカイブ・一括生成<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#test"><span>10</span>動作確認<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#maintenance"><span>11</span>互換性とツール<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#help"><span>12</span>困ったときは<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
         </ol>
       </nav>
       <article>
         <section id="start">
           <h2><span aria-hidden="true">01</span>シワを付けてみる</h2>
-          <p><strong>Dynamic Folds 1.0.1</strong> は Windows PC 版 VRChat 向けです。Unity の Built-in Render Pipeline を使用します。作業前にアバターのプロジェクトをバックアップしてください。 <a href="../product/ja/#terms"><u>利用規約 ↗</u></a></p>
-          <p>1.0.0 から更新する場合は、シーンを保存してプロジェクトをバックアップし、既存のパッケージに上書きインポートしてください。<code>Generated</code> フォルダーは残してください。シワが正常に表示されていれば、再生成は不要です。 <a href="../product/ja/#version"><u>1.0.1 の更新内容 ↗</u></a></p>
+          <p><strong>Dynamic Folds 1.1.0</strong> は Windows PC 版 VRChat 向けです。Unity の Built-in Render Pipeline を使用します。作業前にアバターのプロジェクトをバックアップしてください。 <a href="../product/ja/#terms"><u>利用規約 ↗</u></a></p>
+          <p>1.0.1 など旧版から更新する場合は、シーンを保存してプロジェクトをバックアップします。<code>Generated</code> フォルダーと既存の Garment Patch を残し、同じプロジェクトに 1.1.0 のパッケージ全体を上書きインポートしてください。最新の結果に問題がなければ再生成は不要です。設定を変えた場合や更新が必要と表示された場合は、基本姿勢で対象の衣装を再生成します。 <a href="../product/ja/#version"><u>1.1.0 の更新内容 ↗</u></a></p>
           <ol>
-            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> から <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> の Avatars プロジェクトを開きます。衣装の作者が指定するシェーダーを導入してください。対応する Poiyomi Toon または Pro のマテリアルがすでにロックされている場合は、そのままお使いください。アバターや衣装に <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> が必要な場合は、先に導入してください。動作確認に使用したバージョンは「<a href="#dependencies" class="lookup">1.0.1 の導入に必要なもの</a>」でご確認ください。</li>
-            <li>VRChat SDK の初期設定が終わったら、Unity の <strong>Assets → Import Package → Custom Package…</strong> で <code>dxvd_hxvrt_dynamic_folds.unitypackage</code> を選びます。すべての項目にチェックを入れてインポートし、コンパイルが終わるまで待ちます。</li>
-            <li>Play Mode と Prefab Mode を終了し、通常のシーンを開きます。<strong>Project</strong> で次のプレハブを探します。<div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="プレハブのパスをコピー" title="プレハブのパスをコピー" data-done="コピーしました" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong> で、Humanoid の Animator があるアバターのルート直下にドラッグし、追加したオブジェクトを選びます。</li>
+            <li><a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> から <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a> の Avatars プロジェクトを開きます。衣装の作者が指定するシェーダーを導入してください。対応するロック済みの Poiyomi Toon・Pro マテリアルは、新しいシワを生成する2つのモードならそのまま使えます。アバターや衣装に <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> が必要な場合は、先に導入してください。動作確認に使用したバージョンは「<a href="#dependencies" class="lookup">1.1.0 の導入に必要なもの</a>」でご確認ください。</li>
+            <li>VRChat SDK の初期設定が終わったら、ZIP を展開します。Unity の <strong>Assets → Import Package → Custom Package…</strong> で、ファイル名の末尾に固有の ID が付いた <code>.unitypackage</code> ファイルを選びます。すべての項目をインポートし、コンパイルが終わるまで待ちます。<code>signature.ed25519</code> は Unity プロジェクトの外に置いてください。</li>
+            <li>Play Mode と Prefab Mode を終了し、通常のシーンを開きます。設定済みの場合は既存の Garment Patch を選んでください。初めて設定する場合は <strong>Project</strong> で次のプレハブを探します。<div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="プレハブのパスをコピー" title="プレハブのパスをコピー" data-done="コピーしました" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> <strong>Hierarchy</strong> で、Humanoid の Animator があるアバターのルート直下にドラッグし、追加したオブジェクトを選びます。</li>
             <li>衣装のうち、<code>SkinnedMeshRenderer</code> が付いたオブジェクト（ここではストッキング）を <strong>Hierarchy</strong> からメッシュ一覧にドラッグします。「<strong>選択</strong>」を押して <strong>Scene</strong> ビューで衣装をクリックする方法もあります。<code>Esc</code> で選択を中止できます。</li>
             <li>ストッキングの行をクリックし、「<strong>シワの詳細設定</strong>」を開きます。「<a class="lookup" href="#switch-mode"><strong>ノーマルマップの設定</strong></a>」で「<strong>元のノーマル＋新しいシワ</strong>」を選びます。複数のマテリアルがある場合は「<a class="lookup" href="#slots"><strong>マテリアル</strong></a>」でシワを付けたいスロットだけにチェックを入れます。</li>
             <li>アバターを基本姿勢に戻し、「<strong>ノーマルマップを生成</strong>」を押します。行にチェックマークが付いたら、プレビューの ‹ › で膝を選び、曲げたときのシワを確認します。シーンを保存します。</li>
           </ol>
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>最初は「<strong>標準 1K</strong>」がおすすめです。膝を曲げたところで一時停止し、横や後ろからシワを確認してみましょう。</span></p>
-          <details class="entry" id="dependencies" data-names="What to install for 1.0.1|1.0.1 の導入に必要なもの|1.0.1 설치에 필요한 패키지|Что установить для 1.0.1" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
-            <summary><span>1.0.1 の導入に必要なもの</span></summary>
+          <details class="entry" id="dependencies" data-names="What to install for 1.1.0|1.1.0 の導入に必要なもの|1.1.0 설치에 필요한 패키지|Что установить для 1.1.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
+            <summary><span>1.1.0 の導入に必要なもの</span></summary>
             <p>Unity 2022.3.22f1 と VRChat SDK Base・Avatars 3.10.7 で動作を確認しました。</p>
-            <p>Unity で <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 と <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67、10.0.32 の動作を確認しました。Poiyomi では ThryEditor 2.74.4 を使用しました。衣装に lilToon と Poiyomi が混在する場合のみ、両方を導入してください。</p>
-            <p>Poiyomi Toon 11.0.59 と Poiyomi Pro 9.3.67、10.0.32、11.0.59 の Standard と Outline Early も Unity で動作を確認しました。ロックを解除したマテリアルで生成してください。シェーダーを変更した場合は再生成してください。</p>
-            <p>Poiyomi Toon 8.1.167 では、ベースにロックされていないマテリアルを使います。対応する Toon 9.x と Pro のマテリアルはロックしたまま使えます。 ロック済みの Toon 9.2.80 と Pro 9.0.30、9.1.11 では、シワを生成する 2 つのモードを確認しました。ロック済みの Toon 9.1.20 はシェーダーの認識のみ確認済みです。<a href="../compatibility/ja/"><u>動作確認済みのシェーダーとモード</u></a></p>
-            <p>Modular Avatar 1.20.1 と NDMF 1.15.4 を併用した場合も確認済みです。Dynamic Folds 単体では SDK 経由で動作します。アバターや衣装がこれらのツールを必要とする場合は、先にパッケージマネージャーから導入してください。外部アセットは同梱していません。</p>
+            <p>Unity で <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 と <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67、10.0.32、11.0.59 の動作を確認しました。Poiyomi には ThryEditor が必要です。テストには 2.74.4 と 3.0.0 を使いました。衣装に lilToon と Poiyomi が混在する場合のみ、両方を導入してください。</p>
+            <p>Poiyomi Pro 9.3.67、10.0.32、11.0.59 でもマテリアルの対応状況を確認しました。Pro 10.0.32 と 11.0.59 の Grab Pass は使用できません。シェーダーを変更した場合は再生成してください。</p>
+            <p>Poiyomi Toon 8.1.167 では、ベースにロックされていないマテリアルを使います。対応するロック済みの Poiyomi マテリアルには「元のノーマル＋新しいシワ」または「生成したシワのみ」を使えます。1.1.0 ではロック済みの Toon 9.1.20 と Pro 9.1.11 で「元のノーマル＋新しいシワ」を確認しました。「既存のシワを動かす」には、マテリアルを複製してロックを解除してください。<a href="../compatibility/ja/"><u>動作確認済みのシェーダーとモード</u></a></p>
+            <p>関節のシワと「生地の圧縮」に NDMF は不要です。「PhysBone に連動」やアニメーションによるマテリアル切替には、ビルド時に Animator Services 対応の NDMF 1.8 以降が必要です。Modular Avatar はアバターや衣装が必要とする場合に導入してください。テスト環境では Modular Avatar 1.20.0-rc.0 と NDMF 1.15.3、開発環境では 1.20.2 と 1.15.4 を使用しました。外部アセットは同梱していません。</p>
           </details>
         </section>
         <section id="inspector">
@@ -127,11 +129,19 @@
           </details>
           <details class="entry" id="mesh-list" data-names="Rows, status marks and removal|行と状態表示、リストからの削除|목록과 상태 표시, 삭제|Строки, значки и удаление" data-terms=" Clear list 一覧を消去 목록 비우기 Очистить список">
             <summary><span>行と状態表示、リストからの削除</span></summary>
-            <p>行をクリックするとメッシュの設定が開き、もう一度クリックすると選択が解除されます。チェックマークは生成結果が最新であることを示します。アスタリスクは変更が未保存の行に付きます。赤い矢印を押すと、その行だけを生成できます。× で 1 行を削除できます。「<strong>一覧を消去</strong>」を押して確認すると、一覧が空になります。Generated 内のファイルはそのまま残ります。</p>
+            <p>行をクリックすると設定が開き、もう一度クリックすると解除されます。緑のチェックマークは最新状態を示します。アスタリスクは未保存の変更です。赤い <strong>↻ 再生成</strong>（新規は <strong>↻ 生成</strong>）ボタンはその行だけを更新します。× で 1 行を削除。「<strong>一覧を消去</strong>」は確認後に一覧を空にします。<code>Generated</code> 内のファイルは残ります。</p>
           </details>
           <details class="entry" id="camera" data-names="Camera and bend preview|カメラと曲げ動作|카메라와 굽힘 동작|Камера и анимация" data-terms="orbit pan zoom камера приближение вращение">
-            <summary><span>カメラと曲げ動作</span></summary>
-            <p>生成後にメッシュを選び、‹ › で部位を切り替え、曲げたところで一時停止します。左または右ドラッグで回転、中ボタンまたは Shift＋左ドラッグで移動、ホイールまたは Alt＋右ドラッグで拡大縮小します。リセットでこの部位の視点に戻ります。拡大ボタンで別ウィンドウに表示できます。</p>
+            <summary><span>カメラ、シルエット、曲げ動作</span></summary>
+            <p>小さなシルエットを 360° ドラッグするか足元の矢印で全方向から確認できます。生成後は ‹ › またはプレビューの部位名メニューから領域を切り替えます。曲げた位置で一時停止し、左/右ドラッグで回転、中ドラッグまたは Shift+左で移動、ホイールまたは Alt+右でズームします。「<strong>シワ (プレビュー) → 非表示 / 表示</strong>」で比較でき、展開すると <strong>関節</strong> と <strong>PhysBones</strong> タブ付きの別ウィンドウが開きます。</p>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/report/header-ja.png?v=3ffd6c1ffd61" width="690" height="78" alt="インスペクター上部で言語を切り替えられます。歯車をクリックすると診断画面が開きます。">
+            <figcaption><span class="cross"></span>インスペクター上部で言語を切り替えられます。歯車をクリックすると診断画面が開きます。</figcaption>
+          </figure>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-preview-window.webp?v=2e5266af7232" width="1280" height="912" alt="別ウィンドウのプレビュー（関節タブ・部位メニュー・表示切替）">
+            <figcaption><span class="cross"></span>別ウィンドウのプレビュー（関節タブ・部位メニュー・表示切替）</figcaption>
+          </figure>
           </details>
           <details class="entry" id="compression" data-names="Compression map|圧縮マップ|압축 맵|Карта сжатия" data-terms="heat map compression сжатие карта напряжения">
             <summary><span>圧縮マップ</span></summary>
@@ -199,8 +209,7 @@
           </details>
           <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="Test bending 曲がりを確認 굽힘 확인 проверить сгиб response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
             <summary><span>生地の反応</span></summary>
-            <p>衣装を選択して歯車メニューを開き、衣装名を確認します。「<strong>曲がりを確認</strong>」を押すと測定が始まります。生地が反応しない場合は、ウェイト、選択したマテリアル、マスク、有効な部位を確認してください。</p>
-            <p>詳細設定でレポートを開きます。選択したスロットの反応する頂点数と割合、胴体の頂点数、反応の中央値の順に表示します。反応がなければウェイト、マスク、有効な部位を確認します。自動調整後の ΔRGB はプレビューでの変化の見えやすさを示します。「<strong>レンダー不可のため形状のみ</strong>」は形状だけで推定した場合に表示されます。</p>
+            <p>衣装を選び、ⓘ の横の歯車アイコンから「<strong>曲がりを確認</strong>」を押します。測定結果は更新と診断ウィンドウ内のボタン直下に表示されます。</p>            <p>反応がない場合はウェイト、スロット、マスク、有効領域を確認してください。「<strong>レンダー不可のため形状のみ</strong>」は形状のみ評価できた状態です。</p>
           </details>
         </section>
         <section id="sliders">
@@ -216,8 +225,8 @@
             <p>4段階から選びます。強さを固定して比較します。光沢のある衣装で反射が細かく割れるときは、柔らかい設定を試してください。</p><dl><dt>薄手</dt><dd>浅いシワが細かく入ります。</dd><dt>標準</dt><dd>シワの間隔と深さは標準です。</dd><dt>ソフト</dt><dd>幅広く深いシワが広い間隔で入ります。</dd><dt>アニメ調</dt><dd>シワの凹凸と輪郭がくっきりします。</dd></dl>
           </details>
           <details class="entry" id="pattern" data-names="Fold pattern|シワのパターン|주름 패턴|Рисунок складок" data-terms="シワパターン フィットニット 패턴 складок Паттерн складок pattern tension classic tight knit kneecap гладкая чашечка наколенник рисунок узор Minimal ミニマル 미니멀 Минимальный Soft Classic ソフトクラシック 소프트 클래식 Мягкий классический Balanced バランス 밸런스 Сбалансированный Maximum マキシマム 맥시멈 Максимальный Tight Knit タイトニット 타이트 니트 Плотный трикотаж Tight Knit · Smooth Kneecap タイトニット（膝頭は滑らか） 타이트 니트 · 매끈한 무릎 앞면 Плотный трикотаж · гладкое колено">
-            <summary><span>シワのパターン</span><code>6 種</code></summary>
-            <p>6 種類のパターンからシワの入り方を選べます。最後の 2 種類を使うには、各軸のスケールを同じ正の値にそろえ、頂点ごとに 2 本以上のボーンが影響できるように設定してください。膝を 55° ほど曲げ、前後からシワの様子を確認しましょう。</p><dl><dt>ミニマル</dt><dd>生地が寄る部分のシワを減らし、膝の前面を滑らかに保ちます。</dd><dt>ソフトクラシック</dt><dd>主なシワに柔らかいシワが沿い、端でなめらかに消えます。</dd><dt>バランス</dt><dd>斜めのシワと膝頭周りの控えめな凹凸を加えます。</dd><dt>マキシマム</dt><dd>曲がる部分にシワを重ね、密度を高めます。</dd><dt>タイトニット</dt><dd>体にフィットする生地向けに、盛り上がったシワが互い違いに入ります。</dd><dt>タイトニット（膝頭は滑らか）</dt><dd>膝の正面だけを滑らかにし、側面と裏側のシワは残します。</dd></dl>
+            <summary><span>シワのパターン</span><code>10種類</code></summary>
+            <p>10種類のシワパターンから選べます。タイトニット系は均一な正のスケールと 2 ボーン以上のスキニング品質が必要です。膝を約 55° 曲げて前後を比較してください。</p><dl><dt>ソフトクラシック</dt><dd>主なシワに柔らかいシワが沿い、端でなめらかに消えます。</dd><dt>ミニマル</dt><dd>生地が寄る部分のシワを減らし、膝の前面を滑らかに保ちます。</dd><dt>バランス</dt><dd>斜めのシワと膝頭周りの控えめな凹凸を加えます。</dd><dt>マキシマム</dt><dd>曲がる部分にシワを重ね、密度を高めます。</dd><dt>タイトニット</dt><dd>体にフィットする生地向けに、盛り上がったシワが互い違いに入ります。</dd><dt>タイトニット（膝頭は滑らか）</dt><dd>膝の正面だけを滑らかにし、側面と裏側のシワは残します。</dd><dt>ドレープ</dt><dd>幅の広い左右非対称のシワが両端で細くなります。肘の周りでは長さと角度が変わります。</dd><dt>重なりジワ</dt><dd>大きなシワの縁に沿って、短く細かいシワが入ります。</dd><dt>扇状のシワ</dt><dd>肘の幅広いシワが長さの違う二本に分かれます。膝の正面は滑らかに保ちます。</dd><dt>ゆるいギャザー</dt><dd>大きなシワの間に短いシワが不規則に入ります。柔らかい袖や靴下に向いています。</dd></dl>
           </details>
           <details class="entry" id="fold-strength" data-names="Fold strength|シワの強さ|주름 강도|Сила складок" data-terms="глубина интенсивность сила складок depth">
             <summary><span>シワの強さ</span><code>0.2–1.9</code></summary>
@@ -292,6 +301,24 @@
             <summary><span>テスト中の<strong>シワの強さ</strong></span><code>0.2–1.9</code></summary>
             <p>テスト用のコピーだけに反映され、「<strong>シワを表示</strong>」がオンになります。関節を曲げた状態で値を決め、テスト終了後に対象のメッシュに同じ値を設定して再生成してください。このページの例では、あらかじめ描画した画像を使っています。</p>
           </details>
+          <h3 id="sliders-group-phys" data-names="PhysBones"><strong>PhysBones</strong></h3>
+          <p>「<strong>PhysBone に連動</strong>」モードおよびプレビューウィンドウで使用します。</p>
+          <details class="entry" id="phys-offset" data-names="Height offset|高さ調整|높이 조절|Сдвиг по высоте" data-terms="physbones offset height">
+            <summary><span>高さ調整</span><code>−0.25–0.25</code></summary>
+            <p>アバターのボーンを動かさずに、連動する範囲を上下にずらします。</p>
+          </details>
+          <details class="entry" id="phys-width" data-names="Width|幅|너비|Ширина" data-terms="physbones width">
+            <summary><span>幅</span><code>0.5–1.8</code></summary>
+            <p>連動範囲の幅を調整します。同じ側の連動同士が重ならないようにしてください。</p>
+          </details>
+          <details class="entry" id="phys-power" data-names="Intensity|強さ|강도|Сила" data-terms="physbones intensity strength">
+            <summary><span>強さ</span><code>0.1–1.0</code></summary>
+            <p>この連動によるシワの深さを調整します。</p>
+          </details>
+          <details class="entry" id="phys-angle" data-names="Test angle (°)|テスト角度 (°)|테스트 각도 (°)|Угол в превью (°)" data-terms="physbones preview angle swing">
+            <summary><span>テスト角度 (°)</span><code>0–35°</code></summary>
+            <p>Play Mode に入らずにプレビュー上で PhysBone の揺れ角度を確認します。</p>
+          </details>
         </section>
         <section id="areas">
           <h2><span aria-hidden="true">06</span>領域とマスク</h2>
@@ -303,6 +330,10 @@
           <figure class="example">
             <img loading="lazy" decoding="async" src="../assets/area.webp" width="1300" height="617" alt="Unity のプレビューで表示したひじの領域">
             <figcaption><span class="cross"></span>Unity のプレビューで表示したひじの領域</figcaption>
+          </figure>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-areas-zones.webp?v=735e4d3fbb47" width="1280" height="884" alt="シワ領域を編集（領域タブ・3Dバッジ・360°回転矢印）">
+            <figcaption><span class="cross"></span>シワ領域を編集（領域タブ・3Dバッジ・360°回転矢印）</figcaption>
           </figure>
           <details class="entry" id="zone-list" data-names="Edit Fold Area|シワ領域を編集|주름 영역 편집|Области складок" data-terms="зоны области живот колени локти плечи лодыжки запястья бедра бока голеностоп туловище upper torso left right hips knees elbows ankles abdomen Edit Fold Area シワ領域を編集 주름 영역 편집 Области складок Knee L 左膝 왼쪽 무릎 Колено Л Knee R 右膝 오른쪽 무릎 Колено П Ankle L 左足首 왼쪽 발목 Лодыжка Л Ankle R 右足首 오른쪽 발목 Лодыжка П Elbow L 左肘 왼쪽 팔꿈치 Локоть Л Elbow R 右肘 오른쪽 팔꿈치 Локоть П Wrist L 左手首 왼쪽 손목 Запястье Л Wrist R 右手首 오른쪽 손목 Запястье П Shoulder L 左肩 왼쪽 어깨 Плечо Л Shoulder R 右肩 오른쪽 어깨 Плечо П Hip L 左股関節 왼쪽 고관절 Бедро Л Hip R 右股関節 오른쪽 고관절 Бедро П Abdomen 腹部 복부 Живот Chest 胸部 가슴 Грудь Flank L 左わき腹 왼쪽 옆구리 Бок Л Flank R 右わき腹 오른쪽 옆구리 Бок П Back 背中 등 Спина">
             <summary><span>シワ領域を編集</span></summary>
@@ -327,9 +358,51 @@
             <p>「<strong>変更を破棄</strong>」で領域の未保存の変更を破棄します。「<strong>メッシュ設定に戻す</strong>」またはリセットアイコンで個別設定を解除します。先に左右対称の設定を確認してください。メッシュを切り替える前に、変更を保存するか破棄します。「<strong>領域の選択に戻る</strong>」で全体の選択画面に戻ります。</p>
           </details>
         </section>
+        <section id="physbones">
+          <h2><span aria-hidden="true">07</span>PhysBones</h2>
+          <p>初期設定では PhysBones への反応はオフです。新しいシワを生成する2つのモードでは、以下の方法でシワを PhysBones の動きに合わせられます。「<strong>既存のシワを動かす</strong>」では使えません。インスペクターの「シワの詳細設定」の下にある <strong>PhysBones</strong> セクションを開いてください。</p>
+          <dl>
+            <dt id="phys-compression" data-names="Cloth compression|生地の圧縮|원단 압축|Сжатие ткани"><strong>生地の圧縮</strong></dt>
+            <dd>スカートやコートなど、PhysBone ウェイトがあるゆったりした衣装向けです。NDMF は不要です。</dd>
+            <dt id="phys-link" data-names="Link to a PhysBone|PhysBone に連動|PhysBone 연결|Привязка к PhysBone"><strong>PhysBone に連動</strong></dt>
+            <dd>フィットした衣装向けです。最大 <strong>4</strong> 箇所を有効な PhysBone に連動できます。ビルド時に Animator Services 対応の <strong>NDMF 1.8 以降</strong>が必要です。</dd>
+          </dl>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-areas-physbones.webp?v=38ec7eaea0ae" width="1280" height="874" alt="PhysBones タブ（カラーピン・範囲表示・微調整）">
+            <figcaption><span class="cross"></span>PhysBones タブ（カラーピン・範囲表示・微調整）</figcaption>
+          </figure>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-preview-physbones.webp?v=2732faf18535" width="1280" height="912" alt="プレビューの PhysBones タブ（角度・揺れ・チャンネル切替）">
+            <figcaption><span class="cross"></span>プレビューの PhysBones タブ（角度・揺れ・チャンネル切替）</figcaption>
+          </figure>
+          <details class="entry" id="phys-autosetup" data-names="Auto Setup|自動設定|자동 설정|Автонастройка" data-terms="physbones auto setup reset">
+            <summary><span>自動設定とリセット</span></summary>
+            <p>「<strong>自動設定</strong>」で適した範囲や連動を検出して即座に生成します。既存設定がある場合は再クリックで置き換えを確認します。「<strong>リセット</strong>」で無効化します。</p>
+          </details>
+          <details class="entry" id="phys-model" data-names="Edit on model|モデル上で設定|모델에서 설정|Настроить на модели" data-terms="physbones edit on model pins fine tune">
+            <summary><span>モデル上で設定（PhysBones タブ）</span></summary>
+            <p>アバター上のカラーピンをクリックするか「<strong>+ ペア</strong>」で左右対称に追加します。「<strong>非表示を表示</strong>」で隠れたピンも確認できます。「<strong>微調整</strong>」で高さ・幅・強さを編集し、「<strong>適用</strong>」または「<strong>適用して生成</strong>」で反映します。</p>
+          </details>
+          <details class="entry" id="phys-manual" data-names="Manual parameters|手動パラメータ|수동 설정|Ручные параметры" data-terms="physbones manual parameters">
+            <summary><span>手動パラメータ</span></summary>
+            <p>インスペクターの「<strong>手動パラメータ</strong>」でモード、対象 PhysBone、10種類の部位、アバターの側、高さ・幅・強さを指定できます。範囲が重なると警告が表示されます。</p>
+          </details>
+          <details class="entry" id="phys-preview" data-names="Preview PhysBones|プレビューで確認|미리보기에서 확인|Проверить в превью" data-terms="physbones preview swing angle">
+            <summary><span>PhysBones のプレビュー</span></summary>
+            <p>「<strong>プレビューで確認</strong>」または別ウィンドウの <strong>PhysBones</strong> タブで「<strong>揺れ</strong>」や「<strong>角度</strong>」（0–35°）を操作できます。番号ボタン（<code>1</code>–<code>4</code>）でチャンネルを切り替えられます。</p>
+          </details>
+        </section>
         <section id="mask">
-          <h2><span aria-hidden="true">07</span>マスクの編集</h2>
-          <p>メッシュを選び「<strong>マスクを描く</strong>」を開きます。赤は保護、緑はシワが出る部分、灰色は反応しない部分です。「<strong>既存のシワを動かす</strong>」では使えません。</p>
+          <h2><span aria-hidden="true">08</span>マスクの編集</h2>
+          <p>メッシュを選び「<strong>マスクを描く</strong>」を開きます。上部で「<strong>通常</strong>」と <strong>PhysBones</strong> を切り替えられ、両方とも同じ 1 枚のマスクに保存されます。赤は保護、緑は通常シワ、青は有効な PhysBone 範囲、グレーは反応なしです。</p>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-mask-regular.webp?v=7ad9bf4578cc" width="1280" height="808" alt="マスクペイント（通常モード：3D と 2D UV 表示）">
+            <figcaption><span class="cross"></span>マスクペイント（通常モード：3D と 2D UV 表示）</figcaption>
+          </figure>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-mask-physbones.webp?v=5f32dca9259e" width="1280" height="808" alt="マスクペイント（PhysBones モード：チャンネル絞り込みと解除）">
+            <figcaption><span class="cross"></span>マスクペイント（PhysBones モード：チャンネル絞り込みと解除）</figcaption>
+          </figure>
           <details class="entry" id="mask-view" data-names="3D and UV views|3D と UV 表示|3D와 UV 보기|Виды 3D и UV" data-terms="navigation F1 F2 F3 UV zoom">
             <summary><span>3D と UV 表示</span></summary>
             <p>F1 は3D、F2 は両方、F3 は UV 展開図です。ホイールで拡大縮小、中ドラッグで移動します。3D は右または Alt＋左ドラッグで回転、Alt＋右でズームします。2D の Alt＋左は移動です。F で両方の視点を戻します。</p>
@@ -354,32 +427,44 @@
             <summary><span>保存して閉じる</span></summary>
             <p>「<strong>保存</strong>」または Ctrl+S でコンポーネントに保存して編集を続けます。保存して編集を終了するには「<strong>保存して閉じる</strong>」をクリックします。再生成してシーンを保存します。元メッシュの頂点構成が変わったら以前のマスクを消して塗り直します。</p>
           </details>
+          <details class="entry" id="mask-physbones" data-names="PhysBones mask mode|PhysBones マスクモード|PhysBones 마스크 모드|Режим маски PhysBones" data-terms="mask physbones unmask">
+            <summary><span>PhysBones モードと範囲解除</span></summary>
+            <p>有効な PhysBone 範囲を強調し、<code>すべて</code> / <code>1</code>–<code>4</code> で絞り込めます。「<strong>PhysBone 範囲を解除</strong>」で他の部位のマスクを保ったまま解除できます。同じ衣装で開き直すと未保存の編集が保持されます。</p>
+          </details>
         </section>
         <section id="save">
-          <h2><span aria-hidden="true">08</span>設定の保存と一括生成</h2>
+          <h2><span aria-hidden="true">09</span>保存・アーカイブ・一括生成</h2>
           <dl>
-            <dt>1 つのメッシュ</dt>
-            <dd>星印は未保存の変更があることを示します。行を選んで「<strong>ノーマルマップを生成</strong>」を押すか、行の赤い矢印をクリックします。生成に成功すると変更が保存されます。設定だけを保存するには「<strong>選択中のメッシュに設定を保存</strong>」を使います。</dd>
-            <dt>複数のメッシュ</dt>
-            <dd>「<strong>全メッシュに適用</strong>」は各メッシュのマスクとマテリアルの選択を保ったまま、プロファイルと凹凸の設定をコピーします。選択中の行をもう一度クリックして選択を解除し、「<strong>ノーマルマップを生成</strong>」を押すと、星印の付いた行を除いて一括生成します。</dd>
-            <dt>生成ファイル</dt>
-            <dd>「<strong>出力先</strong>」で出力フォルダーを開けます。行の × を押すと一覧から削除できます。アバターの元のメッシュとマテリアルはそのまま残ります。設定後はシーンを保存してください。</dd>
+            <dt>1つのメッシュ</dt>
+            <dd>アスタリスク（*）は未保存の変更を示します。行の赤い <strong>↻ 再生成</strong>（新規は <strong>↻ 生成</strong>）ボタンはその行だけを更新します。「<strong>変更を破棄</strong>」は下書きがあるときだけ表示されます。</dd>
+            <dt>一括生成</dt>
+            <dd>下部の「<strong>ノーマルマップを生成</strong>」は PhysBones を含む<strong>すべての</strong>未保存変更を保存し、未生成・更新が必要な行をまとめて 1 回の Undo で生成します。</dd>
+            <dt>アーカイブ（出力先）</dt>
+            <dd>「<strong>出力先</strong>」から <code>Generated/</code> のアーカイブ一覧を開き、過去のバリアント復元や固定（ピン留め）ができます。</dd>
           </dl>
-          <details class="entry" id="drafts" data-names="Drafts, reset and discard|下書き、リセット、破棄|임시 변경, 초기화 및 취소|Черновик, сброс и отмена" data-terms="draft save mesh reset garment discard черновик сбросить отменить Reset garment 衣装をリセット 의상 초기화 Сброс одежды Discard draft 変更を破棄 변경 취소 Отменить правки Save settings for current mesh 選択中のメッシュに設定を保存 현재 메시 설정 저장 Сохранить настройки меша">
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-archives.webp?v=c5c15b39d69b" width="1054" height="815" alt="Generated/ アーカイブ一覧（復元・固定・整理）">
+            <figcaption><span class="cross"></span>Generated/ アーカイブ一覧（復元・固定・整理）</figcaption>
+          </figure>
+          <details class="entry" id="archives" data-names="Archives|アーカイブ|아카이브|Архивы" data-terms="archives generated pin apply rename delete">
+            <summary><span>アーカイブウィンドウ</span></summary>
+            <p>「<strong>この衣装</strong>」「<strong>すべて</strong>」「<strong>固定済み</strong>」で絞り込めます。「<strong>適用</strong>」（<code>Ctrl+Z</code> 対応）で復元、「<strong>固定 / 解除</strong>」で削除保護、「<strong>名前変更</strong>」や「<strong>削除</strong>」も行えます。</p>
+          </details>
+          <details class="entry" id="drafts" data-names="Drafts, reset and discard|下書き、リセット、破棄|임시 변경, 초기화 및 취소|Черновик, сброс и отмена" data-terms="draft reset discard">
             <summary><span>下書き、リセット、破棄</span></summary>
-            <p>「<strong>衣装をリセット</strong>」で下書きの設定を初期値に戻します。マテリアルの選択、部位、マスクは残ります。「<strong>変更を破棄</strong>」で未保存の変更を破棄し、前回保存した値に戻ります。生成せずに確定するには「<strong>選択中のメッシュに設定を保存</strong>」を押します。</p>
+            <p>「<strong>衣装をリセット</strong>」は既定値を下書きに入れます。「<strong>変更を破棄</strong>」は直近の保存状態に戻します。</p>
           </details>
-          <details class="entry" id="batch" data-names="Apply for all meshes|全メッシュに適用|모든 메시에 적용|Применить ко всем мешам" data-terms="batch copy profile пакетно скопировать">
+          <details class="entry" id="batch" data-names="Apply for all meshes|全メッシュに適用|모든 메시에 적용|Применить ко всем мешам" data-terms="batch copy profile">
             <summary><span>全メッシュに適用</span></summary>
-            <p>選択行のプロファイルと凹凸設定を他のメッシュの下書きにも反映し、既存の値を上書きします。部位ごとの設定、マスク、マテリアルスロットは各メッシュの設定が維持されます。一括生成の前に星印の行を確認し、個別に保存します。</p>
+            <p>プロファイルと凹凸を全メッシュにコピーし、領域・マスク・スロット・PhysBones は各メッシュで保持します。</p>
           </details>
-          <details class="entry" id="generate" data-names="Generate Normals|ノーマルマップを生成|노멀 맵 생성|Сгенерировать нормали" data-terms="regenerate bake blend shapes blendshapes повторить генерацию">
+          <details class="entry" id="generate" data-names="Generate Normals|ノーマルマップを生成|노멀 맵 생성|Сгенерировать нормали" data-terms="regenerate bake">
             <summary><span>ノーマルマップを生成</span></summary>
-            <p>マテリアル、着せ付け、ボーンウェイト、ブレンドシェイプを変更したら、変更を保存し、基本姿勢で再生成します。SDK がプロジェクトの品質設定を変更した場合は、Skin Weights の上限を確認してください。エラーが出たら、行のメッセージに沿って原因を解消し、赤い矢印でその行だけ再生成します。</p>
+            <p>マテリアル・ウェイト・PhysBones・ブレンドシェイプ変更後に基本姿勢で実行してください。</p>
           </details>
         </section>
         <section id="test">
-          <h2><span aria-hidden="true">09</span>動作確認</h2>
+          <h2><span aria-hidden="true">10</span>動作確認</h2>
           <figure class="example" id="demo">
             <video width="1280" height="720" controls playsinline muted loop preload="none" poster="../assets/elbow.jpg" aria-label="ひじを曲げたときの袖のシワ" src="../assets/elbow.mp4"></video>
             <figcaption><span class="cross"></span>ひじを曲げたときの袖のシワ</figcaption>
@@ -395,15 +480,19 @@
           </details>
           <details class="entry" id="build" data-names="Before upload|アップロード前の確認|업로드 전 확인|Проверка перед загрузкой" data-terms="vrchat sdk ndmf upload сборка загрузка">
             <summary><span>アップロード前の確認</span></summary>
-            <p>コンポーネントが無効でもテストはできますが、ビルドには反映されません。オブジェクトとコンポーネントを有効にし、シーンを保存して VRChat SDK の Build &amp; Test で確認してください。対応する Poiyomi マテリアルがすでにロックされている場合は、解除する必要はありません。未ロックの Poiyomi Toon では、ThryEditor の自動ロックを有効にしておいてください。直接 AssetBundle を作成すると、未ロックのシェーダーが除外される場合があります。検証でビルドが止まったら、ThryEditor の導入状況と Console を確認してください。</p>
+            <p>コンポーネントが無効でもテストはできますが、ビルドには反映されません。オブジェクトとコンポーネントを有効にし、シーンを保存して VRChat SDK の Build &amp; Test で確認してください。新しいシワを生成するモードでは、対応する Poiyomi マテリアルのロックを解除する必要はありません。未ロックの Poiyomi Toon では、ThryEditor の自動ロックを有効にしておいてください。直接 AssetBundle を作成すると、未ロックのシェーダーが除外される場合があります。検証でビルドが止まったら、ThryEditor の導入状況と Console を確認してください。</p>
+          </details>
+          <details class="entry" id="play-physbones" data-names="Live PhysBones in Play Test|プレイテストの PhysBones|플레이 테스트 PhysBones|Живые PhysBones в Play Test" data-terms="play test physbones move rotate">
+            <summary><span>プレイテストでの PhysBones 動作</span></summary>
+            <p>HUD の <strong>PhysBones</strong> を有効にすると、コライダーを含めた実際の揺れを確認できます。「<strong>移動</strong>」（Hips 自動選択）や「<strong>回転</strong>」で動かし、「<strong>ポーズをリセット</strong>」で静止状態に戻せます。</p>
           </details>
         </section>
         <section id="maintenance">
-          <h2><span aria-hidden="true">10</span>互換性とツール</h2>
+          <h2><span aria-hidden="true">11</span>互換性とツール</h2>
           <details class="entry" id="requirements" data-names="Avatar, mesh and shader|アバター、メッシュ、シェーダー|아바타, 메시 및 셰이더|Аватар, меш и шейдер" data-terms="unity 2022.3.22f1 vrchat sdk pc poiyomi liltoon humanoid skinned mesh renderer bindposes shader требования шейдер lilToonMulti lilToonMultiOutline Multi Outline Multi Refraction lilToonMultiRefraction OnePass TwoPass One Pass Two Pass Opaque Cutout Transparent">
             <summary><span>アバター、メッシュ、シェーダー</span></summary>
             <p>PC 向け VRChat プロジェクトで、アバターの Humanoid Animator と SkinnedMeshRenderer のボーン、ウェイト、バインドポーズ、法線、UV0 を確認します。メッシュの読み取りが可能か確認します。lilToon と Poiyomi はシェーダーの種類によって対応が異なります。エラーに記載されたスロットを確認してください。</p>
-            <p><strong>lilToon Multi</strong> の「不透明」「カットアウト」「半透明」は、シェーダーや輪郭線の設定を変えずに使えます。<code>Hidden/lilToonMultiOutline</code> にも対応しています。Multi 版の「屈折」にも対応しています。「ファー」と「宝石」はサポート対象外です。</p>
+            <p><strong>lilToon Multi</strong> の「不透明」「カットアウト」「半透明」は、シェーダーや輪郭線の設定を変えずに使えます。<code>Hidden/lilToonMultiOutline</code> にも対応しています。Multi 版の「屈折」にも対応しています。1.1.0 では Multi Fur と Multi Gem でもシワの生成とコンパイルを確認しました。通常版の Fur、Fur Cutout、Fur Two Pass、Gem も<a href="../compatibility/ja/#liltoon"><u>対応一覧</u></a>で確認できます。</p>
             <p>通常版の lilToon で描画モードが「半透明」の場合は、透過モードの「通常」「1パス」「2パス」のいずれも、輪郭線の有無にかかわらず使えます。</p>
           </details>
           <h3 id="maintenance-group-1" data-names="Compatibility &amp; Mesh Options|互換性・メッシュ設定|호환성 및 메시 옵션|Совместимость и настройки меша"><strong>互換性・メッシュ設定</strong></h3>
@@ -417,12 +506,12 @@
           </details>
           <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
             <summary><span>Android / Quest 用にテクスチャを軽量化</span></summary>
-            <p>新しく生成したマップの Android 向けインポート設定を、最大 512 ピクセル、ASTC 6×6 にします。PC では BC5 のままです。この設定で変わるのはテクスチャのインポート設定だけです。バージョン 1.0.1 は Windows PC 版 VRChat 専用です。Android 版および Quest 単体での利用はサポート対象外です。</p>
+            <p>新しく生成したマップの Android 向けインポート設定を、最大 512 ピクセル、ASTC 6×6 にします。PC では BC5 のままです。この設定で変わるのはテクスチャのインポート設定だけです。バージョン 1.1.0 は Windows PC 版 VRChat 専用です。Android 版および Quest 単体での利用はサポート対象外です。</p>
           </details>
           <h3 id="maintenance-group-2" data-names="">プロジェクトのファイル</h3>
           <details class="entry" id="generated" data-names="Generated|出力先|결과 폴더|Результаты" data-terms="generated originals папка файлы">
-            <summary><span>出力先</span></summary>
-            <p>出力フォルダーを開きます。プレビューとビルドには <code>Generated</code> 内のファイルが必要です。移動せずに残してください。元のメッシュを交換した場合や必要な結果を消した場合は該当行を確認し、再生成します。</p>
+            <summary><span>出力先（アーカイブ）</span></summary>
+            <p><a class="lookup" href="#archives"><strong>アーカイブ</strong></a>一覧を開きます。「<strong>Generated/ を開く</strong>」で Project ウィンドウに表示できます。</p>
           </details>
           <details class="entry" id="clean" data-names="Clean|整理|정리|Очистить" data-terms="cleanup clean unused generated shaders мусор корзина очистка удалить папки Clean 整理 정리 Очистить Clear list 一覧を消去 목록 비우기 Очистить список">
             <summary><span>整理</span></summary>
@@ -443,12 +532,16 @@
           </details>
           <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="support lastFailureSequence masks slots report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
             <summary><span>レポートを表示</span></summary>
-            <p>歯車アイコンをクリックし、「<strong>レポートを表示</strong>」を選びます。プロジェクトの情報だけを調べる場合は「<strong>環境情報のみ</strong>」、衣装に問題がある場合は対象の Garment Patch を選択します。問題を再現した後、「<strong>プレビュー更新</strong>」で内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。JSON ファイルはお使いの PC に保存されます。サポートに送る前に内容を確認してください。 <a href="../compatibility/ja/#report"><u>不具合の報告方法 ↗</u></a></p>
+            <p>歯車アイコンをクリックし、「<strong>レポートを表示</strong>」を選びます。プロジェクトの情報だけを調べる場合は「<strong>環境情報のみ</strong>」、衣装に問題がある場合は対象の Garment Patch を選択します。問題を再現した後、「<strong>プレビュー更新</strong>」で内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。JSON ファイルはお使いの PC に保存されます。サポートに送る前に内容を確認してください。 <a href="../report/ja/index.html"><u>不具合の報告方法 ↗</u></a></p>
             <p><strong>support</strong> 欄には直近の失敗とメッシュ、マスク、マテリアルの状態が表示されます。下書きからの生成に失敗しても、保存済みの結果は有効な場合があります。「<strong>環境情報のみ</strong>」には衣装の情報が含まれません。48 KiB の上限で詳細が省略された場合は、該当するメッシュを選択してプレビューを更新してください。</p>
           </details>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/report/utility-ja.png?v=b13780826bf7" width="690" height="588" alt="診断画面では生地の反応を確認したり、レポートを表示したり、ログフォルダーを開いたりできます。">
+            <figcaption><span class="cross"></span>診断画面では生地の反応を確認したり、レポートを表示したり、ログフォルダーを開いたりできます。</figcaption>
+          </figure>
         </section>
         <section id="help">
-          <h2><span aria-hidden="true">11</span>困ったときは</h2>
+          <h2><span aria-hidden="true">12</span>困ったときは</h2>
           <details id="faq-1">
             <summary>設定が表示されない</summary>
             <p>シーン上の Garment Patch を選び、有効な Humanoid Animator を持つアバターの子になっているか確認します。プレビューを見るには、メッシュの行を選んでノーマルマップを生成してください。</p>
@@ -463,7 +556,7 @@
           </details>
           <details id="faq-4">
             <summary>診断レポートを保存したい</summary>
-            <p>ⓘ の横の歯車を押し、「<a class="lookup" href="#diagnostics"><strong>レポートを表示</strong></a>」を選びます。内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。レポートは PC に保存され、自動送信されません。 <a href="../compatibility/ja/#report"><u>不具合の報告方法 ↗</u></a></p>
+            <p>ⓘ の横の歯車を押し、「<a class="lookup" href="#diagnostics"><strong>レポートを表示</strong></a>」を選びます。内容を確認して「<strong>JSON をローカルに保存</strong>」を押します。レポートは PC に保存され、自動送信されません。 <a href="../report/ja/index.html"><u>不具合の報告方法 ↗</u></a></p>
           </details>
           <details id="faq-5">
             <summary>マテリアルを差し替えたらシワが消えた</summary>
@@ -473,6 +566,14 @@
             <summary>ビルド時に lilToon のシェーダーエラーが出る</summary>
             <p>Console に <code>CBUFFER_START</code> や <code>lil_common_input_opt.hlsl</code> と表示されたら、最初のエラーに記載されているシェーダー名とファイルのパスを確認してください。lilToon 2.4.1 と VRChat SDK 3.10.7 の組み合わせでは、Dynamic Folds を導入していない環境でも両方のメッセージを確認しています。</p>
             <p>シーンを複製し、複製したシーンで「<strong>Dynamic Folds - Garment Patch</strong>」を選び、「<strong>Dynamic Folds</strong>」コンポーネントを無効にします。元のマテリアルのまま <strong>Build &amp; Test</strong> を実行し、コンポーネントを有効にしたときと見比べてください。ビルドに失敗したり、衣装がピンク色になったりする場合は、アップロードを控えてください。お問い合わせの際は、Console の最初のエラー、シェーダー名、各パッケージのバージョンをお知らせください。</p>
+          </details>
+          <details id="faq-7" data-names="Generate to preview PhysBones|No PhysBone weights on cloth">
+            <summary>PhysBones のプレビューが有効にならない／シワが出ない</summary>
+            <p>設定後に「<strong>ノーマルマップを生成</strong>」（または「<strong>適用して生成</strong>」）を実行してください。生地のウェイトがない場合は「<strong>PhysBone に連動</strong>」を選び、同じ側の範囲が重ならないようにしてください。手動連動のビルドには Animator Services 対応の <strong>NDMF 1.8 以降</strong>が必要です。</p>
+          </details>
+          <details id="faq-8" data-names="Archive Legacy or missing assets">
+            <summary>アーカイブに「旧形式」や欠損と表示される</summary>
+            <p>「<strong>旧形式</strong>」はスナップショット導入前のフォルダーです。アセットが見つからない場合は再生成して新しいスナップショットを作成してください。</p>
           </details>
         </section>
       </article>

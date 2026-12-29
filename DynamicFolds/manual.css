@@ -388,6 +388,8 @@ dd + dt { margin-top: 1.4rem; }
 .example { margin-top: 1.8rem; }
 .example img, .example video { display: block; width: 100%; height: auto; background-color: #242424; }
 .example figcaption { margin-top: .66rem; }
+.example.ui-shot img { filter: none; border: 1px solid var(--line); border-radius: .65rem; box-shadow: 0 6px 24px #0000001a; }
+:root[data-theme=dark] .example.ui-shot img { box-shadow: 0 8px 28px #00000055; }
 #demo { margin: 0 0 1.75rem; }
 summary { display: flex; align-items: center; gap: 1em; justify-content: space-between; padding-block: 1.05rem; font-weight: 650; color: var(--ink); cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display:none; }

@@ -74,3 +74,62 @@
   .toolbar:has(.df-links) .find-open { margin-left: .6rem; }
   .df-links .compat-link { padding-inline: .8rem; }
 }
+
+/* Keep the support action next to Roadmap across the guide and product pages. */
+.df-links .report-link {
+  color: #fff;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px #777;
+  gap: .55rem;
+}
+.df-links .report-link svg { color: #ff459c; }
+.df-links .report-link:is(:hover, :focus-visible) {
+  background: #333;
+  box-shadow: inset 0 0 0 1px #ff459c;
+}
+.df-links .report-link[aria-current=page] { background: white; color: #101010; box-shadow: none; }
+.df-links .report-link[aria-current=page] svg { color: #d6006b; }
+.toolbar:has(.report-link) { flex-wrap: wrap; }
+.support .report-entry { margin-top: 2rem; }
+@media (min-width: 71.01rem) {
+  .toolbar:has(.report-link) .df-links { margin-inline: .95rem .5rem; }
+  .toolbar:has(.report-link) .languages a { padding-inline: .55rem; }
+  .toolbar:has(.report-link) .languages + .theme { margin-left: .5rem; }
+}
+@media (min-width: 71.01rem) and (max-width: 79rem) {
+  .toolbar:has(.report-link) .find-open { border: 0; padding: .6rem; }
+  .toolbar:has(.report-link) .find-open span { display: none; }
+  .toolbar:has(.report-link) .df-links .compat-link { padding-inline: .6rem; gap: .42rem; }
+  .toolbar:has(.report-link) .languages a { padding-inline: .43rem; }
+}
+@media (max-width: 71rem) {
+  .toolbar:has(.report-link) .signature { min-height: 3.65rem; }
+}
+@media (max-width: 44rem) {
+  .toolbar:has(.report-link) .df-links { margin-top: .15rem; }
+  .toolbar:has(.report-link) .languages { font-size: .85rem; }
+}
+@media (min-width: 71.01rem) {
+  .toolbar:lang(ru):has(.report-link) .languages a { padding-inline: .38rem; }
+}
+@media (min-width: 71.01rem) and (max-width: 84rem) {
+  .toolbar:lang(ru):has(.report-link) .find-open { padding: .6rem; border: 0; }
+  .toolbar:lang(ru):has(.report-link) .find-open span { display: none; }
+  .toolbar:lang(ru):has(.report-link) .df-links { margin-inline: .7rem .4rem; }
+  .toolbar:lang(ru):has(.report-link) .df-links .compat-link { padding-inline: .56rem; gap: .4rem; }
+}
+@media (min-width: 71.01rem) and (max-width: 77.5rem) {
+  .toolbar:lang(ru):has(.report-link) .df-links .compat-link { font-size: .86rem; }
+  .toolbar:lang(ru):has(.report-link) .df-links .compat-link span { display: none; }
+  .toolbar:lang(ru):has(.report-link) .signature { font-size: 1.23rem; }
+  .toolbar:lang(ru):has(.report-link) .languages { font-size: .86rem; }
+}
+@media (max-width: 35rem) {
+  .toolbar:has(.report-link) .df-links:has(a:nth-child(3)) { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .45rem; }
+  .df-links .report-link:nth-child(3) { grid-column: 1 / -1; }
+  .toolbar .df-links:has(.report-link) .compat-link { font-size: .86rem; padding: .62rem .4rem; gap: .4rem; }
+}
+@media (max-width: 23rem) {
+  .toolbar:has(.report-link) .languages a { padding-inline: .32rem; }
+  .toolbar .df-links:has(.report-link) .compat-link { font-size: .81rem; }
+}

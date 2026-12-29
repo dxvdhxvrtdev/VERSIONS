@@ -31,3 +31,6 @@ article a:hover, .actions a:hover u { text-decoration-color: var(--accent); }
 #roadmap .remark{color:var(--muted);font-size:.9em}
 #roadmap .tip p{margin-top:.5em}
 #roadmap .tip span{color:var(--accent)}
+#version h4 { font-size:1.1em; margin:1.4em 0 .45em; line-height:1.35; color:var(--ink); }
+#version h3:not(:first-of-type) { border-top:1px solid var(--line); padding-top:1.5rem; }
+#version li + li { margin-top:.5em; }

@@ -6,10 +6,12 @@
   <title>Dynamic Folds · Compatibility</title>
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../../guide.js?v=7e8358ff5b6c" defer></script>
+  <script src="../../guide.js?v=64ff1604b5de" defer></script>
 
-  <link rel="stylesheet" href="../../manual.css?v=095ba07099c0">
-  <link rel="stylesheet" href="../../compatibility/style.css?v=shaders03">
+  <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
+  <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
+  <link rel="stylesheet" href="../details.css?v=566a48d20b4b">
+  <script src="../details.js?v=102930e97226" defer></script>
 </head>
 <body id="top">
   <header class="mast">
@@ -19,7 +21,8 @@
         <span>dxvd hxvrt</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
       </a>
       <span class="guide-label">Compatibility</span>
-      <div class="df-links"><a class="compat-link roadmap-link" href="../../product/en/#roadmap">Roadmap <span aria-hidden="true">→</span></a></div>
+      <div class="df-links"><a class="compat-link roadmap-link" href="../../product/en/#roadmap">Roadmap <span aria-hidden="true">→</span></a>
+        <a class="compat-link report-link" href="../../report/en/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM3 6l9 7 9-7"/></svg>Report a problem</a></div>
       <nav class="languages" aria-label="Language">
         <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
         <a href="../ja/" lang="ja" hreflang="ja">日本語</a>
@@ -30,86 +33,161 @@
     </div>
   </header>
   <main class="wrap support">
-    <nav><a href="../../en/">User guide ↗</a><a href="../../product/en/">Product overview ↗</a></nav>
-    <p class="overline">Dynamic Folds 1.0.1 · Windows PC</p>
-    <h1>Compatibility</h1>
-    <p class="compat-scope">Dynamic Folds works with a wide range of avatar bases, clothing and accessories that meet the tool’s requirements. The tables below list the shader versions and avatar bases we’ve tested so far. Other combinations may also work.</p>
-    <p>Message us on BOOTH with the avatar base, outfit or accessory you tried and how it worked. Even if everything went smoothly, your feedback helps us expand the list.</p>
-    <h2 id="shaders">Tested shaders</h2>
-    <table class="shaders" aria-labelledby="shaders" aria-describedby="recognition">
-      <thead><tr><th scope="col">Shader</th><th scope="col">Tested versions</th><th scope="col">Variants</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">lilToon</th><td>2.4.1</td><td>Opaque, Cutout, Transparent (Normal, One Pass, Two Pass)<br>With and without Outline</td></tr>
-        <tr><th scope="row">lilToon Multi</th><td>2.4.1</td><td>Multi, Multi Cutout, Multi Outline, Multi Outline Transparent, Multi Refraction</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>Standard · unlocked base material</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
-        <tr><th scope="row">Poiyomi Pro</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
-        <tr><th scope="row">Poiyomi Toon (Locked)</th><td>9.1.20<sup>*</sup>, 9.2.80</td><td>Locked materials</td></tr>
-        <tr><th scope="row">Poiyomi Pro (Locked)</th><td>9.0.30, 9.1.11</td><td>Locked materials</td></tr>
-      </tbody>
-    </table>
-    <p class="compat-note" id="recognition">* For Locked Toon 9.1.20, we verified shader recognition only.</p>
-    <p>Dynamic Folds checks the internal structure of Poiyomi shaders. Other versions with a compatible structure may also work.</p>
-    <p><a href="../../en/#color-swaps">Switching clothing colors · NDMF 1.8+</a></p>
-    <h2 id="modes">Poiyomi material modes</h2>
-    <p>You can leave compatible materials locked. Dynamic Folds preserves the lock when generating folds.</p>
-    <p>For Toon and Pro 11.0.59, we tested locking the result with Thry after generation. For materials already locked before generation, see the Locked rows in the table. Poiyomi Fur, Tessellated, Two Pass and Grab Pass are unsupported.</p>
-    <table class="modes" aria-labelledby="modes" aria-describedby="animate-note">
-      <thead><tr><th scope="col">Normal mode</th><th scope="col">Unlocked</th><th scope="col">Locked</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Original + Generated Folds</th><td>Yes</td><td>Yes</td></tr>
-        <tr><th scope="row">Generated Folds Only</th><td>Yes</td><td>Yes</td></tr>
-        <tr><th scope="row">Animate Existing Folds</th><td>Yes<sup>*</sup></td><td>No</td></tr>
-      </tbody>
-    </table>
-    <p class="compat-note" id="animate-note">* Animate Existing Folds requires a compatible shader variant.</p>
-    <h2 id="avatars">Tested avatar bases</h2>
-    <p>MANUKA · Moe · Airi · Uruki · SiuSiu</p>
-    <h2 id="environment">Tested environment</h2>
-    <table class="environment" aria-labelledby="environment">
-      <tbody>
-        <tr><th scope="row">Unity</th><td>2022.3.22f1</td></tr>
-        <tr><th scope="row">VRChat SDK</th><td>3.10.7</td></tr>
-        <tr><th scope="row">ThryEditor</th><td>2.74.4</td></tr>
-        <tr><th scope="row">Render pipeline</th><td>Built-in</td></tr>
-        <tr><th scope="row">Platform</th><td>Windows PC</td></tr>
-      </tbody>
-    </table>
-    <h2 id="report">How to report a problem</h2>
-    <p>Contact the dxvd hxvrt shop on BOOTH. Include the steps, the expected and actual results, and the Dynamic Folds and shader versions. Attach the reviewed JSON report and a screenshot if useful.</p>
-    <p>The <strong>support</strong> summary identifies the last failed attempt and shows mesh, mask and material states. A failed draft can leave the saved result working. <strong>Environment only</strong> omits garment data. If details were omitted to stay within 48 KiB, select the affected mesh and refresh the preview.</p>
-    <ol>
-      <li><div><h3>Open the report</h3><p>In Unity’s Hierarchy, select Dynamic Folds – Garment Patch. In the Inspector, click the gear next to ⓘ and choose Preview Report.</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="Preview Report">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Inspector</text>
-          <text x="16" y="61">Garment Patch</text>
-          <text x="225" y="62" font-size="21">ⓘ</text><rect x="258" y="38" width="36" height="32" rx="5" fill="#ff459c"/><text x="276" y="62" text-anchor="middle" fill="#111" font-size="23">⚙</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">Preview Report</text>
-        </svg></li>
-      <li><div><h3>Refresh the preview</h3><p>Reproduce the issue. Choose the affected Garment Patch from the list, or Environment only for a general issue. Click Refresh preview.</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="Refresh preview">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Dynamic Folds</text>
-          <text x="16" y="61">Garment Patch    ▾</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">Refresh preview</text>
-        </svg></li>
-      <li><div><h3>Save the logs</h3><p>Review the report and click Save JSON locally. Choose a folder such as your Desktop, keep the .json extension and click Save.</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="Save JSON locally">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Dynamic Folds</text>
-          <text x="16" y="61">{   …   }</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">Save JSON locally</text>
-        </svg></li>
-      <li><div><h3>Send your message</h3><p>Sign in to BOOTH and open the shop’s message form. Attach the saved file to your report. If BOOTH won’t accept JSON, include a read-only link to the file. Nothing is sent automatically.</p></div></li>
-    </ol>
-    <a class="compat-link" href="https://dxvd-hxvrt.booth.pm/">Open shop on BOOTH ↗</a>
+    <div class="opening">
+      <div>
+        <p class="overline">Dynamic Folds 1.1.0 · Windows PC</p>
+        <h1>Compatibility</h1>
+        <p class="intro"><strong>Dynamic Folds has no avatar base restrictions.</strong> It also works with e-girl bases from Gumroad and Jinxxy. Folds at joints work without PhysBones.</p>
+        <nav class="guides" aria-label="Site links"><a href="../../en/">User guide ↗</a><a href="../../product/en/">Product overview ↗</a></nav>
+      </div>
+      <figure class="comparison">
+        <div class="stage">
+          <div class="take"><img width="1600" height="900" src="../../assets/off.webp?v=9e397c791962" alt="Stocking on a bent knee without folds"><img width="1600" height="900" class="with" src="../../assets/on.webp?v=8670480ea220" alt="The same knee with folds"></div>
+          <span class="tag off">Without folds</span><span class="tag on">With folds</span>
+          <span class="divider" aria-hidden="true"><span><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></span>
+          <input type="range" min="0" max="100" value="34" aria-label="Compare the same knee with and without folds">
+        </div>
+        <figcaption>Stockings in the preview · <a class="textlink" href="#stockings">487+Style Stockings by AdamEve桜 ↓</a></figcaption>
+      </figure>
+    </div>
+    <nav class="jumps" aria-label="On this page">
+      <a href="#avatars" aria-current="location">Avatar bases</a>
+      <a href="#shaders">Shaders</a>
+      <a href="#modes"><span>Normal map modes</span><span>Normals</span></a>
+      <a href="#physbones">PhysBones</a>
+      <a href="#environment">Requirements</a>
+      <a href="#report">Support</a>
+    </nav>
+    <div class="block" id="avatars">
+      <h2><span aria-hidden="true">01</span>Tested avatar bases</h2>
+      <p class="desc">We ran in-depth Unity tests on these <strong>11 bases</strong>. Folds should also work on other avatars that meet the <a class="textlink" href="#environment">avatar, clothing and shader requirements</a>.</p>
+      <div class="bases">
+        <div>
+          <h3>Folds on clothing <small>7 bases</small></h3>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h6v10l-4 6a2.1 2.1 0 0 1-3.5-2.2l2-4.3L4 3ZM4.3 6H10M14 3h6v10l-4 6a2.1 2.1 0 0 1-3.5-2.2l2-4.3L14 3ZM14.3 6H20"/></svg><strong>MANUKA</strong><span>Stockings, shirt, shorts</span></summary><p>We compared the new patterns on stockings with the knee bent and straight. We tested automatic PhysBone binding on a shirt and shorts, and checked animated material swaps.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.8 3.2 4.7 5 1.8 10.1 6 12.4 7 11v9h10v-9l1 1.4 4.2-2.3L19.3 5l-4.1-1.8a3.3 3.3 0 0 1-6.4 0Z"/></svg><strong>Moe</strong><span>Shirt, skirt, knee socks, outerwear</span></summary><p>We tested bindings to body PhysBones on a shirt and cloth compression on a skirt. We compared folds on knee socks and outerwear in motion and at rest.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h2a2 2 0 1 0 4 0h2l1 4-2 3.5 4.8 9.2Q12 22 4.2 19.7L9 10.5 7 7 8 3ZM9 10.5h6"/></svg><strong>Airi</strong><span>Dress, short sleeve, underwear</span></summary><p>We tested cloth compression on a dress with both the lilToon and Poiyomi versions of the avatar. On the lilToon version, we also checked a short sleeve, torso bends and bindings on underwear.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.6 3H6.5l-.1 3.5Q6 9 4.5 9.6l2 5L6 20q6 1.4 12 0l-.5-5 2-5Q18 9 17.6 6.5L17.5 3h-2.1c.1 7-6.9 7-6.8 0Z"/></svg><strong>Uruki</strong><span>Top and tights</span></summary><p>We checked folds at both shoulders on C_top in the preview and after generation. We also tested how C_top and C_tights responded when the torso bent.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>SiuSiu</strong><span>Cardigan and jacket</span></summary><p>We checked the shoulders and sleeves on a cardigan and tested torso bends on both the cardigan and a jacket. On SiuSiu_Kisekae, we checked how the leg meshes were trimmed and merged when preparing a test copy.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12l2 17-5.7.7L12 10l-2.3 10.7L4 20 6 3Zm0 3h12M12 6v2"/></svg><strong>Sio</strong><span>Top, pants, jacket</span></summary><p>We tested paired bindings on a top and pants and cloth compression on a jacket. We also checked a narrow edge in the UV layout and regenerated the folds.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>Kirsch</strong><span>Sleeves and coat</span></summary><p>We checked both elbows in the preview and after generation. We also tested cloth compression on a coat.</p></details>
+        </div>
+        <div>
+          <h3>PhysBones Auto Setup and generation <small>4 bases</small></h3>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.8 3.2 4.7 5 1.8 10.1 6 12.4 7 11v9h10v-9l1 1.4 4.2-2.3L19.3 5l-4.1-1.8a3.3 3.3 0 0 1-6.4 0Z"/></svg><strong>Chocolat</strong><span>Shirt</span></summary><p>Two bindings on a shirt.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h2a2 2 0 1 0 4 0h2l1 4-2 3.5 4.8 9.2Q12 22 4.2 19.7L9 10.5 7 7 8 3ZM9 10.5h6"/></svg><strong>MAYO</strong><span>Dress and shorts</span></summary><p>Cloth compression on a dress and two bindings on shorts.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4h10l.5 3L22 19Q12 21 2 19L6.5 7 7 4Zm-.5 3h11M10 7 8 19.4M14 7l2 12.4"/></svg><strong>Shinano</strong><span>Skirt</span></summary><p>Cloth compression on a skirt.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>Galnera</strong><span>Outfit and coat</span></summary><p>Four bindings on the main outfit and cloth compression on a coat.</p></details>
+          <div class="missing">
+          <h4>Don’t see your base?</h4>
+          <p>Bend an elbow or knee in Unity. If the fabric compresses at the bend, compare the same pose with folds on and off.</p>
+          <a class="textlink" href="#environment">Clothing requirements ↓</a>
+          </div>
+        </div>
+      </div>
+      <p class="smallprint">Across both groups, we tested Auto Setup and generation on 9 bases using 17 garment and prefab combinations. Before uploading your avatar, run <strong>Build &amp; Test</strong> in the VRChat SDK.</p>
+      <div id="stockings" role="region" aria-labelledby="stockings-title">
+        <div>
+          <p class="overline">Stockings in the preview</p>
+          <h3 id="stockings-title">487+Style Stockings</h3>
+          <a class="textlink" href="https://booth.pm/en/items/6407457">AdamEve桜 on BOOTH ↗</a>
+          <p class="credit">Stockings sold separately.</p>
+        </div>
+        <div class="proof">
+          <p>Dynamic Folds supports the stockings’ lilToon_FresnelAlphaEx shader directly. To keep the fabric texture, choose <b>Original + Generated Folds (Keep)</b>. To use the new folds without the original normal map, choose Generated Folds Only (FoldsOnly).</p>
+          <p>In 1.1.0, we tested <strong>17 prefabs</strong> with their original materials. In both modes, <strong>all 34 material slots</strong> passed the checks without a manual shader swap.</p>
+          <p>Both modes work with <b>transparent lilToon_FresnelAlphaEx</b>. Animate Existing Folds (DynamicExisting) requires the Opaque variant, with or without an outline, and a suitable normal map.</p>
+        </div>
+        <details>
+          <summary>Which builds did you test? What should I check on MANUKA?</summary>
+          <p>In 1.0.1, we also tested Keep generation and builds with Modular Avatar and NDMF on MANUKA, Airi and Chocolat. Dynamic Folds generated folds for both material slots on each base.</p>
+          <p>If the stockings are barely visible on MANUKA after building, check the outfit menu and the value of the blend shape <b>Shrink_stocking (default)</b>. In our test, a value of 100 hid the fabric even without Dynamic Folds.</p>
+        </details>
+      </div>
+    </div>
+    <div class="block" id="shaders">
+      <h2><span aria-hidden="true">02</span>Tested shaders</h2>
+      <p class="desc">Check the garment’s material settings for the shader name and version. Some variants support only certain normal map modes.</p>
+      <div class="shader-pick" role="group" aria-label="Shader family">
+        <button type="button" aria-pressed="true" data-family="lil" aria-controls="liltoon">lilToon</button>
+        <button type="button" aria-pressed="false" data-family="poi" aria-controls="poiyomi">Poiyomi Toon and Pro</button>
+      </div>
+      <div id="liltoon" data-panel="lil">
+      <h3 class="sr">lilToon 2.4.1</h3>
+      <table class="shaders" aria-label="Tested lilToon variants">
+        <thead><tr><th scope="col">Shader</th><th scope="col">Version</th><th scope="col">Variants and modes</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">lilToon Standard</th><td>2.4.1</td><td>Opaque, Cutout and Transparent (Normal, One Pass and Two Pass), with and without outlines.</td></tr>
+          <tr><th scope="row">Tessellation</th><td>2.4.1</td><td>Opaque, Cutout and the same three Transparent variants, with and without outlines.</td></tr>
+          <tr><th scope="row">Lite</th><td>2.4.1</td><td>Opaque, Cutout and all three Transparent variants, with and without outlines. Also Overlay and Overlay One Pass. Supports <b>Keep</b> and <b>FoldsOnly</b>.</td></tr>
+          <tr><th scope="row">Multi</th><td>2.4.1</td><td>We tested generation and compilation with Multi Fur and Multi Gem. In 1.0.1, we tested Multi, Multi Cutout, Multi Outline, Multi Outline Transparent and Multi Refraction.</td></tr>
+          <tr><th scope="row">Other variants</th><td>2.4.1</td><td>Fur, Fur Cutout, Fur Two Pass, Gem, Refraction Blur, Overlay and Overlay One Pass.</td></tr>
+        </tbody>
+      </table>
+      <div class="aside-text"><p>We checked that the Opaque variant of <b>lilToon_FresnelAlphaEx</b> compiles with Keep and DynamicExisting. For transparent materials, use Keep or FoldsOnly. <a class="textlink" href="#stockings">See 487+Style Stockings ↑</a></p></div>
+      <details><summary>Which channels can I use for ID Mask?</summary><p>Use UV0–UV3 for ID Mask. UV4 is available only in DynamicExisting. UV5–UV7 are already in use. VertexID works as long as seam repair doesn’t need to add vertices.</p></details>
+      </div>
+      <div id="poiyomi" data-panel="poi">
+        <h3 class="sr">Poiyomi Toon and Pro</h3>
+        <p class="aside-text">For <b>56 variants</b>, we checked whether Dynamic Folds accepted the material in each of the three normal map modes. We compared sleeve renders on Toon 9.3.67, 10.0.32, 11.0.59 and Pro 11.0.59. Compatibility with other builds depends on the shader structure.</p>
+        <table class="shaders" aria-label="Tested Poiyomi variants">
+          <thead><tr><th scope="col">Shader</th><th scope="col">Versions</th><th scope="col">Tested variants</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Early Outline, World, Two Pass, Grab Pass, Lil Fur and Lil Fur Two Pass.</td></tr>
+            <tr><th scope="row">Poiyomi Pro</th><td>9.3.67</td><td>Standard, Early Outline, World, Two Pass, Grab Pass, Lil Fur and Lil Fur Two Pass.</td></tr>
+            <tr><th scope="row">Poiyomi Pro</th><td>10.0.32, 11.0.59</td><td>Standard, Early Outline, World, Two Pass, Self Grab, Lil Fur, Lil Fur Two Pass, Fur, World Fur, Tessellated, ShatterWave and Geom.<br>In <b>10.0.32</b> we also tested Wireframe and Triplanar Projection. In <b>11.0.59</b> we tested Triple Outline and Projection.</td></tr>
+            <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>We tested an unlocked Standard base material in 1.0.1.</td></tr>
+          </tbody>
+        </table>
+        <div class="alert"><p><b>Grab Pass in Pro 10.0.32 and 11.0.59 is incompatible with Dynamic Folds.</b> Raymarching uses UV6–UV8. If you can switch shaders, try Pro Self Grab, Toon Grab Pass or Standard.</p></div>
+        <details><summary>Which other Pro variants have limitations?</summary><p>Pro 9.3.67 does not support Fur, World Fur, Tessellated, Tessellated Geom, ShatterWave, Wireframe or Geom with Dynamic Folds. We tested Lil Fur and Lil Fur Two Pass separately and listed them above.</p><p>Particle, Two Pass Particle, Geometric Dissolve and Tessellated Geometric Dissolve are incompatible in the Pro versions we tested. For Pro Tessellated Geom 10.0.32 and 11.0.59, we’ve only reviewed the code structure. We haven’t verified generation or rendering yet.</p></details>
+        <details><summary>What if Thry has already locked my material?</summary><p>Compatible Poiyomi materials can stay locked for Keep and FoldsOnly. For DynamicExisting, use an unlocked copy.</p><p>In 1.1.0, we tested Keep with locked Toon 9.1.20 and Pro 9.1.11 materials. In the previous version, we tested both generation modes with locked Toon 9.2.80 and Pro 9.0.30 and 9.1.11.</p><p>Generation is unavailable on locked Pro Fur, Pro Particle and Pro Geom materials. We tested locking after generation separately. On Pro 11.0.59, we verified that PhysBone bindings still worked after locking with Thry.</p></details>
+      </div>
+    </div>
+    <div class="block" id="modes">
+      <h2><span aria-hidden="true">03</span>Normal map modes</h2>
+      <p class="desc">Dynamic Folds uses normal maps to change how light hits the fabric while preserving the garment’s silhouette. Your avatar settings control cloth movement and collisions.</p>
+      <div class="features">
+        <div><h3>Original + Generated Folds</h3><b>Keep</b><p>Adds new folds while keeping seams and fabric texture. Try this mode first.</p></div>
+        <div><h3>Generated Folds Only</h3><b>FoldsOnly</b><p>Shows the generated folds without the original normal map.</p></div>
+        <div><h3>Animate Existing Folds</h3><b>DynamicExisting</b><p>Animates details in the original normal map. Requires an enabled map with suitable details and a compatible shader. For Poiyomi, unlock a copy of the material.</p></div>
+      </div>
+      <div class="alert"><p>For PhysBone response and mask painting, choose <b>Keep</b> or <b>FoldsOnly</b>. These two modes are also available for lilToon Lite and compatible locked Poiyomi materials.</p></div>
+    </div>
+    <div class="block" id="physbones">
+      <h2><span aria-hidden="true">04</span>When you need PhysBones and NDMF</h2>
+      <p class="desc">PhysBone response is off by default. If your avatar already has PhysBones, you can use their motion in two ways.</p>
+      <div class="features">
+        <div><h3>Cloth compression</h3><b>No NDMF required</b><p>Use this for skirts, dresses and coats already weighted to PhysBone chains. Folds appear where the fabric compresses.</p></div>
+        <div><h3>Link to a PhysBone</h3><b>NDMF 1.8+ with Animator Services</b><p>On fitted clothing, folds respond to the angle of a PhysBone. You can set up to four bindings per mesh.</p></div>
+      </div>
+      <p class="aside-text">Keeping folds during animated material swaps also requires NDMF 1.8 or later with Animator Services. Install Modular Avatar if your avatar or outfit requires it.</p>
+      <a class="textlink" href="../../en/#color-swaps">Changing clothing colors ↗</a>
+    </div>
+    <div class="block" id="environment">
+      <h2><span aria-hidden="true">05</span>Requirements and test setup</h2>
+      <div class="features">
+        <div><h3>Avatar and clothing</h3><p>Use an avatar with a Humanoid Animator and clothing with a SkinnedMeshRenderer. Check that the mesh has bone weights, normals and UV0, and that Unity can read it. Install the shader used by the garment. Folds may be barely visible where the fabric follows a single bone.</p></div>
+        <div><h3>Platform</h3><p>Dynamic Folds supports VRChat on Windows PC with Unity’s Built-in Render Pipeline. On Quest, you can run PC VRChat via Link or Air Link. Standalone Quest and Android are unsupported.</p></div>
+      </div>
+      <h3 class="subhead">Versions tested with 1.1.0</h3>
+      <p class="aside-text">Unity 2022.3.22f1 · Built-in Render Pipeline · Direct3D 11 · Windows PC<br>VRChat SDK Base and Avatars 3.10.7</p>
+      <table class="systems" aria-label="Dependency versions">
+        <thead><tr><th scope="col">Package</th><th scope="col">Test project</th><th scope="col">Development project</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">NDMF</th><td>1.15.3</td><td>1.15.4</td></tr>
+          <tr><th scope="row">Modular Avatar</th><td>1.20.0-rc.0</td><td>1.20.2</td></tr>
+          <tr><th scope="row">ThryEditor</th><td>2.74.4</td><td>3.0.0</td></tr>
+          <tr><th scope="row">Light Volumes</th><td>3.0.1</td><td>3.0.1</td></tr>
+        </tbody>
+      </table>
+      <p class="smallprint">These are the versions we tested. Install the dependencies specified by the creator of your outfit.</p>
+    </div>
+    <div class="block" id="report">
+      <h2><span aria-hidden="true">06</span>Support</h2>
+      <p class="desc">Message me on BOOTH. Include screenshots and logs if they help explain the problem.</p>
+      <a class="compat-link" href="../../report/en/index.html">Report a problem →</a>
+    </div>
   </main>
   <footer>
     <div class="wrap colophon">

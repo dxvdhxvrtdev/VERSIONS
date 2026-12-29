@@ -8,13 +8,13 @@
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../../wordmark.js?v=764998777416" defer></script>
-  <script src="../../guide.js?v=7e8358ff5b6c" defer></script>
+  <script src="../../guide.js?v=64ff1604b5de" defer></script>
   <script src="../../compare.js?v=64424fb0ae72" defer></script>
 
-  <link rel="stylesheet" href="../../manual.css?v=thanks1">
-  <link rel="stylesheet" href="../product.css?v=launch2">
-  <link rel="stylesheet" href="../../compatibility/style.css?v=roadlinks1">
-  <script defer src="../pricing.js"></script>
+  <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
+  <link rel="stylesheet" href="../product.css?v=6b39f7a4a8db">
+  <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
+  <script defer src="../pricing.js?v=fdc28bf9ca3a"></script>
 </head>
 <body id="top">
   <header class="mast">
@@ -27,6 +27,7 @@
       <div class="df-links">
         <a class="compat-link" href="../../compatibility/ru/">Совместимость <span aria-hidden="true">→</span></a>
         <a class="compat-link roadmap-link" href="#roadmap">Планы развития <span aria-hidden="true">→</span></a>
+        <a class="compat-link report-link" href="../../report/ru/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM3 6l9 7 9-7"/></svg>Сообщить о проблеме</a>
       </div>
       <nav class="languages" aria-label="Язык">
         <a href="../en/" lang="en" hreflang="en">English</a>
@@ -40,7 +41,7 @@
   <main>
     <div class="hero wrap">
       <div class="lead">
-        <p class="overline"><span>О продукте</span> / <span>VRChat</span> / <span><a href="#version"><u>v1.0.1</u></a></span></p>
+        <p class="overline"><span>О продукте</span> / <span>VRChat</span> / <span><a href="#version"><u>v1.1.0</u></a></span></p>
         <h1><img class="wordmark" src="../../assets/wordmark.png?v=88b0ed17926f" width="933" height="160" alt="Dynamic Folds"></h1>
         <p class="intro">Когда аватар сгибает ногу, под коленом собираются складки. Стоит выпрямить ногу, и ткань разглаживается. Dynamic Folds — инструмент для Unity, который создаёт этот эффект на одежде в VRChat в реальном времени. Карты нормалей меняют освещение ткани, сохраняя силуэт.</p>
         <p class="platform">Windows PC · lilToon / Poiyomi Toon / Poiyomi Pro</p>
@@ -101,7 +102,7 @@
       <article>
         <section id="start">
           <h2><span aria-hidden="true">01</span>Как движутся складки</h2>
-          <p>Можно сохранить плетение и швы исходной карты нормалей, оставить только новые складки или оживить уже нарисованные. На совместимых заблокированных материалах Poiyomi можно добавить новые складки. Анимация исходных складок недоступна. Для новых складок выберите один из четырёх типов ткани и один из шести рисунков. Настройте глубину, ширину и плотность складок.</p><figure class="tester" id="strength-preview" hidden>
+          <p>Можно сохранить плетение и швы исходной карты нормалей, оставить только новые складки или оживить уже нарисованные. На совместимых заблокированных материалах Poiyomi можно добавить новые складки. Анимация исходных складок недоступна. Для новых складок выберите один из четырёх типов ткани и один из десяти рисунков. Настройте глубину, ширину и плотность складок.</p><figure class="tester" id="strength-preview" hidden>
             <figcaption>Сравните силу складок</figcaption>
             <div class="workbench">
               <div class="sample" role="img" aria-label="Колено" data-src="../../assets/strength.webp?v=fc391fe7498a"></div>
@@ -121,17 +122,19 @@
         </section>
         <section id="package">
           <h2><span aria-hidden="true">02</span>Что в архиве</h2>
-          <ul><li>Пакет Unity с префабом Garment Patch и инструментами редактора<br><code>dxvd_hxvrt_dynamic_folds.unitypackage</code></li><li>Инструкции на русском, английском, японском и корейском<br><code>README_EN.md · README_JA.md · README_KO.md · README_RU.md</code></li></ul><p>Аватары, одежда, шейдеры и VRChat SDK в комплект не входят.</p>
+          <ul><li>Пакет Unity с префабом Garment Patch и инструментами редактора. В конце имени файла <code>.unitypackage</code> указан уникальный ID.</li><li><code>signature.ed25519</code></li></ul>
+          <p><a href="../../ru/#start"><u>Открыть инструкцию на русском ↗</u></a></p>
+          <p>Аватары, одежда, шейдеры и VRChat SDK в комплект не входят.</p>
         </section>
         <section id="dependencies">
           <h2><span aria-hidden="true">03</span>Перед покупкой</h2>
-          <p>Для VRChat на ПК с Windows и встроенным рендерером Unity (Built-in). Нужны аватар Humanoid и одежда со SkinnedMeshRenderer. Android и автономный режим Quest не поддерживаются. Это ограничение не распространяется на Quest в режиме PCVR через Link или Air Link.</p><p>Складки зависят от деформации меша. На участках, привязанных к одной кости, они могут не появиться. Эффект меняет освещение поверхности. Симуляции ткани и столкновений нет. Режимы lilToon Fur и Gem не поддерживаются.</p><p>Проверено в Unity 2022.3.22f1 с VRChat SDK Base и Avatars 3.10.7.</p><p>В Unity проверены <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 и <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67 и 10.0.32 с ThryEditor 2.74.4. Устанавливайте lilToon и Poiyomi вместе, только если одежда использует оба шейдера.</p><p>В Unity также проверены Poiyomi Toon 11.0.59 и Poiyomi Pro 9.3.67, 10.0.32 и 11.0.59 в вариантах Standard и Outline Early. Начните с разблокированного материала. Если вы сменили шейдер, повторите генерацию.</p><p>Оба режима генерации проверены на Locked Toon 9.2.80 и Locked Pro 9.0.30 и 9.1.11. Для Locked Toon 9.1.20 проверено только распознавание шейдера. <a href="../../compatibility/ru/"><u>Проверенные шейдеры и режимы</u></a></p><p>Modular Avatar 1.20.1 с NDMF 1.15.4 проверен отдельно. Без них Dynamic Folds работает через SDK. Если они нужны аватару или одежде, установите их через менеджер пакетов до импорта. Сторонние ассеты в комплект не входят.</p><p><a href="../../ru/#requirements"><u>Совместимость мешей и шейдеров</u></a></p>
+          <p>Для VRChat на ПК с Windows и встроенным рендерером Unity (Built-in). Нужны аватар Humanoid и одежда со SkinnedMeshRenderer. Android и автономный режим Quest не поддерживаются. Это ограничение не распространяется на Quest в режиме PCVR через Link или Air Link.</p><p>Складки зависят от деформации меша. На участках, привязанных к одной кости, они могут не появиться. Эффект меняет освещение поверхности. Симуляции ткани и столкновений нет. Для lilToon Fur, Gem, Multi Fur и Multi Gem см. <a href="../../compatibility/ru/#liltoon"><u>таблицу шейдеров</u></a>.</p><p>Проверено в Unity 2022.3.22f1 с VRChat SDK Base и Avatars 3.10.7.</p><p>В Unity проверены <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 и <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67 и 10.0.32 с ThryEditor 2.74.4. Устанавливайте lilToon и Poiyomi вместе, только если одежда использует оба шейдера.</p><p>В Unity также проверены Poiyomi Toon 11.0.59 и Poiyomi Pro 9.3.67, 10.0.32 и 11.0.59 в вариантах Standard и Outline Early. Начните с разблокированного материала. Если вы сменили шейдер, повторите генерацию.</p><p>Оба режима генерации проверены на Locked Toon 9.2.80 и Locked Pro 9.0.30 и 9.1.11. В 1.1.0 режим Keep также проверен на Locked Toon 9.1.20 и Locked Pro 9.1.11. <a href="../../compatibility/ru/"><u>Проверенные шейдеры и режимы</u></a></p><p>Обычные складки и «Сжатие ткани» работают без NDMF. Для привязок к PhysBone и анимированных замен материалов при сборке нужен NDMF 1.8 или новее с Animator Services. Установите Modular Avatar, если он требуется аватару или одежде. Сторонние ассеты в комплект не входят.</p><p><a href="../../ru/#requirements"><u>Совместимость мешей и шейдеров</u></a></p>
         </section>
         <section id="setup">
           <h2><span aria-hidden="true">04</span>Установка</h2>
-          <p><strong>Dynamic Folds 1.0.1</strong> рассчитан на VRChat для Windows и встроенный рендерер Unity (Built-in). Перед установкой сделайте резервную копию проекта.</p><ol>
+          <p><strong>Dynamic Folds 1.1.0</strong> рассчитан на VRChat для Windows и встроенный рендерер Unity (Built-in). Перед установкой сделайте резервную копию проекта.</p><ol>
             <li>В <a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> откройте проект Avatars на <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a>. Установите шейдер, указанный автором одежды. Если материал уже использует совместимый заблокированный Poiyomi Toon или Pro, оставьте его заблокированным. Если аватару или одежде нужен <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a>, добавьте его заранее. Версии для проверки указаны в <a href="../../ru/#dependencies" class="lookup">списке зависимостей</a>.</li>
-            <li>Дождитесь первичной настройки проекта в VRChat SDK. В Unity выберите <strong>Assets → Import Package → Custom Package…</strong>, откройте <code>dxvd_hxvrt_dynamic_folds.unitypackage</code>, отметьте все компоненты и дождитесь завершения импорта и компиляции.</li>
+            <li>Дождитесь первичной настройки проекта в VRChat SDK. В Unity выберите <strong>Assets → Import Package → Custom Package…</strong>, откройте файл <code>.unitypackage</code> из распакованного архива и импортируйте все компоненты. В конце имени пакета указан уникальный ID. Оставьте <code>signature.ed25519</code> за пределами проекта Unity. Дождитесь завершения компиляции.</li>
             <li>В обычной сцене выйдите из Play Mode и Prefab Mode. В окне <strong>Project</strong> найдите префаб по этому пути. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="Скопировать путь к префабу" title="Скопировать путь к префабу" data-done="Скопировано" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> Перетащите его в <strong>Hierarchy</strong> прямо под корневой объект аватара с Humanoid Animator. Выберите добавленный объект.</li>
             <li>Из <strong>Hierarchy</strong> перетащите в список мешей объект одежды с компонентом <code>SkinnedMeshRenderer</code>, например чулки. Можно нажать «<strong>Выбрать</strong>» и щёлкнуть по чулкам в <strong>Scene</strong>. Клавиша <code>Esc</code> отменяет выбор.</li>
             <li>Нажмите на строку чулок и раскройте «<strong>Расширенные настройки складок</strong>». В разделе «<a class="lookup" href="../../ru/#switch-mode"><strong>Режим карт нормалей</strong></a>» выберите «<strong>Исходные нормали + складки</strong>». Если у меша несколько материалов, в разделе «<a class="lookup" href="../../ru/#slots"><strong>Материалы</strong></a>» оставьте отмеченными нужные слоты.</li>
@@ -151,15 +154,14 @@
           <h3>Ближайшие обновления</h3>
           <ul>
             <li>Соберём ваши отзывы и оперативно исправим ошибки.</li>
-            <li>Расширим список поддерживаемых баз аватаров и шейдеров.</li>
-            <li>Добавим поддержку аватаров с Gumroad и Jinxxy.</li>
+            <li>Продолжим тестировать новые шейдеры, одежду и базы аватаров.</li>
           </ul>
           <h3>Новые возможности</h3>
           <ul>
             <li>Собственные паттерны складок и больше инструментов для их редактирования.</li>
             <li>Запекание складок в текстуры для коммерческого использования в своих проектах.</li>
           </ul>
-          <p class="remark">Запекание складок в текстуры запланировано для будущей версии. Для версии 1.0.1 действуют <a href="#terms"><u>условия использования</u></a>.</p>
+          <p class="remark">Запекание складок в текстуры запланировано для будущей версии. Для версии 1.1.0 действуют <a href="#terms"><u>условия использования</u></a>.</p>
           <p class="remark">Планы могут меняться с учётом ваших отзывов.</p>
           <div class="tip"><div><strong>Поддержка в праздники</strong>
           <p>С 27 декабря 2026 года по 3 января 2027 года включительно мы будем отвечать медленнее обычного.</p>
@@ -167,6 +169,38 @@
         </section>
         <section id="version">
           <h2><span aria-hidden="true">07</span>История версий</h2>
+          <h3>Что нового в 1.1.0</h3>
+          <p>Поверните аватар в Unity и посмотрите на подол юбки. Теперь, когда PhysBones раскачивают ткань, складки появляются там, где она сжимается. Для облегающей вещи можно выбрать участок и связать его с движением кости на теле.</p>
+          <h4>PhysBones для каждой вещи</h4>
+          <p>Выберите одежду и нажмите «Автонастройка» в разделе PhysBones. Dynamic Folds проверит веса костей на одежде и теле, подберёт режим и запустит генерацию, если найдёт подходящую привязку или участок сжатия. Если для участка подходят несколько костей, можно выбрать источник и сторону вручную.</p>
+          <p>Для свободной одежды с весами PhysBones попробуйте «Сжатие ткани». Для облегающей — «Привязка к PhysBone». На одном меше можно настроить до четырёх привязок и для каждой задать сторону, высоту, ширину и силу отклика. Для сборки аватара с привязками понадобится NDMF 1.8 или новее с Animator Services.</p>
+          <p>PhysBones по умолчанию выключены. Чтобы включить их, выберите «Исходные нормали + складки» или «Только новые складки».</p>
+          <h4>Четыре новых рисунка</h4>
+          <p>Теперь на выбор 10 рисунков вместо 6. Каждый из них можно использовать в любой из 17 основных зон. Например, задайте один рисунок для всей кофты и другой для локтей. Как и в 1.0.1, доступны четыре типа ткани.</p>
+          <ul>
+            <li>«Драпировка» (Draped) — широкие асимметричные заломы сужаются к краям.</li>
+            <li>«Складки разного размера» (Layered folds) — вдоль крупных заломов появляются короткие мелкие складки.</li>
+            <li>«Мягкий веер» (Soft fan) — на локте залом расходится на две ветви разной длины. Передняя часть колена остаётся гладкой.</li>
+            <li>«Свободная сборка» (Loose gathers) — между крупными заломами собираются короткие складки с разным шагом. Попробуйте на мягких рукавах и гольфах.</li>
+          </ul>
+          <h4>Предпросмотр и маска</h4>
+          <p>При движении ползунка сразу виден промежуточный рельеф. Когда вы отпускаете ползунок, Dynamic Folds уточняет карту для последнего значения. Мы также доработали форму складок на коротких рукавах, плечах и талии.</p>
+          <p>Нажмите <a href="../../ru/#physbones"><u>«Проверить в превью»</u></a>, выберите канал PhysBones и задайте пробный угол. Чтобы посмотреть, как ткань ведёт себя при движении аватара, запустите «Тест в Play Mode», включите PhysBones и выберите «Перемещение».</p>
+          <p>В редакторе маски теперь видно, какой участок относится к каждому каналу. «Очистить в PhysBones» снимает защиту в пределах выбранных областей. Привязки сохраняются. Обычные складки и PhysBones используют одну маску.</p>
+          <h4>Архивы вариантов</h4>
+          <p>Откройте <a href="../../ru/#archives"><u>«Результаты»</u></a>, сохраните удачный вариант, дайте ему имя и закрепите. Теперь можно попробовать другой рисунок и вернуться к предыдущему через «Применить». Закреплённые варианты сохраняются при очистке. Восстановление можно отменить через Ctrl+Z.</p>
+          <p>Для восстановления нужны снимок, подходящий исходный меш и сохранённые файлы. У старых папок с пометкой «Без снимка» кнопка «Применить» недоступна.</p>
+          <h4>Одна вещь или весь комплект</h4>
+          <p>Чтобы сгенерировать складки только для одной вещи, нажмите «Создать» или «Обновить» в её строке. Общая кнопка «Сгенерировать нормали» сохраняет все черновики, включая настройки PhysBones, и обрабатывает новые и устаревшие результаты. Всю операцию можно отменить одним нажатием Ctrl+Z.</p>
+          <h4>На каких аватарах проверяли</h4>
+          <p>Для 1.1.0 мы расширили список баз для углублённых тестов с 5 до 11. Помимо MANUKA, Moe, Airi, Uruki и SiuSiu, мы проверили одежду на Sio, Kirsch, Chocolat, MAYO, Shinano и Galnera.</p>
+          <p>Ограничений по базе аватара нет. Dynamic Folds работает и на e-girl-базах с Gumroad и Jinxxy. Если вашей базы нет в списке, складки тоже должны работать при соблюдении требований к аватару, одежде и шейдеру.</p>
+          <p>На <a href="../../compatibility/ru/"><u>странице совместимости</u></a> для каждой базы указаны предметы одежды и проверенные функции. Там же уточнили, какие режимы нормалей доступны для разных вариантов lilToon и Poiyomi.</p>
+          <p>Отдельно проверили <a href="https://booth.pm/en/items/6407457"><u>487+Style Stockings от AdamEve桜 ↗</u></a>, которые вы видите в демонстрации. На 17 префабах все 34 слота материалов прошли проверку шейдера в режимах «Исходные нормали + складки» и «Только новые складки». Для сохранения фактуры ткани начните с первого режима.</p>
+          <h4>Как обновиться с 1.0.1</h4>
+          <p>Сохраните сцену и сделайте резервную копию проекта. Импортируйте пакет 1.1.0 целиком поверх предыдущей версии в том же проекте. Оставьте папку <code>Generated</code> на месте и дождитесь завершения импорта.</p>
+          <p>Откройте сохранённую сцену и проверьте прежний результат. Если он актуален и вас устраивает, повторная генерация не нужна. После выбора нового рисунка, настройки привязок или появления отметки об устаревшем результате обновите нужную вещь в нейтральной позе.</p>
+          <p><a href="../../report/ru/"><u>Как сообщить о проблеме и приложить логи ↗</u></a></p>
           <h3>Что нового в 1.0.1</h3>
           <ul>
             <li>Poiyomi 11.0.59. Добавлена поддержка Toon и Pro в вариантах Standard и Outline Early. Для генерации используйте разблокированный материал.</li>

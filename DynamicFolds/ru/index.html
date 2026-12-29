@@ -8,11 +8,11 @@
   <link rel="icon" type="image/png" href="../assets/heart.png">
   <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../wordmark.js?v=764998777416" defer></script>
-  <script src="../guide.js?v=7e8358ff5b6c" defer></script>
+  <script src="../guide.js?v=64ff1604b5de" defer></script>
   <script src="../compare.js?v=64424fb0ae72" defer></script>
   <script src="../find.js?v=07f31c7072a2" defer></script>
-  <link rel="stylesheet" href="../manual.css?v=thanks1">
-  <link rel="stylesheet" href="../compatibility/style.css?v=roadlinks1">
+  <link rel="stylesheet" href="../manual.css?v=d8d259ed3423">
+  <link rel="stylesheet" href="../compatibility/style.css?v=9efbf01b8bc0">
 </head>
 <body id="top">
   <header class="mast">
@@ -25,6 +25,7 @@
       <div class="df-links">
         <a class="compat-link" href="../compatibility/ru/">Совместимость <span aria-hidden="true">→</span></a>
         <a class="compat-link roadmap-link" href="../product/ru/#roadmap">Планы развития <span aria-hidden="true">→</span></a>
+        <a class="compat-link report-link" href="../report/ru/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM3 6l9 7 9-7"/></svg>Сообщить о проблеме</a>
       </div>
       <nav class="languages" aria-label="Язык">
         <a href="../en/" lang="en" hreflang="en">English</a>
@@ -38,7 +39,7 @@
   <main>
     <div class="hero wrap">
       <div class="lead">
-        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.0.1</span></p>
+        <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.1.0</span></p>
         <h1><img class="wordmark" src="../assets/wordmark.png?v=88b0ed17926f" width="933" height="160" alt="Dynamic Folds"></h1>
         <p class="intro">Согните колено, наклонитесь или поднимите ногу. Dynamic Folds меняет то, как свет ложится на ткань при движении. Силуэт одежды остаётся прежним.</p>
         <div class="actions">
@@ -85,34 +86,35 @@
             <li><a href="#tuning"><span>04</span>Вид и отклик ткани<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
             <li><a href="#sliders"><span>05</span>Справочник ползунков<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
             <li><a href="#areas"><span>06</span>Области и маска<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#mask"><span>07</span>Рисование маски<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#save"><span>08</span>Сохранение и пакетная генерация<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#test"><span>09</span>Проверка в движении<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#maintenance"><span>10</span>Совместимость и сервис<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
-            <li><a href="#help"><span>11</span>Если что-то не работает<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#physbones"><span>07</span>PhysBones<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#mask"><span>08</span>Рисование маски<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#save"><span>09</span>Сохранение, архивы и пакет<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#test"><span>10</span>Проверка в движении<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#maintenance"><span>11</span>Совместимость и сервис<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="#help"><span>12</span>Если что-то не работает<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
         </ol>
       </nav>
       <article>
         <section id="start">
           <h2><span aria-hidden="true">01</span>Первые складки</h2>
-          <p><strong>Dynamic Folds 1.0.1</strong> рассчитан на VRChat для Windows и встроенный рендерер Unity (Built-in). Перед установкой сделайте резервную копию проекта. <a href="../product/ru/#terms"><u>Условия использования ↗</u></a></p>
-          <p>При обновлении с 1.0.0 сохраните сцену, сделайте резервную копию проекта и импортируйте пакет поверх текущей версии. Сохраните папку <code>Generated</code>. Если прежний результат работает, повторная генерация не требуется. <a href="../product/ru/#version"><u>Что нового в 1.0.1 ↗</u></a></p>
+          <p><strong>Dynamic Folds 1.1.0</strong> рассчитан на VRChat для Windows и встроенный рендерер Unity (Built-in). Перед установкой сделайте резервную копию проекта. <a href="../product/ru/#terms"><u>Условия использования ↗</u></a></p>
+          <p>При обновлении с 1.0.0 или 1.0.1 сохраните сцену и сделайте резервную копию проекта. Импортируйте пакет целиком поверх текущей версии. Сохраните папку <code>Generated</code>, исходные материалы и существующий Garment Patch. Если результат актуален, повторная генерация не нужна. <a href="../product/ru/#version"><u>Что нового в 1.1.0 ↗</u></a></p>
           <ol>
             <li>В <a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a> откройте проект Avatars на <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a>. Установите шейдер, указанный автором одежды. Если материал уже использует совместимый заблокированный Poiyomi Toon или Pro, оставьте его заблокированным. Если аватару или одежде нужен <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a>, добавьте его заранее. Версии для проверки указаны в <a href="#dependencies" class="lookup">списке зависимостей</a>.</li>
-            <li>Дождитесь первичной настройки проекта в VRChat SDK. В Unity выберите <strong>Assets → Import Package → Custom Package…</strong>, откройте <code>dxvd_hxvrt_dynamic_folds.unitypackage</code>, отметьте все компоненты и дождитесь завершения импорта и компиляции.</li>
+            <li>Дождитесь первичной настройки проекта в VRChat SDK. В Unity выберите <strong>Assets → Import Package → Custom Package…</strong>, откройте файл <code>.unitypackage</code> из распакованного архива и импортируйте все компоненты. В конце имени пакета указан уникальный ID. Оставьте <code>signature.ed25519</code> за пределами проекта Unity. Дождитесь завершения компиляции.</li>
             <li>В обычной сцене выйдите из Play Mode и Prefab Mode. В окне <strong>Project</strong> найдите префаб по этому пути. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="Скопировать путь к префабу" title="Скопировать путь к префабу" data-done="Скопировано" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> Перетащите его в <strong>Hierarchy</strong> прямо под корневой объект аватара с Humanoid Animator. Выберите добавленный объект.</li>
             <li>Из <strong>Hierarchy</strong> перетащите в список мешей объект одежды с компонентом <code>SkinnedMeshRenderer</code>, например чулки. Можно нажать «<strong>Выбрать</strong>» и щёлкнуть по чулкам в <strong>Scene</strong>. Клавиша <code>Esc</code> отменяет выбор.</li>
             <li>Нажмите на строку чулок и раскройте «<strong>Расширенные настройки складок</strong>». В разделе «<a class="lookup" href="#switch-mode"><strong>Режим карт нормалей</strong></a>» выберите «<strong>Исходные нормали + складки</strong>». Если у меша несколько материалов, в разделе «<a class="lookup" href="#slots"><strong>Материалы</strong></a>» оставьте отмеченными нужные слоты.</li>
             <li>Верните аватар в нейтральную позу. Нажмите «<strong>Сгенерировать нормали</strong>». Когда рядом со строкой появится галочка, выберите в превью колено стрелками ‹ › и проследите за сгибом. Сохраните сцену.</li>
           </ol>
           <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>Для первого сравнения выберите качество «<strong>Стандарт 1K</strong>». Остановите анимацию на согнутом колене, чтобы рассмотреть складки сбоку и сзади.</span></p>
-          <details class="entry" id="dependencies" data-names="What to install for 1.0.1|1.0.1 の導入に必要なもの|1.0.1 설치에 필요한 패키지|Что установить для 1.0.1" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
-            <summary><span>Что установить для 1.0.1</span></summary>
+          <details class="entry" id="dependencies" data-names="What to install for 1.1.0|1.1.0 の導入に必要なもの|1.1.0 설치에 필요한 패키지|Что установить для 1.1.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
+            <summary><span>Что установить для 1.1.0</span></summary>
             <p>Проверено в Unity 2022.3.22f1 с VRChat SDK Base и Avatars 3.10.7.</p>
             <p>В Unity проверены <a href="https://lilxyzw.github.io/lilToon/" rel="noreferrer"><u>lilToon</u></a> 2.4.1 и <a href="https://www.poiyomi.com/download" rel="noreferrer"><u>Poiyomi Toon</u></a> 9.3.67 и 10.0.32 с ThryEditor 2.74.4. Устанавливайте lilToon и Poiyomi вместе, только если одежда использует оба шейдера.</p>
             <p>В Unity также проверены Poiyomi Toon 11.0.59 и Poiyomi Pro 9.3.67, 10.0.32 и 11.0.59 в вариантах Standard и Outline Early. Начните с разблокированного материала. Если вы сменили шейдер, повторите генерацию.</p>
-            <p>Для Poiyomi Toon 8.1.167 нужен разблокированный базовый материал. Совместимые заблокированные материалы Toon 9.x и Pro можно оставить как есть. Оба режима генерации проверены на Locked Toon 9.2.80 и Locked Pro 9.0.30 и 9.1.11. Для Locked Toon 9.1.20 проверено только распознавание шейдера. <a href="../compatibility/ru/"><u>Проверенные шейдеры и режимы</u></a></p>
-            <p>Modular Avatar 1.20.1 с NDMF 1.15.4 проверен отдельно. Без них Dynamic Folds работает через SDK. Если они нужны аватару или одежде, установите их через менеджер пакетов до импорта. Сторонние ассеты в комплект не входят.</p>
+            <p>Для Poiyomi Toon 8.1.167 нужен разблокированный базовый материал. Совместимые заблокированные материалы Toon 9.x и Pro можно оставить как есть. Оба режима генерации проверены на Locked Toon 9.2.80 и Locked Pro 9.0.30 и 9.1.11. В 1.1.0 режим Keep также проверен на Locked Toon 9.1.20 и Locked Pro 9.1.11. <a href="../compatibility/ru/"><u>Проверенные шейдеры и режимы</u></a></p>
+            <p>Обычные складки и «Сжатие ткани» работают без NDMF. Для привязок к PhysBone и анимированных замен материалов при сборке нужен NDMF 1.8 или новее с Animator Services. Установите Modular Avatar, если он требуется аватару или одежде. Сторонние ассеты в комплект не входят.</p>
           </details>
         </section>
         <section id="inspector">
@@ -127,11 +129,19 @@
           </details>
           <details class="entry" id="mesh-list" data-names="Rows, status marks and removal|行と状態表示、リストからの削除|목록과 상태 표시, 삭제|Строки, значки и удаление" data-terms=" Clear list 一覧を消去 목록 비우기 Очистить список">
             <summary><span>Строки, значки и удаление</span></summary>
-            <p>Щёлкните строку, чтобы открыть настройки меша, и ещё раз, чтобы снять выделение. Галочка показывает актуальный результат. Звёздочка отмечает несохранённую правку. Красная стрелка запускает генерацию этой строки. × убирает одну запись, «<strong>Очистить список</strong>» очищает весь список после подтверждения. Файлы в Generated остаются на диске.</p>
+            <p>Нажмите на строку, чтобы открыть настройки меша; повторный клик снимает выбор. Зелёная галочка означает актуальный результат. Звёздочка помечает несохранённые правки. Красная кнопка <strong>↻ Обновить</strong> (или <strong>↻ Создать</strong>) генерирует только эту строку. × удаляет одну запись. «<strong>Очистить список</strong>» убирает все строки после подтверждения. Файлы в <code>Generated</code> остаются на диске.</p>
           </details>
           <details class="entry" id="camera" data-names="Camera and bend preview|カメラと曲げ動作|카메라와 굽힘 동작|Камера и анимация" data-terms="orbit pan zoom камера приближение вращение">
-            <summary><span>Камера и анимация</span></summary>
-            <p>После генерации выберите меш и переключайте зоны стрелками ‹ ›. Приостановите сгиб в нужный момент. Для вращения тяните левой или правой кнопкой, для сдвига используйте среднюю или Shift с левой. Колесо и Alt с правой меняют масштаб. Кнопка сброса возвращает ракурс текущей зоны. Разверните превью для точной проверки.</p>
+            <summary><span>Камера, силуэт и анимация</span></summary>
+            <p>Тяните маленький силуэт на 360° или используйте стрелки под ним, чтобы осматривать зоны с любого ракурса. После генерации выберите меш и переключайте зоны стрелками ‹ › или выпадающим меню с названием зоны в превью. Ставьте анимацию на паузу в момент сгиба. Вращайте вид левой или правой кнопкой, сдвигайте средней или Shift + ЛКМ, приближайте колесом или Alt + ПКМ. Кнопка <strong>Складки (превью) → Скрыть / Показать</strong> позволяет мгновенно сравнить «до / после». Раскройте превью в отдельное окно с вкладками <strong>Суставы</strong> и <strong>PhysBones</strong>.</p>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/report/header-ru.png?v=adcc664fe6cb" width="690" height="78" alt="В шапке инспектора можно сменить язык или открыть диагностику через шестерёнку.">
+            <figcaption><span class="cross"></span>В шапке инспектора можно сменить язык или открыть диагностику через шестерёнку.</figcaption>
+          </figure>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-preview-window.webp?v=2e5266af7232" width="1280" height="912" alt="Отдельное окно превью: вкладка суставов, меню зон и переключатель «Складки (превью)»">
+            <figcaption><span class="cross"></span>Отдельное окно превью: вкладка суставов, меню зон и переключатель «Складки (превью)»</figcaption>
+          </figure>
           </details>
           <details class="entry" id="compression" data-names="Compression map|圧縮マップ|압축 맵|Карта сжатия" data-terms="heat map compression сжатие карта напряжения">
             <summary><span>Карта сжатия</span></summary>
@@ -199,8 +209,8 @@
           </details>
           <details class="entry" id="response" data-names="Fabric response|生地の反応|원단 반응|Отклик ткани" data-terms="Test bending 曲がりを確認 굽힘 확인 проверить сгиб response median ΔRGB отклик статистика Geometry only, render unavailable レンダー不可のため形状のみ 렌더링 불가, 형상만 사용 Только геометрия, рендер недоступен">
             <summary><span>Отклик ткани</span></summary>
-            <p>Выберите одежду и откройте шестерёнку → <strong>Проверить сгиб</strong>. Сверьте имя одежды в окне. Проверка начнётся только после нажатия кнопки. Если ткань не реагирует, проверьте веса, выбранные материалы, маску и включённые зоны.</p>
-            <p>В расширенных настройках разверните отчёт. Сначала показаны реагирующие вершины и их доля в выбранных слотах, затем число вершин корпуса и медианный отклик. Если слот не реагирует, проверьте веса, маску и включённые зоны. После автоподбора ΔRGB показывает, насколько заметна разница в превью. «<strong>Только геометрия, рендер недоступен</strong>» означает, что оценивалась только геометрия.</p>
+            <p>Выберите одежду, нажмите на значок шестерёнки рядом с ⓘ и выберите «<strong>Проверить сгиб</strong>». Отчёт о замерах появится прямо под кнопкой внутри окна «Обновления и диагностика». Он показывает зоны с сохранённым рельефом, активные и защищённые вершины, а также достаточен ли сгиб ткани.</p>
+            <p>Если ткань не реагирует, проверьте веса костей, выбранные материалы, маску и включённые зоны. «<strong>Только геометрия, рендер недоступен</strong>» означает, что удалось оценить лишь форму меша.</p>
           </details>
         </section>
         <section id="sliders">
@@ -216,8 +226,8 @@
             <p>Сдвигайте ползунок между четырьмя вариантами. Для сравнения оставьте силу неизменной. Если на глянцевой ткани блики дробятся, попробуйте более мягкий профиль.</p><dl><dt>Тонкая</dt><dd>Неглубокие складки расположены ближе друг к другу.</dd><dt>Стандартная</dt><dd>Среднее расстояние между складками и умеренная глубина.</dd><dt>Мягкая</dt><dd>Складки шире, глубже и дальше друг от друга.</dd><dt>Стилизованная</dt><dd>Более выраженный рельеф и чёткие края складок.</dd></dl>
           </details>
           <details class="entry" id="pattern" data-names="Fold pattern|シワのパターン|주름 패턴|Рисунок складок" data-terms="シワパターン フィットニット 패턴 складок Паттерн складок pattern tension classic tight knit kneecap гладкая чашечка наколенник рисунок узор Minimal ミニマル 미니멀 Минимальный Soft Classic ソフトクラシック 소프트 클래식 Мягкий классический Balanced バランス 밸런스 Сбалансированный Maximum マキシマム 맥시멈 Максимальный Tight Knit タイトニット 타이트 니트 Плотный трикотаж Tight Knit · Smooth Kneecap タイトニット（膝頭は滑らか） 타이트 니트 · 매끈한 무릎 앞면 Плотный трикотаж · гладкое колено">
-            <summary><span>Рисунок складок</span><code>6 видов</code></summary>
-            <p>Выберите один из шести рисунков складок. Для последних двух нужен одинаковый положительный масштаб по всем осям. Ограничение количества костей на вершину должно допускать не меньше двух. Согните колено примерно на 55° и сравните вид спереди и сзади.</p><dl><dt>Минимальный</dt><dd>В местах сжатия меньше складок. Спереди колено остаётся гладким.</dd><dt>Мягкий классический</dt><dd>Основную складку дополняют мягкие складки, плавно сужающиеся к краям.</dd><dt>Сбалансированный</dt><dd>Добавляет диагональные складки и лёгкий рельеф вокруг коленной чашечки.</dd><dt>Максимальный</dt><dd>На сгибах появляется больше складок в несколько рядов.</dd><dt>Плотный трикотаж</dt><dd>На облегающей ткани видны ряды выпуклых складок со смещением.</dd><dt>Плотный трикотаж · гладкое колено</dt><dd>Плотный трикотаж без складок спереди на коленной чашечке. По бокам и сзади складки сохраняются.</dd></dl>
+            <summary><span>Рисунок складок</span><code>10 рисунков</code></summary>
+            <p>Доступны десять рисунков складок. Варианты плотного трикотажа требуют равномерного положительного масштаба и лимита весов не менее двух костей на вершину. Согните колено примерно на 55° и сравните вид спереди и сзади.</p><dl><dt>Мягкий классический</dt><dd>Основную складку дополняют мягкие складки, плавно сужающиеся к краям.</dd><dt>Минимальный</dt><dd>В местах сжатия меньше складок. Спереди колено остаётся гладким.</dd><dt>Сбалансированный</dt><dd>Добавляет диагональные складки и лёгкий рельеф вокруг коленной чашечки.</dd><dt>Максимальный</dt><dd>На сгибах появляется больше складок в несколько рядов.</dd><dt>Плотный трикотаж</dt><dd>На облегающей ткани видны ряды выпуклых складок со смещением.</dd><dt>Плотный трикотаж · гладкое колено</dt><dd>Плотный трикотаж без складок спереди на коленной чашечке. По бокам и сзади складки сохраняются.</dd><dt>Драпировка</dt><dd>Широкие асимметричные заломы сужаются к краям. На локте меняются длина и наклон складок.</dd><dt>Складки разного размера</dt><dd>Вдоль крупных заломов появляются короткие мелкие складки.</dd><dt>Мягкий веер</dt><dd>На локте широкий залом расходится на две ветви разной длины. Передняя часть колена остаётся гладкой.</dd><dt>Свободная сборка</dt><dd>Между крупными заломами собираются короткие складки с разным шагом. Подходит для мягких рукавов и гольфов.</dd></dl>
           </details>
           <details class="entry" id="fold-strength" data-names="Fold strength|シワの強さ|주름 강도|Сила складок" data-terms="глубина интенсивность сила складок depth">
             <summary><span>Сила складок</span><code>0,2–1,9</code></summary>
@@ -292,6 +302,24 @@
             <summary><span><strong>Сила складок</strong> в режиме теста</span><code>0,2–1,9</code></summary>
             <p>Ползунок временно меняет силу складок на тестовой копии и включает «<strong>Показать складки</strong>». Подберите значение на согнутом суставе. После выхода перенесите его в настройки меша и повторите генерацию. На этой странице пример использует готовые кадры.</p>
           </details>
+          <h3 id="sliders-group-phys" data-names="PhysBones"><strong>PhysBones</strong></h3>
+          <p>Доступны в режиме «<strong>Привязка к PhysBone</strong>» и в окне предпросмотра.</p>
+          <details class="entry" id="phys-offset" data-names="Height offset|高さ調整|높이 조절|Сдвиг по высоте" data-terms="physbones offset height vertical сдвиг высота">
+            <summary><span>Сдвиг по высоте</span><code>−0.25–0.25</code></summary>
+            <p>Смещает зону влияния PhysBone по вертикали вдоль ткани, не затрагивая кости аватара.</p>
+          </details>
+          <details class="entry" id="phys-width" data-names="Width|幅|너비|Ширина" data-terms="physbones width ширина">
+            <summary><span>Ширина</span><code>0.5–1.8</code></summary>
+            <p>Расширяет или сужает область, привязанную к PhysBone. Старайтесь, чтобы две привязки на одной стороне не перекрывались.</p>
+          </details>
+          <details class="entry" id="phys-power" data-names="Intensity|強さ|강도|Сила" data-terms="physbones strength intensity power сила">
+            <summary><span>Сила</span><code>0.1–1.0</code></summary>
+            <p>Управляет вкладом конкретной привязки PhysBone относительно общей силы складок вещи.</p>
+          </details>
+          <details class="entry" id="phys-angle" data-names="Test angle (°)|テスト角度 (°)|테스트 각도 (°)|Угол в превью (°)" data-terms="physbones preview angle swing угол">
+            <summary><span>Угол в превью (°)</span><code>0–35°</code></summary>
+            <p>Временно отклоняет цепочку PhysBone в окне превью, чтобы оценить складки без входа в Play Mode.</p>
+          </details>
         </section>
         <section id="areas">
           <h2><span aria-hidden="true">06</span>Области и маска</h2>
@@ -303,6 +331,10 @@
           <figure class="example">
             <img loading="lazy" decoding="async" src="../assets/area.webp" width="1300" height="617" alt="Область локтя в превью Unity">
             <figcaption><span class="cross"></span>Область локтя в превью Unity</figcaption>
+          </figure>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-areas-zones.webp?v=735e4d3fbb47" width="1280" height="884" alt="Окно «Области складок»: вкладка зон, 3D-значки и стрелки вращения на 360°">
+            <figcaption><span class="cross"></span>Окно «Области складок»: вкладка зон, 3D-значки и стрелки вращения на 360°</figcaption>
           </figure>
           <details class="entry" id="zone-list" data-names="Edit Fold Area|シワ領域を編集|주름 영역 편집|Области складок" data-terms="зоны области живот колени локти плечи лодыжки запястья бедра бока голеностоп туловище upper torso left right hips knees elbows ankles abdomen Edit Fold Area シワ領域を編集 주름 영역 편집 Области складок Knee L 左膝 왼쪽 무릎 Колено Л Knee R 右膝 오른쪽 무릎 Колено П Ankle L 左足首 왼쪽 발목 Лодыжка Л Ankle R 右足首 오른쪽 발목 Лодыжка П Elbow L 左肘 왼쪽 팔꿈치 Локоть Л Elbow R 右肘 오른쪽 팔꿈치 Локоть П Wrist L 左手首 왼쪽 손목 Запястье Л Wrist R 右手首 오른쪽 손목 Запястье П Shoulder L 左肩 왼쪽 어깨 Плечо Л Shoulder R 右肩 오른쪽 어깨 Плечо П Hip L 左股関節 왼쪽 고관절 Бедро Л Hip R 右股関節 오른쪽 고관절 Бедро П Abdomen 腹部 복부 Живот Chest 胸部 가슴 Грудь Flank L 左わき腹 왼쪽 옆구리 Бок Л Flank R 右わき腹 오른쪽 옆구리 Бок П Back 背中 등 Спина">
             <summary><span>Области складок</span></summary>
@@ -327,9 +359,52 @@
             <p>«<strong>Отменить правки</strong>» отменяет несохранённые правки зоны. «<strong>Как у меша</strong>» и кнопка сброса убирают локальные настройки. Перед сбросом проверьте симметрию. Сохраните или отмените правки перед сменой меша. «<strong>К выбору зон</strong>» возвращает к общему выбору.</p>
           </details>
         </section>
+        <section id="physbones">
+          <h2><span aria-hidden="true">07</span>PhysBones</h2>
+          <p>Для режимов с генерацией нормалей доступны два типа реакции PhysBones (в режиме «<strong>Анимация исходных складок</strong>» недоступны). Секция <strong>PhysBones</strong> находится в инспекторе сразу под «Расширенными настройками складок».</p>
+          <dl>
+            <dt id="phys-compression" data-names="Cloth compression|生地の圧縮|원단 압축|Сжатие ткани"><strong>Сжатие ткани</strong></dt>
+            <dd>Для свободных юбок, пальто и платьев с весами на цепочках PhysBones. Складки появляются в местах сжатия ткани. Работает без NDMF.</dd>
+            <dt id="phys-link" data-names="Link to a PhysBone|PhysBone に連動|PhysBone 연결|Привязка к PhysBone"><strong>Привязка к PhysBone</strong></dt>
+            <dd>Для облегающей одежды (чулки, топы, шорты). Позволяет связать до <strong>4</strong> зон одежды с активными PhysBones аватара (например, грудь или бедро/ягодицы). При сборке аватара требуется <strong>NDMF 1.8 или новее</strong> с Animator Services.</dd>
+          </dl>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-areas-physbones.webp?v=38ec7eaea0ae" width="1280" height="874" alt="Вкладка PhysBones в окне областей: цветные маркеры, зоны покрытия и точная настройка">
+            <figcaption><span class="cross"></span>Вкладка PhysBones в окне областей: цветные маркеры, зоны покрытия и точная настройка</figcaption>
+          </figure>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-preview-physbones.webp?v=2732faf18535" width="1280" height="912" alt="Вкладка PhysBones в окне превью: ползунок угла, «Покачивание» и каналы 1–4">
+            <figcaption><span class="cross"></span>Вкладка PhysBones в окне превью: ползунок угла, «Покачивание» и каналы 1–4</figcaption>
+          </figure>
+          <details class="entry" id="phys-autosetup" data-names="Auto Setup|自動設定|자동 설정|Автонастройка" data-terms="physbones auto setup reset replace bindings автонастройка сброс">
+            <summary><span>Автонастройка и сброс</span></summary>
+            <p>Нажмите «<strong>Автонастройка</strong>», чтобы подобрать веса или привязки к телу для выбранной вещи и сразу сгенерировать складки. Если привязки уже заданы, повторное нажатие подтвердит замену. «<strong>Сбросить</strong>» отключает PhysBones для этой вещи.</p>
+          </details>
+          <details class="entry" id="phys-model" data-names="Edit on model|モデル上で設定|모델에서 설정|Настроить на модели" data-terms="physbones edit on model pins fine tune pair show hidden apply">
+            <summary><span>Настроить на модели (вкладка PhysBones)</span></summary>
+            <p>Нажмите «<strong>Настроить на модели</strong>» в инспекторе или откройте вкладку <strong>PhysBones</strong> в окне «Области складок». Кликайте по цветным точкам PhysBone прямо на аватаре или используйте «<strong>+ Пара</strong>» для симметричной привязки слева и справа.</p>
+            <p>Скрытые точки по умолчанию спрятаны — включите «<strong>Показать скрытые</strong>», чтобы увидеть их. Раскройте «<strong>Точная настройка</strong>» для сдвига по высоте, ширины и силы. «<strong>Применить</strong>» сохраняет черновик, а «<strong>Применить и сгенерировать</strong>» сразу запекает нормали. При выходе с несохранёнными правками появится запрос сохранения.</p>
+          </details>
+          <details class="entry" id="phys-manual" data-names="Manual parameters|手動パラメータ|수동 설정|Ручные параметры" data-terms="physbones manual parameters underbust armhole seat thigh waist abdomen calf">
+            <summary><span>Ручные параметры</span></summary>
+            <p>Раскройте «<strong>Ручные параметры</strong>» в инспекторе, чтобы выбрать режим, компонент PhysBone, одну из 10 зон (Под грудью, Пройма, Бок бедра, Под ягодичной складкой, Верх бедра, Сгиб бедра спереди, Бок талии, Живот, Поясница, Голень), сторону аватара, сдвиг по высоте, ширину и силу. При пересечении двух привязок выводится предупреждение.</p>
+          </details>
+          <details class="entry" id="phys-preview" data-names="Preview PhysBones|プレビューで確認|미리보기에서 확인|Проверить в превью" data-terms="physbones preview swing angle compression map">
+            <summary><span>Предпросмотр PhysBones</span></summary>
+            <p>Нажмите «<strong>Проверить в превью</strong>» или переключите вкладку <strong>PhysBones</strong> в окне превью. Включите «<strong>Покачивание</strong>» или двигайте ползунок «<strong>Угол</strong>» (0–35°). Переключайте каналы кнопками <code>1</code>–<code>4</code> и используйте «<strong>Карту сжатия</strong>» или «<strong>Складки (превью) → Скрыть / Показать</strong>».</p>
+          </details>
+        </section>
         <section id="mask">
-          <h2><span aria-hidden="true">07</span>Рисование маски</h2>
-          <p>Выберите меш и откройте «<strong>Маска</strong>». Красный защищает ткань от складок, зелёный допускает их, серый показывает места без отклика. Для режима «<strong>Анимация исходных складок</strong>» редактор маски недоступен.</p>
+          <h2><span aria-hidden="true">08</span>Рисование маски</h2>
+          <p>Выберите меш и откройте «<strong>Маска</strong>». Сверху можно переключиться между режимами «<strong>Обычные</strong>» и <strong>PhysBones</strong> — оба пишут в одну общую маску. Красный защищает ткань от складок, зелёный разрешает обычные складки, синий подсвечивает активные зоны PhysBones, серый — участки без отклика. В режиме «<strong>Анимация исходных складок</strong>» редактор недоступен.</p>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-mask-regular.webp?v=7ad9bf4578cc" width="1280" height="808" alt="Редактор маски (Обычные): синхронные виды 3D и 2D UV с закреплённой панелью сохранения">
+            <figcaption><span class="cross"></span>Редактор маски (Обычные): синхронные виды 3D и 2D UV с закреплённой панелью сохранения</figcaption>
+          </figure>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-mask-physbones.webp?v=5f32dca9259e" width="1280" height="808" alt="Редактор маски (PhysBones): фильтр каналов и кнопка «Очистить в PhysBones»">
+            <figcaption><span class="cross"></span>Редактор маски (PhysBones): фильтр каналов и кнопка «Очистить в PhysBones»</figcaption>
+          </figure>
           <details class="entry" id="mask-view" data-names="3D and UV views|3D と UV 表示|3D와 UV 보기|Виды 3D и UV" data-terms="navigation F1 F2 F3 UV zoom">
             <summary><span>Виды 3D и UV</span></summary>
             <p>F1 показывает 3D, F2 открывает оба вида, F3 показывает развёртку UV. Колесо меняет масштаб, средняя кнопка сдвигает вид. В 3D вращайте правой кнопкой или Alt с левой, Alt с правой меняет масштаб. В 2D Alt с левой сдвигает развёртку. F возвращает оба вида в исходное положение.</p>
@@ -354,32 +429,45 @@
             <summary><span>Сохранить и закрыть</span></summary>
             <p>«<strong>Сохранить</strong>» или Ctrl+S записывает маску в компонент и оставляет окно открытым. «<strong>Сохранить и закрыть</strong>» также закрывает его. Повторите генерацию и сохраните сцену. Если заменили исходный меш и изменились вершины, очистите старую маску и нарисуйте её заново.</p>
           </details>
+          <details class="entry" id="mask-physbones" data-names="PhysBones mask mode|PhysBones マスクモード|PhysBones 마스크 모드|Режим маски PhysBones" data-terms="mask physbones unmask filter all channels маска физбоны">
+            <summary><span>Режим PhysBones и «Очистить в PhysBones»</span></summary>
+            <p>В режиме <strong>PhysBones</strong> подсвечиваются активные зоны PhysBones и доступен фильтр каналов (<code>Все</code>, <code>1</code>–<code>4</code>). Кнопка «<strong>Очистить в PhysBones</strong>» снимает защиту только внутри этих зон, не трогая колени и локти. Повторное открытие редактора для той же вещи сохраняет несохранённые мазки; при смене цели появится диалог сохранения.</p>
+          </details>
         </section>
         <section id="save">
-          <h2><span aria-hidden="true">08</span>Сохранение и пакетная генерация</h2>
+          <h2><span aria-hidden="true">09</span>Сохранение, архивы и пакет</h2>
           <dl>
-            <dt>Одна строка</dt>
-            <dd>Звёздочка означает, что есть несохранённые правки. Выберите строку и нажмите «<strong>Сгенерировать нормали</strong>» или красную стрелку в строке. После успешной генерации правки сохранятся. «<strong>Сохранить настройки меша</strong>» сохраняет параметры без генерации.</dd>
-            <dt>Сразу несколько строк</dt>
-            <dd>«<strong>Применить ко всем мешам</strong>» копирует профиль и рельеф, сохраняя маски и выбор материалов каждого меша. Щёлкните по выбранной строке ещё раз, чтобы снять выделение. Теперь «<strong>Сгенерировать нормали</strong>» обработает сохранённые строки и пропустит строки со звёздочкой.</dd>
-            <dt>Файлы</dt>
-            <dd>Кнопка «<strong>Результаты</strong>» открывает папку с результатами. Крестик в строке убирает меш из списка. Оригиналы меша и материалов остаются на аватаре. После настройки сохраните сцену.</dd>
+            <dt>Один меш</dt>
+            <dd>Звёздочка помечает несохранённые правки (включая черновики PhysBones). Красная кнопка <strong>↻ Обновить</strong> (или <strong>↻ Создать</strong>) в строке сохраняет и генерирует только этот меш. «<strong>Сохранить настройки меша</strong>» записывает параметры без генерации. «<strong>Отменить правки</strong>» появляется только при наличии черновика.</dd>
+            <dt>Весь список сразу</dt>
+            <dd>Нижняя кнопка «<strong>Сгенерировать нормали</strong>» сохраняет <strong>все</strong> черновики (включая PhysBones) и обрабатывает все незапечённые или устаревшие строки за один шаг отмены (Ctrl+Z).</dd>
+            <dt>Архивы (Результаты)</dt>
+            <dd>Кнопка «<strong>Результаты</strong>» открывает менеджер архивов <code>Generated/</code>: можно вернуться к прошлому варианту, закрепить удачный результат или переименовать его.</dd>
           </dl>
-          <details class="entry" id="drafts" data-names="Drafts, reset and discard|下書き、リセット、破棄|임시 변경, 초기화 및 취소|Черновик, сброс и отмена" data-terms="draft save mesh reset garment discard черновик сбросить отменить Reset garment 衣装をリセット 의상 초기화 Сброс одежды Discard draft 変更を破棄 변경 취소 Отменить правки Save settings for current mesh 選択中のメッシュに設定を保存 현재 메시 설정 저장 Сохранить настройки меша">
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/guide-archives.webp?v=c5c15b39d69b" width="1054" height="815" alt="Окно архивов Generated/: восстановление прошлых вариантов, закрепление и очистка">
+            <figcaption><span class="cross"></span>Окно архивов Generated/: восстановление прошлых вариантов, закрепление и очистка</figcaption>
+          </figure>
+          <details class="entry" id="archives" data-names="Archives|アーカイブ|아카이브|Архивы" data-terms="archives generated pin apply rename delete restore ctrl z архив">
+            <summary><span>Окно архивов</span></summary>
+            <p>Фильтры «<strong>Эта вещь</strong>», «<strong>Все</strong>» и «<strong>Закреплённые</strong>». Значки состояния: <strong>Активен</strong> (применён сейчас), <strong>Используется</strong> (в сцене/префабе), <strong>Закреплён</strong> (не удаляется при очистке) и <strong>Без снимка</strong> (создан до появления снимков).</p>
+            <p>«<strong>Применить</strong>» возвращает прошлый вариант (с поддержкой <code>Ctrl+Z</code>), «<strong>Закрепить / Открепить</strong>» защищает от очистки, «<strong>Имя</strong>» переименовывает запись, а «<strong>Удалить</strong>» перемещает неиспользуемую папку в корзину.</p>
+          </details>
+          <details class="entry" id="drafts" data-names="Drafts, reset and discard|下書き、リセット、破棄|임시 변경, 초기화 및 취소|Черновик, сброс и отмена" data-terms="draft save mesh reset garment discard черновик сбросить отменить">
             <summary><span>Черновик, сброс и отмена</span></summary>
-            <p>«<strong>Сброс одежды</strong>» возвращает настройки меша к исходным в черновике. Выбор материалов, зоны и маска сохраняются. Чтобы отказаться от несохранённых правок и вернуться к последним сохранённым значениям, нажмите «<strong>Отменить правки</strong>». Чтобы принять правки без генерации, нажмите «<strong>Сохранить настройки меша</strong>».</p>
+            <p>«<strong>Сброс одежды</strong>» записывает значения по умолчанию в черновик, сохраняя материалы, области и маску. «<strong>Отменить правки</strong>» (появляется только при наличии черновика) возвращает последние сохранённые значения.</p>
           </details>
           <details class="entry" id="batch" data-names="Apply for all meshes|全メッシュに適用|모든 메시에 적용|Применить ко всем мешам" data-terms="batch copy profile пакетно скопировать">
             <summary><span>Применить ко всем мешам</span></summary>
-            <p>Профиль и рельеф выбранной строки заменяют эти параметры у других мешей, в том числе в их черновиках. У каждого меша сохраняются свои настройки отдельных зон, маски и слоты материалов. Проверьте строки со звёздочкой и сохраните их отдельно перед общей генерацией.</p>
+            <p>Копирует выбранный профиль и рельеф на все меши, сохраняя их собственные области, маски, слоты материалов и привязки PhysBones. Затем нажмите «<strong>Сгенерировать нормали</strong>», чтобы обновить все строки сразу.</p>
           </details>
           <details class="entry" id="generate" data-names="Generate Normals|ノーマルマップを生成|노멀 맵 생성|Сгенерировать нормали" data-terms="regenerate bake blend shapes blendshapes повторить генерацию">
             <summary><span>Сгенерировать нормали</span></summary>
-            <p>После правки материала, посадки одежды, весов костей или Blend Shapes сохраните изменения и повторите генерацию в нейтральной позе. Если SDK менял настройки качества проекта, проверьте лимит Skin Weights. При ошибке прочитайте сообщение, устраните причину и повторите генерацию для строки красной стрелкой.</p>
+            <p>После смены материала, посадки, весов костей, привязок PhysBones или blend shape нажмите «<strong>Сгенерировать нормали</strong>» в нейтральной позе. При ошибке исправьте причину из сообщения и нажмите красную кнопку <strong>↻ Обновить</strong> в строке.</p>
           </details>
         </section>
         <section id="test">
-          <h2><span aria-hidden="true">09</span>Проверка в движении</h2>
+          <h2><span aria-hidden="true">10</span>Проверка в движении</h2>
           <figure class="example" id="demo">
             <video width="1280" height="720" controls playsinline muted loop preload="none" poster="../assets/elbow.jpg" aria-label="Складки на рукаве при сгибе локтя" src="../assets/elbow.mp4"></video>
             <figcaption><span class="cross"></span>Складки на рукаве при сгибе локтя</figcaption>
@@ -397,13 +485,17 @@
             <summary><span>Проверка перед загрузкой</span></summary>
             <p>Тест в Unity работает и при выключенном компоненте, но сборка такую настройку пропустит. Включите объект и компонент, сохраните сцену и проверьте результат через VRChat SDK → Build &amp; Test. Если совместимый материал Poiyomi уже заблокирован, снимать блокировку не нужно. Для незаблокированного Poiyomi Toon оставьте включённой автоматическую блокировку через ThryEditor. При прямой упаковке незаблокированный шейдер может быть исключён. Если проверка блокировки остановила сборку, проверьте установку ThryEditor и сообщения Console.</p>
           </details>
+          <details class="entry" id="play-physbones" data-names="Live PhysBones in Play Test|プレイテストの PhysBones|플레이 테스트 PhysBones|Живые PhysBones в Play Test" data-terms="play test physbones move rotate hips colliders reset pose">
+            <summary><span>Живые PhysBones в Play Test</span></summary>
+            <p>Включите переключатель <strong>PhysBones</strong> на панели HUD в <strong>Play Test</strong>, чтобы проверить настоящую физику и вложенные коллайдеры. Перейдите в режим «<strong>Перемещение</strong>» (автоматически выбирается <strong>Hips</strong>) или «<strong>Вращение</strong>», подвигайте аватар и посмотрите на отклик тела и одежды. «<strong>Сбросить позу</strong>» гасит импульс PhysBones и возвращает исходную позу.</p>
+          </details>
         </section>
         <section id="maintenance">
-          <h2><span aria-hidden="true">10</span>Совместимость и сервис</h2>
+          <h2><span aria-hidden="true">11</span>Совместимость и сервис</h2>
           <details class="entry" id="requirements" data-names="Avatar, mesh and shader|アバター、メッシュ、シェーダー|아바타, 메시 및 셰이더|Аватар, меш и шейдер" data-terms="unity 2022.3.22f1 vrchat sdk pc poiyomi liltoon humanoid skinned mesh renderer bindposes shader требования шейдер lilToonMulti lilToonMultiOutline Multi Outline Multi Refraction lilToonMultiRefraction OnePass TwoPass One Pass Two Pass Opaque Cutout Transparent">
             <summary><span>Аватар, меш и шейдер</span></summary>
             <p>Для проекта VRChat на ПК проверьте Humanoid Animator аватара, кости и веса SkinnedMeshRenderer, исходные позы костей, нормали и UV0. Проверьте доступность меша для чтения. У lilToon и Poiyomi поддержка зависит от варианта шейдера. При ошибке посмотрите, какой слот указан в сообщении.</p>
-            <p>Если материал использует <strong>lilToon Multi</strong> в режиме Opaque, Cutout или Transparent, менять шейдер или отключать контур не нужно. Поддерживается и <code>Hidden/lilToonMultiOutline</code>. Вариант Multi Refraction также поддерживается. Multi Fur и Multi Gem пока недоступны.</p>
+            <p>Если материал использует <strong>lilToon Multi</strong> в режиме Opaque, Cutout или Transparent, менять шейдер или отключать контур не нужно. Поддерживается и <code>Hidden/lilToonMultiOutline</code>. Вариант Multi Refraction также поддерживается. Для Multi Fur и Multi Gem в 1.1.0 проверены генерация и компиляция.</p>
             <p>В обычном lilToon для режима Transparent доступны все три варианта прозрачности — Normal, One Pass и Two Pass. Каждый работает с контуром и без него.</p>
           </details>
           <h3 id="maintenance-group-1" data-names="Compatibility &amp; Mesh Options|互換性・メッシュ設定|호환성 및 메시 옵션|Совместимость и настройки меша"><strong>Совместимость и настройки меша</strong></h3>
@@ -417,12 +509,12 @@
           </details>
           <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
             <summary><span>Компактные текстуры для Android / Quest</span></summary>
-            <p>Этот параметр задаёт для новых карт в Android предел 512 пикселей и ASTC 6×6. Для ПК остаётся BC5. Эта настройка влияет только на импорт текстур. Версия 1.0.1 предназначена для VRChat на ПК с Windows. Android и автономный режим Quest не поддерживаются. Это ограничение не распространяется на Quest в режиме PCVR через Link или Air Link.</p>
+            <p>Этот параметр задаёт для новых карт в Android предел 512 пикселей и ASTC 6×6. Для ПК остаётся BC5. Эта настройка влияет только на импорт текстур. Версия 1.1.0 предназначена для VRChat на ПК с Windows. Android и автономный режим Quest не поддерживаются. Это ограничение не распространяется на Quest в режиме PCVR через Link или Air Link.</p>
           </details>
           <h3 id="maintenance-group-2" data-names="">Файлы проекта</h3>
           <details class="entry" id="generated" data-names="Generated|出力先|결과 폴더|Результаты" data-terms="generated originals папка файлы">
-            <summary><span>Результаты</span></summary>
-            <p>Открывает папку результатов. Файлы в <code>Generated</code> нужны для превью и сборки. Оставьте их на месте. Если сменили исходный меш или удалили нужный результат, проверьте его строку и повторите генерацию.</p>
+            <summary><span>Результаты (архивы)</span></summary>
+            <p>Открывает окно <a class="lookup" href="#archives"><strong>Архивы</strong></a> для просмотра <code>Generated/</code>. Кнопка «<strong>Открыть Generated/</strong>» внутри него показывает папку в окне Project. Не удаляйте вручную файлы, используемые в сценах и префабах.</p>
           </details>
           <details class="entry" id="clean" data-names="Clean|整理|정리|Очистить" data-terms="cleanup clean unused generated shaders мусор корзина очистка удалить папки Clean 整理 정리 Очистить Clear list 一覧を消去 목록 비우기 Очистить список">
             <summary><span>Очистить</span></summary>
@@ -443,12 +535,16 @@
           </details>
           <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="support lastFailureSequence masks slots report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
             <summary><span>Предпросмотр отчёта</span></summary>
-            <p>Откройте шестерёнку и выберите «<strong>Предпросмотр отчёта</strong>». Для сведений о проекте выберите «<strong>Только окружение</strong>». Для ошибки одежды укажите нужный Garment Patch. После воспроизведения ошибки нажмите «<strong>Обновить отчёт</strong>», проверьте текст и выберите «<strong>Сохранить JSON</strong>». JSON сохраняется локально. Перед отправкой в поддержку проверьте содержимое. <a href="../compatibility/ru/#report"><u>Как сообщить о проблеме ↗</u></a></p>
+            <p>Откройте шестерёнку и выберите «<strong>Предпросмотр отчёта</strong>». Для сведений о проекте выберите «<strong>Только окружение</strong>». Для ошибки одежды укажите нужный Garment Patch. После воспроизведения ошибки нажмите «<strong>Обновить отчёт</strong>», проверьте текст и выберите «<strong>Сохранить JSON</strong>». JSON сохраняется локально. Перед отправкой в поддержку проверьте содержимое. <a href="../report/ru/index.html"><u>Как сообщить о проблеме ↗</u></a></p>
             <p>Сводка <strong>support</strong> показывает последнюю неудачную попытку, состояния мешей, масок и материалов. После ошибки в черновике сохранённый результат может по-прежнему работать. В режиме <strong>Только окружение</strong> данных одежды нет. Если часть сведений не поместилась в 48 КиБ, выберите проблемный меш и обновите отчёт.</p>
           </details>
+          <figure class="example ui-shot">
+            <img loading="lazy" decoding="async" src="../assets/report/utility-ru.png?v=7c0cfd9be1af" width="690" height="588" alt="В окне диагностики можно проверить сгиб, открыть отчёт и найти логи.">
+            <figcaption><span class="cross"></span>В окне диагностики можно проверить сгиб, открыть отчёт и найти логи.</figcaption>
+          </figure>
         </section>
         <section id="help">
-          <h2><span aria-hidden="true">11</span>Если что-то не работает</h2>
+          <h2><span aria-hidden="true">12</span>Если что-то не работает</h2>
           <details id="faq-1">
             <summary>В инспекторе нет настроек</summary>
             <p>Выберите экземпляр Garment Patch в сцене. Проверьте, что он находится внутри аватара с действующим Humanoid Animator. Для предпросмотра выделите строку меша и сгенерируйте нормали.</p>
@@ -463,7 +559,7 @@
           </details>
           <details id="faq-4">
             <summary>Нужен отчёт</summary>
-            <p>Нажмите шестерёнку рядом с ⓘ, затем «<a class="lookup" href="#diagnostics"><strong>Предпросмотр отчёта</strong></a>». Проверьте содержимое и нажмите «<strong>Сохранить JSON</strong>». Отчёт сохраняется локально. Автоматической отправки нет. <a href="../compatibility/ru/#report"><u>Как сообщить о проблеме ↗</u></a></p>
+            <p>Нажмите шестерёнку рядом с ⓘ, затем «<a class="lookup" href="#diagnostics"><strong>Предпросмотр отчёта</strong></a>». Проверьте содержимое и нажмите «<strong>Сохранить JSON</strong>». Отчёт сохраняется локально. Автоматической отправки нет. <a href="../report/ru/index.html"><u>Как сообщить о проблеме ↗</u></a></p>
           </details>
           <details id="faq-5">
             <summary>После замены материала исчезли складки</summary>
@@ -473,6 +569,14 @@
             <summary>Ошибка шейдера lilToon при сборке</summary>
             <p>Если в Console встречается <code>CBUFFER_START</code> или <code>lil_common_input_opt.hlsl</code>, посмотрите имя шейдера и путь к файлу в первой ошибке. В проекте с lilToon 2.4.1 и VRChat SDK 3.10.7 оба сообщения воспроизводились и без Dynamic Folds.</p>
             <p>В копии сцены выберите объект <strong>Dynamic Folds - Garment Patch</strong>. Отключите компонент <strong>Dynamic Folds</strong> и запустите <strong>Build &amp; Test</strong> с исходным материалом. Включите компонент, повторите тест и сравните результат. Если сборка прерывается или одежда стала розовой, отложите загрузку аватара. Для обращения в поддержку сохраните первую ошибку из Console, имя шейдера и версии пакетов.</p>
+          </details>
+          <details id="faq-7" data-names="Generate to preview PhysBones|No PhysBone weights on cloth|PhysBones not moving">
+            <summary>Превью PhysBones просит сгенерировать нормали или складок не видно</summary>
+            <p>После включения или правки PhysBones нажмите «<strong>Сгенерировать нормали</strong>» (или «<strong>Применить и сгенерировать</strong>» во вкладке PhysBones). Если в режиме «<strong>Сжатие ткани</strong>» на одежде нет весов PhysBones, переключитесь на «<strong>Привязка к PhysBone</strong>». Убедитесь, что две привязки не перекрываются на одной стороне. Для привязок при сборке нужен NDMF 1.8 или новее с Animator Services.</p>
+          </details>
+          <details id="faq-8" data-names="Archive Legacy or missing assets">
+            <summary>Архив отмечен как «Без снимка» или сообщает об отсутствующих файлах</summary>
+            <p>«<strong>Без снимка</strong>» означает, что папка была создана до появления метаданных снимков — её всё равно можно открыть, закрепить или удалить. Если файлы архива отсутствуют или не совпадают с мешем, выполните генерацию заново.</p>
           </details>
         </section>
       </article>

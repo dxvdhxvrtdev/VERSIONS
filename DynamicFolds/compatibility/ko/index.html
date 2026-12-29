@@ -6,10 +6,12 @@
   <title>Dynamic Folds · 호환 목록</title>
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../../guide.js?v=7e8358ff5b6c" defer></script>
+  <script src="../../guide.js?v=64ff1604b5de" defer></script>
 
-  <link rel="stylesheet" href="../../manual.css?v=095ba07099c0">
-  <link rel="stylesheet" href="../../compatibility/style.css?v=shaders03">
+  <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
+  <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
+  <link rel="stylesheet" href="../details.css?v=566a48d20b4b">
+  <script src="../details.js?v=102930e97226" defer></script>
 </head>
 <body id="top">
   <header class="mast">
@@ -19,7 +21,8 @@
         <span>dxvd hxvrt</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
       </a>
       <span class="guide-label">호환 목록</span>
-      <div class="df-links"><a class="compat-link roadmap-link" href="../../product/ko/#roadmap">로드맵 <span aria-hidden="true">→</span></a></div>
+      <div class="df-links"><a class="compat-link roadmap-link" href="../../product/ko/#roadmap">로드맵 <span aria-hidden="true">→</span></a>
+        <a class="compat-link report-link" href="../../report/ko/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM3 6l9 7 9-7"/></svg>문제 신고</a></div>
       <nav class="languages" aria-label="언어">
         <a href="../en/" lang="en" hreflang="en">English</a>
         <a href="../ja/" lang="ja" hreflang="ja">日本語</a>
@@ -30,86 +33,161 @@
     </div>
   </header>
   <main class="wrap support">
-    <nav><a href="../../ko/">사용 가이드 ↗</a><a href="../../product/ko/">제품 소개 ↗</a></nav>
-    <p class="overline">Dynamic Folds 1.0.1 · Windows PC</p>
-    <h1>호환 목록</h1>
-    <p class="compat-scope">Dynamic Folds는 사용 요건을 충족하는 다양한 아바타 베이스와 의상, 액세서리에서 작동합니다. 아래에는 지금까지 테스트한 셰이더 버전과 아바타 베이스를 정리했습니다. 목록에 없는 조합에서도 작동할 수 있습니다.</p>
-    <p>사용해 보신 아바타 베이스나 의상, 액세서리의 이름과 작동 결과를 BOOTH 메시지로 알려 주세요. 문제없이 작동했다는 피드백도 목록을 업데이트하는 데 도움이 됩니다.</p>
-    <h2 id="shaders">테스트한 셰이더</h2>
-    <table class="shaders" aria-labelledby="shaders" aria-describedby="recognition">
-      <thead><tr><th scope="col">셰이더</th><th scope="col">테스트한 버전</th><th scope="col">유형</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">lilToon</th><td>2.4.1</td><td>Opaque, Cutout, Transparent (Normal, One Pass, Two Pass)<br>외곽선 사용 여부와 관계없이 지원</td></tr>
-        <tr><th scope="row">lilToon Multi</th><td>2.4.1</td><td>Multi, Multi Cutout, Multi Outline, Multi Outline Transparent, Multi Refraction</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>표준 버전 · 잠기지 않은 기본 머티리얼</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
-        <tr><th scope="row">Poiyomi Pro</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
-        <tr><th scope="row">Poiyomi Toon (Locked)</th><td>9.1.20<sup>*</sup>, 9.2.80</td><td>잠긴 머티리얼</td></tr>
-        <tr><th scope="row">Poiyomi Pro (Locked)</th><td>9.0.30, 9.1.11</td><td>잠긴 머티리얼</td></tr>
-      </tbody>
-    </table>
-    <p class="compat-note" id="recognition">* Locked Toon 9.1.20은 셰이더 인식만 확인했습니다.</p>
-    <p>Dynamic Folds는 Poiyomi 셰이더의 내부 구조를 확인합니다. 구조가 호환되면 다른 버전에서도 작동할 수 있습니다.</p>
-    <p><a href="../../ko/#color-swaps">의상 색상 전환 · NDMF 1.8+</a></p>
-    <h2 id="modes">Poiyomi 머티리얼 모드</h2>
-    <p>호환되는 머티리얼은 잠금을 해제할 필요가 없습니다. 주름을 생성한 후에도 잠금 상태가 유지됩니다.</p>
-    <p>Toon 및 Pro 11.0.59에서는 생성한 뒤 Thry로 결과물을 잠근 상태에서도 테스트했습니다. 처음부터 잠겨 있는 머티리얼은 표의 Locked 항목을 참고하세요. Poiyomi의 Fur, Tessellated, Two Pass, Grab Pass는 지원하지 않습니다.</p>
-    <table class="modes" aria-labelledby="modes" aria-describedby="animate-note">
-      <thead><tr><th scope="col">노멀 모드</th><th scope="col">잠금 해제</th><th scope="col">잠김</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">원본 노멀 + 새 주름</th><td>지원</td><td>지원</td></tr>
-        <tr><th scope="row">생성한 주름만 사용</th><td>지원</td><td>지원</td></tr>
-        <tr><th scope="row">기존 주름 움직이기</th><td>지원<sup>*</sup></td><td>미지원</td></tr>
-      </tbody>
-    </table>
-    <p class="compat-note" id="animate-note">* 기존 주름 움직이기는 호환되는 셰이더 유형에서만 사용할 수 있습니다.</p>
-    <h2 id="avatars">테스트한 아바타 베이스</h2>
-    <p>MANUKA · Moe · Airi · Uruki · SiuSiu</p>
-    <h2 id="environment">테스트 환경</h2>
-    <table class="environment" aria-labelledby="environment">
-      <tbody>
-        <tr><th scope="row">Unity</th><td>2022.3.22f1</td></tr>
-        <tr><th scope="row">VRChat SDK</th><td>3.10.7</td></tr>
-        <tr><th scope="row">ThryEditor</th><td>2.74.4</td></tr>
-        <tr><th scope="row">렌더 파이프라인</th><td>Built-in</td></tr>
-        <tr><th scope="row">플랫폼</th><td>Windows PC</td></tr>
-      </tbody>
-    </table>
-    <h2 id="report">문제 신고 방법</h2>
-    <p>BOOTH의 dxvd hxvrt 상점에 재현 단계, 예상 결과와 실제 결과, Dynamic Folds 및 셰이더 버전을 알려 주세요. 내용을 확인한 JSON 보고서를 첨부하고 필요하면 스크린샷도 함께 보내 주세요.</p>
-    <p><strong>support</strong> 요약에는 마지막 실패 기록과 메시, 마스크, 머티리얼의 상태가 표시됩니다. 초안에서 생성에 실패해도 기존에 저장한 결과는 정상일 수 있습니다. <strong>환경 정보만</strong>을 선택하면 의상 정보가 빠집니다. 48 KiB 제한으로 상세 정보가 생략되면 해당 메시를 선택하고 미리보기를 새로 고치세요.</p>
-    <ol>
-      <li><div><h3>보고서 열기</h3><p>Unity의 Hierarchy에서 Dynamic Folds – Garment Patch를 선택하세요. Inspector에서 ⓘ 옆의 톱니바퀴를 누르고 ‘보고서 미리보기’를 선택하세요.</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="보고서 미리보기">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Inspector</text>
-          <text x="16" y="61">Garment Patch</text>
-          <text x="225" y="62" font-size="21">ⓘ</text><rect x="258" y="38" width="36" height="32" rx="5" fill="#ff459c"/><text x="276" y="62" text-anchor="middle" fill="#111" font-size="23">⚙</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">보고서 미리보기</text>
-        </svg></li>
-      <li><div><h3>미리보기 새로고침</h3><p>문제를 재현하세요. 목록에서 해당 의상의 Garment Patch를 선택하세요. 의상과 무관한 문제라면 ‘환경 정보만’을 선택하세요. ‘미리보기 새로고침’을 누르세요.</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="미리보기 새로고침">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Dynamic Folds</text>
-          <text x="16" y="61">Garment Patch    ▾</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">미리보기 새로고침</text>
-        </svg></li>
-      <li><div><h3>로그 저장하기</h3><p>내용을 확인하고 ‘JSON 로컬 저장’을 누르세요. 바탕 화면 등 저장할 위치를 선택하고 확장자를 .json으로 유지한 채 ‘저장’을 누르세요.</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="JSON 로컬 저장">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Dynamic Folds</text>
-          <text x="16" y="61">{   …   }</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">JSON 로컬 저장</text>
-        </svg></li>
-      <li><div><h3>메시지 보내기</h3><p>BOOTH에 로그인한 뒤 상점의 메시지 창을 열어 저장한 파일을 첨부하세요. JSON 첨부가 안 되면 읽기 전용 공유 링크를 메시지에 넣어 주세요. 보고서는 자동으로 전송되지 않습니다.</p></div></li>
-    </ol>
-    <a class="compat-link" href="https://dxvd-hxvrt.booth.pm/">BOOTH에서 상점 열기 ↗</a>
+    <div class="opening">
+      <div>
+        <p class="overline">Dynamic Folds 1.1.0 · Windows PC</p>
+        <h1>호환 목록</h1>
+        <p class="intro"><strong>아바타 베이스에는 제한이 없습니다.</strong> Gumroad와 Jinxxy의 e-girl 아바타 베이스에서도 Dynamic Folds를 사용할 수 있습니다. 관절을 굽힐 때 생기는 일반 주름에는 PhysBones가 필요하지 않습니다.</p>
+        <nav class="guides" aria-label="관련 페이지"><a href="../../ko/">사용 가이드 ↗</a><a href="../../product/ko/">제품 소개 ↗</a></nav>
+      </div>
+      <figure class="comparison">
+        <div class="stage">
+          <div class="take"><img width="1600" height="900" src="../../assets/off.webp?v=9e397c791962" alt="무릎을 굽힌 상태의 스타킹에 주름을 적용하기 전"><img width="1600" height="900" class="with" src="../../assets/on.webp?v=8670480ea220" alt="같은 자세에서 주름을 적용한 후"></div>
+          <span class="tag off">적용 전</span><span class="tag on">적용 후</span>
+          <span class="divider" aria-hidden="true"><span><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></span>
+          <input type="range" min="0" max="100" value="34" aria-label="무릎의 주름 적용 전후 비교">
+        </div>
+        <figcaption>시연에 사용한 스타킹 · <a class="textlink" href="#stockings">AdamEve桜의 487+Style Stockings ↓</a></figcaption>
+      </figure>
+    </div>
+    <nav class="jumps" aria-label="이 페이지의 목차">
+      <a href="#avatars" aria-current="location">아바타 베이스</a>
+      <a href="#shaders">셰이더</a>
+      <a href="#modes"><span>노멀 맵 모드</span><span>노멀 맵</span></a>
+      <a href="#physbones">PhysBones</a>
+      <a href="#environment">요구 사항</a>
+      <a href="#report">지원</a>
+    </nav>
+    <div class="block" id="avatars">
+      <h2><span aria-hidden="true">01</span>테스트한 아바타 베이스</h2>
+      <p class="desc">아래 <strong>11종의 베이스</strong>로 Unity에서 심층 테스트를 진행했습니다. 목록에 없는 아바타도 <a class="textlink" href="#environment">아바타, 의상 및 셰이더 요구 사항</a>을 충족하면 주름이 적용될 것으로 예상합니다.</p>
+      <div class="bases">
+        <div>
+          <h3>의상 주름 테스트 <small>7종</small></h3>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h6v10l-4 6a2.1 2.1 0 0 1-3.5-2.2l2-4.3L4 3ZM4.3 6H10M14 3h6v10l-4 6a2.1 2.1 0 0 1-3.5-2.2l2-4.3L14 3ZM14.3 6H20"/></svg><strong>MANUKA</strong><span>스타킹, 셔츠, 반바지</span></summary><p>스타킹은 새 패턴을 적용해 다리를 굽혔다가 폈을 때의 주름을 비교했습니다. 셔츠와 반바지에서는 PhysBone 연결 자동 설정을 확인했습니다. 애니메이션을 통한 머티리얼 전환도 테스트했습니다.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.8 3.2 4.7 5 1.8 10.1 6 12.4 7 11v9h10v-9l1 1.4 4.2-2.3L19.3 5l-4.1-1.8a3.3 3.3 0 0 1-6.4 0Z"/></svg><strong>Moe</strong><span>셔츠, 치마, 니삭스, 겉옷</span></summary><p>셔츠에서는 몸의 PhysBone 연결을, 치마에서는 원단 압축을 테스트했습니다. 니삭스와 겉옷은 움직일 때와 멈췄을 때의 주름을 비교했습니다.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h2a2 2 0 1 0 4 0h2l1 4-2 3.5 4.8 9.2Q12 22 4.2 19.7L9 10.5 7 7 8 3ZM9 10.5h6"/></svg><strong>Airi</strong><span>원피스, 반소매, 속옷</span></summary><p>lilToon과 Poiyomi 버전의 아바타에서 원피스의 원단 압축을 확인했습니다. lilToon 버전에서는 반소매, 상체를 굽힐 때의 주름, 속옷의 PhysBone 연결도 테스트했습니다.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.6 3H6.5l-.1 3.5Q6 9 4.5 9.6l2 5L6 20q6 1.4 12 0l-.5-5 2-5Q18 9 17.6 6.5L17.5 3h-2.1c.1 7-6.9 7-6.8 0Z"/></svg><strong>Uruki</strong><span>상의, 타이츠</span></summary><p>미리보기와 생성 후에 C_top의 양쪽 어깨 주름을 확인했습니다. C_top과 C_tights에서는 상체를 기울일 때의 반응을 확인했습니다.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>SiuSiu</strong><span>카디건, 재킷</span></summary><p>카디건의 어깨와 소매를 확인하고 카디건과 재킷에서 상체를 기울일 때의 주름을 테스트했습니다. SiuSiu_Kisekae는 테스트용 복사본을 만들 때 다리 메시를 자르고 합치는 과정도 확인했습니다.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12l2 17-5.7.7L12 10l-2.3 10.7L4 20 6 3Zm0 3h12M12 6v2"/></svg><strong>Sio</strong><span>상의, 바지, 재킷</span></summary><p>상의와 바지에서는 좌우 한 쌍의 연결을, 재킷에서는 원단 압축을 확인했습니다. UV 맵의 좁은 가장자리 처리와 재생성도 따로 테스트했습니다.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>Kirsch</strong><span>소매, 코트</span></summary><p>미리보기와 생성 후에 양쪽 소매의 팔꿈치 주름을 확인했습니다. 코트에서는 원단 압축을 테스트했습니다.</p></details>
+        </div>
+        <div>
+          <h3>PhysBones 자동 설정 및 생성 <small>4종</small></h3>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.8 3.2 4.7 5 1.8 10.1 6 12.4 7 11v9h10v-9l1 1.4 4.2-2.3L19.3 5l-4.1-1.8a3.3 3.3 0 0 1-6.4 0Z"/></svg><strong>Chocolat</strong><span>셔츠</span></summary><p>셔츠에서 PhysBone 연결 2개를 테스트했습니다.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h2a2 2 0 1 0 4 0h2l1 4-2 3.5 4.8 9.2Q12 22 4.2 19.7L9 10.5 7 7 8 3ZM9 10.5h6"/></svg><strong>MAYO</strong><span>원피스, 반바지</span></summary><p>원피스의 원단 압축과 반바지의 PhysBone 연결 2개를 확인했습니다.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4h10l.5 3L22 19Q12 21 2 19L6.5 7 7 4Zm-.5 3h11M10 7 8 19.4M14 7l2 12.4"/></svg><strong>Shinano</strong><span>치마</span></summary><p>치마에서 원단 압축을 확인했습니다.</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>Galnera</strong><span>기본 의상, 코트</span></summary><p>기본 의상의 PhysBone 연결 4개와 코트의 원단 압축을 확인했습니다.</p></details>
+          <div class="missing">
+          <h4>사용 중인 베이스가 목록에 없나요?</h4>
+          <p>Unity에서 팔꿈치나 무릎을 굽혀 보세요. 접히는 곳에서 원단이 압축된다면 같은 자세에서 주름을 껐다 켜며 비교해 보세요.</p>
+          <a class="textlink" href="#environment">의상 요구 사항 ↓</a>
+          </div>
+        </div>
+      </div>
+      <p class="smallprint">두 그룹을 합쳐 베이스 9종에서 의상과 프리팹 17가지 조합으로 자동 설정과 생성을 테스트했습니다. 아바타를 업로드하기 전에 VRChat SDK에서 <strong>Build &amp; Test</strong>를 실행하세요.</p>
+      <div id="stockings" role="region" aria-labelledby="stockings-title">
+        <div>
+          <p class="overline">시연에 사용한 스타킹</p>
+          <h3 id="stockings-title">487+Style Stockings</h3>
+          <a class="textlink" href="https://booth.pm/en/items/6407457">AdamEve桜의 BOOTH 상품 페이지 ↗</a>
+          <p class="credit">스타킹은 별도 판매 상품입니다.</p>
+        </div>
+        <div class="proof">
+          <p>Dynamic Folds는 이 스타킹의 lilToon_FresnelAlphaEx 셰이더를 직접 지원합니다. 원단의 질감을 유지하려면 <b>‘원본 노멀 + 새 주름’(Keep)</b>을 선택하세요. 원본 노멀 맵을 사용하지 않으려면 ‘생성한 주름만 사용’(FoldsOnly)을 선택하세요.</p>
+          <p>1.1.0에서는 <strong>프리팹 17개</strong>의 기본 머티리얼을 테스트했습니다. 두 모드 모두 <strong>머티리얼 슬롯 34개 전체</strong>가 셰이더를 직접 교체할 필요 없이 검사를 통과했습니다.</p>
+          <p>두 모드 모두 <b>lilToon_FresnelAlphaEx의 Transparent 버전</b>에서 사용할 수 있습니다. ‘기존 주름 움직이기’(DynamicExisting)에는 Opaque 버전(외곽선 유무 무관)과 적합한 노멀 맵이 필요합니다.</p>
+        </div>
+        <details>
+          <summary>어떤 아바타에서 빌드를 테스트했나요? MANUKA에서 주의할 점은 무엇인가요?</summary>
+          <p>1.0.1에서는 MANUKA, Airi, Chocolat에서 Keep 모드로 주름을 생성하고 Modular Avatar와 NDMF로 빌드했습니다. 세 베이스 모두 머티리얼 슬롯 2개에 주름이 생성되었습니다.</p>
+          <p>빌드 후 MANUKA의 스타킹이 거의 보이지 않으면 의상 메뉴와 블렌드 셰이프 <b>Shrink_stocking (default)</b> 값을 확인하세요. 테스트에서는 이 값이 100이면 Dynamic Folds 없이도 스타킹이 보이지 않았습니다.</p>
+        </details>
+      </div>
+    </div>
+    <div class="block" id="shaders">
+      <h2><span aria-hidden="true">02</span>테스트한 셰이더</h2>
+      <p class="desc">의상 머티리얼 설정에서 셰이더와 버전을 확인하세요. 일부 셰이더에서는 사용할 수 있는 노멀 맵 모드가 제한됩니다.</p>
+      <div class="shader-pick" role="group" aria-label="셰이더 종류">
+        <button type="button" aria-pressed="true" data-family="lil" aria-controls="liltoon">lilToon</button>
+        <button type="button" aria-pressed="false" data-family="poi" aria-controls="poiyomi">Poiyomi Toon 및 Pro</button>
+      </div>
+      <div id="liltoon" data-panel="lil">
+      <h3 class="sr">lilToon 2.4.1</h3>
+      <table class="shaders" aria-label="테스트한 lilToon 셰이더">
+        <thead><tr><th scope="col">셰이더</th><th scope="col">버전</th><th scope="col">세부 유형 및 모드</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">lilToon Standard</th><td>2.4.1</td><td>Opaque, Cutout, Transparent(Normal, One Pass, Two Pass). 각각 외곽선이 있는 버전과 없는 버전을 확인했습니다.</td></tr>
+          <tr><th scope="row">Tessellation</th><td>2.4.1</td><td>Opaque, Cutout, 위의 Transparent 3종. 각각 외곽선이 있는 버전과 없는 버전을 확인했습니다.</td></tr>
+          <tr><th scope="row">Lite</th><td>2.4.1</td><td>Opaque, Cutout, Transparent 3종의 외곽선 유무에 따른 모든 버전과 Overlay, Overlay One Pass를 확인했습니다. 지원 모드는 <b>Keep</b> 및 <b>FoldsOnly</b>입니다.</td></tr>
+          <tr><th scope="row">Multi</th><td>2.4.1</td><td>Multi Fur와 Multi Gem은 생성 및 컴파일을 확인했습니다. 1.0.1에서는 Multi, Multi Cutout, Multi Outline, Multi Outline Transparent, Multi Refraction을 테스트했습니다.</td></tr>
+          <tr><th scope="row">기타</th><td>2.4.1</td><td>Fur, Fur Cutout, Fur Two Pass, Gem, Refraction Blur, Overlay, Overlay One Pass.</td></tr>
+        </tbody>
+      </table>
+      <div class="aside-text"><p>셰이더 <b>lilToon_FresnelAlphaEx</b>의 Opaque 버전은 Keep과 DynamicExisting에서 컴파일을 확인했습니다. 투명 머티리얼은 Keep이나 FoldsOnly를 선택하세요. <a class="textlink" href="#stockings">487+Style Stockings 예시 ↑</a></p></div>
+      <details><summary>ID Mask에는 어떤 채널을 사용할 수 있나요?</summary><p>ID Mask에는 UV0~UV3을 선택하세요. UV4는 DynamicExisting에서만 사용할 수 있습니다. UV5~UV7은 이미 사용 중입니다. 이음새를 보정할 때 정점을 추가할 필요가 없다면 VertexID를 사용할 수 있습니다.</p></details>
+      </div>
+      <div id="poiyomi" data-panel="poi">
+        <h3 class="sr">Poiyomi Toon 및 Pro</h3>
+        <p class="aside-text">Poiyomi <b>56가지 유형</b>에서 세 가지 노멀 맵 모드별로 Dynamic Folds가 머티리얼을 인식하는지 확인했습니다. Toon 9.3.67, 10.0.32, 11.0.59와 Pro 11.0.59에서는 소매 렌더링도 비교했습니다. 다른 빌드의 호환성은 셰이더 구조에 따라 달라집니다.</p>
+        <table class="shaders" aria-label="테스트한 Poiyomi 셰이더">
+          <thead><tr><th scope="col">셰이더</th><th scope="col">버전</th><th scope="col">테스트한 유형</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Early Outline, World, Two Pass, Grab Pass, Lil Fur, Lil Fur Two Pass.</td></tr>
+            <tr><th scope="row">Poiyomi Pro</th><td>9.3.67</td><td>Standard, Early Outline, World, Two Pass, Grab Pass, Lil Fur, Lil Fur Two Pass.</td></tr>
+            <tr><th scope="row">Poiyomi Pro</th><td>10.0.32, 11.0.59</td><td>Standard, Early Outline, World, Two Pass, Self Grab, Lil Fur, Lil Fur Two Pass, Fur, World Fur, Tessellated, ShatterWave, Geom.<br>추가로 <b>10.0.32</b>에서는 Wireframe과 Triplanar Projection을, <b>11.0.59</b>에서는 Triple Outline과 Projection을 테스트했습니다.</td></tr>
+            <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>1.0.1에서 잠금을 해제한 기본 Standard 머티리얼을 테스트했습니다.</td></tr>
+          </tbody>
+        </table>
+        <div class="alert"><p><b>Pro 10.0.32와 11.0.59의 Grab Pass는 Dynamic Folds와 호환되지 않습니다.</b> Raymarching이 UV6~UV8 채널을 사용합니다. 셰이더를 바꿀 수 있다면 Pro Self Grab, Toon Grab Pass 또는 Standard를 사용해 보세요.</p></div>
+        <details><summary>다른 Pro 셰이더에는 어떤 제한이 있나요?</summary><p>Pro 9.3.67에서는 Fur, World Fur, Tessellated, Tessellated Geom, ShatterWave, Wireframe, Geom을 사용할 수 없습니다. Lil Fur와 Lil Fur Two Pass는 따로 테스트했으며 위의 호환 목록에 포함되어 있습니다.</p><p>테스트한 Pro 버전에서 Particle, Two Pass Particle, Geometric Dissolve, Tessellated Geometric Dissolve는 사용할 수 없습니다. Pro Tessellated Geom 10.0.32와 11.0.59는 코드 구조만 확인했으며, 생성 및 렌더링은 아직 검증하지 않았습니다.</p></details>
+        <details><summary>Thry에서 머티리얼을 잠갔다면 어떻게 해야 하나요?</summary><p>호환되는 Poiyomi 머티리얼은 잠긴 상태로 Keep과 FoldsOnly를 사용할 수 있습니다. DynamicExisting을 사용하려면 머티리얼을 복제한 뒤 복사본의 잠금을 해제하세요.</p><p>1.1.0에서는 잠긴 Toon 9.1.20과 Pro 9.1.11 머티리얼로 Keep을 테스트했습니다. 이전 버전에서는 잠긴 Toon 9.2.80과 Pro 9.0.30 및 9.1.11에서 두 생성 모드를 모두 테스트했습니다.</p><p>잠긴 Pro Fur, Pro Particle, Pro Geom에서는 주름을 생성할 수 없습니다. 생성 후 결과물을 잠그는 경우는 따로 테스트합니다. Pro 11.0.59에서는 Thry로 잠근 뒤에도 PhysBone 연결이 작동하는지 확인했습니다.</p></details>
+      </div>
+    </div>
+    <div class="block" id="modes">
+      <h2><span aria-hidden="true">03</span>노멀 맵 모드</h2>
+      <p class="desc">Dynamic Folds는 노멀 맵으로 표면의 음영을 바꾸며 옷의 실루엣은 그대로 유지합니다. 원단의 움직임과 충돌은 아바타 설정에 따라 달라집니다.</p>
+      <div class="features">
+        <div><h3>원본 노멀 + 새 주름</h3><b>Keep</b><p>봉제선과 원단의 짜임을 살리면서 새 주름을 더합니다. 이 모드부터 사용해 보세요.</p></div>
+        <div><h3>생성한 주름만 사용</h3><b>FoldsOnly</b><p>원본 노멀 맵을 사용하지 않고 새로 생성한 주름만 표시합니다.</p></div>
+        <div><h3>기존 주름 움직이기</h3><b>DynamicExisting</b><p>원본 노멀 맵의 굴곡을 활용합니다. 적합한 주름이 있는 노멀 맵을 활성화하고 호환 셰이더를 사용하세요. Poiyomi는 머티리얼 복사본의 잠금을 해제하세요.</p></div>
+      </div>
+      <div class="alert"><p>PhysBones에 반응하는 주름을 만들거나 마스크를 칠하려면 <b>Keep</b> 또는 <b>FoldsOnly</b>를 선택하세요. lilToon Lite와 호환되는 잠긴 Poiyomi 머티리얼에서도 이 두 모드를 사용할 수 있습니다.</p></div>
+    </div>
+    <div class="block" id="physbones">
+      <h2><span aria-hidden="true">04</span>PhysBones와 NDMF가 필요한 경우</h2>
+      <p class="desc">PhysBones 반응은 기본적으로 꺼져 있습니다. 아바타에 PhysBones가 이미 설정되어 있다면 그 움직임을 두 가지 방식으로 활용할 수 있습니다.</p>
+      <div class="features">
+        <div><h3>원단 압축</h3><b>NDMF 불필요</b><p>PhysBone의 웨이트가 이미 적용된 치마, 원피스, 코트에 적합합니다. 원단이 압축되는 부분에 주름이 생깁니다.</p></div>
+        <div><h3>PhysBone 연결</h3><b>Animator Services가 포함된 NDMF 1.8 이상</b><p>몸에 밀착되는 옷의 주름이 PhysBone의 기울기에 따라 달라집니다. 메시 하나에 최대 4개까지 연결할 수 있습니다.</p></div>
+      </div>
+      <p class="aside-text">애니메이션으로 의상 머티리얼을 바꿀 때도 주름을 유지하려면 Animator Services가 포함된 NDMF 1.8 이상이 필요합니다. 아바타나 의상에 Modular Avatar가 필요하다면 함께 설치하세요.</p>
+      <a class="textlink" href="../../ko/#color-swaps">의상 색상 전환 ↗</a>
+    </div>
+    <div class="block" id="environment">
+      <h2><span aria-hidden="true">05</span>요구 사항 및 테스트 환경</h2>
+      <div class="features">
+        <div><h3>아바타와 의상</h3><p>Humanoid Animator가 있는 아바타와 SkinnedMeshRenderer가 있는 의상이 필요합니다. 메시에 본 웨이트, 노멀, UV0이 있고 Unity에서 메시 데이터를 읽을 수 있는지 확인하세요. 의상에 사용된 셰이더도 설치하세요. 원단이 본 하나만 따라 움직이는 부분에는 주름이 거의 보이지 않을 수 있습니다.</p></div>
+        <div><h3>플랫폼</h3><p>Unity Built-in Render Pipeline을 사용하는 Windows PC용 VRChat을 지원합니다. Quest에서는 Link 또는 Air Link를 통해 PC 버전 VRChat을 이용할 수 있습니다. Quest 단독 실행과 Android는 지원하지 않습니다.</p></div>
+      </div>
+      <h3 class="subhead">1.1.0 테스트에 사용한 버전</h3>
+      <p class="aside-text">Unity 2022.3.22f1 · Built-in Render Pipeline · Direct3D 11 · Windows PC<br>VRChat SDK Base 및 Avatars 3.10.7</p>
+      <table class="systems" aria-label="패키지 버전">
+        <thead><tr><th scope="col">패키지</th><th scope="col">테스트 프로젝트</th><th scope="col">개발 프로젝트</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">NDMF</th><td>1.15.3</td><td>1.15.4</td></tr>
+          <tr><th scope="row">Modular Avatar</th><td>1.20.0-rc.0</td><td>1.20.2</td></tr>
+          <tr><th scope="row">ThryEditor</th><td>2.74.4</td><td>3.0.0</td></tr>
+          <tr><th scope="row">Light Volumes</th><td>3.0.1</td><td>3.0.1</td></tr>
+        </tbody>
+      </table>
+      <p class="smallprint">테스트에 사용한 버전입니다. 의상을 설치할 때는 제작자가 안내한 패키지를 설치하세요.</p>
+    </div>
+    <div class="block" id="report">
+      <h2><span aria-hidden="true">06</span>지원</h2>
+      <p class="desc">BOOTH에서 메시지를 보내 주세요. 필요하면 스크린샷과 로그도 첨부해 주세요.</p>
+      <a class="compat-link" href="../../report/ko/index.html">문제 신고 →</a>
+    </div>
   </main>
   <footer>
     <div class="wrap colophon">

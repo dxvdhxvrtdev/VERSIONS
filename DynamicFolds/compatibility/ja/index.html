@@ -6,10 +6,12 @@
   <title>Dynamic Folds · 対応一覧</title>
   <link rel="icon" type="image/png" href="../../assets/heart.png">
   <link rel="preload" href="../../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../../guide.js?v=7e8358ff5b6c" defer></script>
+  <script src="../../guide.js?v=64ff1604b5de" defer></script>
 
-  <link rel="stylesheet" href="../../manual.css?v=095ba07099c0">
-  <link rel="stylesheet" href="../../compatibility/style.css?v=shaders03">
+  <link rel="stylesheet" href="../../manual.css?v=d8d259ed3423">
+  <link rel="stylesheet" href="../../compatibility/style.css?v=9efbf01b8bc0">
+  <link rel="stylesheet" href="../details.css?v=566a48d20b4b">
+  <script src="../details.js?v=102930e97226" defer></script>
 </head>
 <body id="top">
   <header class="mast">
@@ -19,7 +21,8 @@
         <span>dxvd hxvrt</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
       </a>
       <span class="guide-label">対応一覧</span>
-      <div class="df-links"><a class="compat-link roadmap-link" href="../../product/ja/#roadmap">ロードマップ <span aria-hidden="true">→</span></a></div>
+      <div class="df-links"><a class="compat-link roadmap-link" href="../../product/ja/#roadmap">ロードマップ <span aria-hidden="true">→</span></a>
+        <a class="compat-link report-link" href="../../report/ja/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM3 6l9 7 9-7"/></svg>不具合報告</a></div>
       <nav class="languages" aria-label="言語">
         <a href="../en/" lang="en" hreflang="en">English</a>
         <a href="../ja/" lang="ja" hreflang="ja" aria-current="page">日本語</a>
@@ -30,86 +33,161 @@
     </div>
   </header>
   <main class="wrap support">
-    <nav><a href="../../ja/">使い方ガイド ↗</a><a href="../../product/ja/">商品紹介 ↗</a></nav>
-    <p class="overline">Dynamic Folds 1.0.1 · Windows PC</p>
-    <h1>対応一覧</h1>
-    <p class="compat-scope">Dynamic Folds は、動作要件を満たすさまざまなアバター素体、衣装、アクセサリーに対応しています。これまでに動作を確認したシェーダーのバージョンとアバター素体を以下にまとめました。一覧にない組み合わせでも動作する場合があります。</p>
-    <p>お使いの素体や衣装、アクセサリーの名前と動作状況を BOOTH のメッセージでお知らせください。問題なく使えたというご報告も、一覧の更新に役立ちます。</p>
-    <h2 id="shaders">確認済みのシェーダー</h2>
-    <table class="shaders" aria-labelledby="shaders" aria-describedby="recognition">
-      <thead><tr><th scope="col">シェーダー</th><th scope="col">確認済みバージョン</th><th scope="col">種類</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">lilToon</th><td>2.4.1</td><td>Opaque, Cutout, Transparent (Normal, One Pass, Two Pass)<br>アウトラインの有無を問わず対応</td></tr>
-        <tr><th scope="row">lilToon Multi</th><td>2.4.1</td><td>Multi, Multi Cutout, Multi Outline, Multi Outline Transparent, Multi Refraction</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>標準版（ベースはロックなし）</td></tr>
-        <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
-        <tr><th scope="row">Poiyomi Pro</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard, Outline Early</td></tr>
-        <tr><th scope="row">Poiyomi Toon (Locked)</th><td>9.1.20<sup>*</sup>, 9.2.80</td><td>ロック済みマテリアル</td></tr>
-        <tr><th scope="row">Poiyomi Pro (Locked)</th><td>9.0.30, 9.1.11</td><td>ロック済みマテリアル</td></tr>
-      </tbody>
-    </table>
-    <p class="compat-note" id="recognition">* Locked Toon 9.1.20 はシェーダーの認識のみ確認済みです。</p>
-    <p>Dynamic Folds は Poiyomi のシェーダーの内部構造を確認します。構造に互換性があれば、ほかのバージョンでも動作する場合があります。</p>
-    <p><a href="../../ja/#color-swaps">衣装の色を切り替える · NDMF 1.8+</a></p>
-    <h2 id="modes">Poiyomi のマテリアルとモード</h2>
-    <p>対応するマテリアルはロックを解除せずに使用できます。シワを生成した後もロックは維持されます。</p>
-    <p>Toon と Pro 11.0.59 では、生成後に Thry でロックした状態でも動作を確認しました。生成前からロックされているマテリアルについては表の Locked の行をご覧ください。Poiyomi の Fur、Tessellated、Two Pass、Grab Pass は対象外です。</p>
-    <table class="modes" aria-labelledby="modes" aria-describedby="animate-note">
-      <thead><tr><th scope="col">ノーマルのモード</th><th scope="col">ロックなし</th><th scope="col">ロック済み</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">元のノーマル＋新しいシワ</th><td>対応</td><td>対応</td></tr>
-        <tr><th scope="row">生成したシワのみ</th><td>対応</td><td>対応</td></tr>
-        <tr><th scope="row">既存のシワを動かす</th><td>対応<sup>*</sup></td><td>非対応</td></tr>
-      </tbody>
-    </table>
-    <p class="compat-note" id="animate-note">* 「既存のシワを動かす」は対応する種類のシェーダーでのみ使用できます。</p>
-    <h2 id="avatars">動作確認済みのアバター素体</h2>
-    <p>MANUKA · Moe · Airi · Uruki · SiuSiu</p>
-    <h2 id="environment">動作確認環境</h2>
-    <table class="environment" aria-labelledby="environment">
-      <tbody>
-        <tr><th scope="row">Unity</th><td>2022.3.22f1</td></tr>
-        <tr><th scope="row">VRChat SDK</th><td>3.10.7</td></tr>
-        <tr><th scope="row">ThryEditor</th><td>2.74.4</td></tr>
-        <tr><th scope="row">レンダーパイプライン</th><td>Built-in</td></tr>
-        <tr><th scope="row">プラットフォーム</th><td>Windows PC</td></tr>
-      </tbody>
-    </table>
-    <h2 id="report">不具合の報告方法</h2>
-    <p>BOOTH の dxvd hxvrt ショップまで、操作手順、期待した結果、実際の結果、Dynamic Folds とシェーダーのバージョンをお知らせください。内容を確認した JSON レポートと、必要に応じてスクリーンショットを添付してください。</p>
-    <p><strong>support</strong> 欄には直近の失敗とメッシュ、マスク、マテリアルの状態が表示されます。下書きからの生成に失敗しても、保存済みの結果は有効な場合があります。「<strong>環境情報のみ</strong>」には衣装の情報が含まれません。48 KiB の上限で詳細が省略された場合は、該当するメッシュを選択してプレビューを更新してください。</p>
-    <ol>
-      <li><div><h3>レポートを開く</h3><p>Unity の Hierarchy で「Dynamic Folds – Garment Patch」を選択します。Inspector の ⓘ の横にある歯車をクリックし、「レポートを表示」を選びます。</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="レポートを表示">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Inspector</text>
-          <text x="16" y="61">Garment Patch</text>
-          <text x="225" y="62" font-size="21">ⓘ</text><rect x="258" y="38" width="36" height="32" rx="5" fill="#ff459c"/><text x="276" y="62" text-anchor="middle" fill="#111" font-size="23">⚙</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">レポートを表示</text>
-        </svg></li>
-      <li><div><h3>プレビューを更新する</h3><p>不具合を再現します。一覧から該当する衣装の Garment Patch を選びます。衣装に関係しない場合は「環境情報のみ」を選び、「プレビュー更新」をクリックします。</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="プレビュー更新">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Dynamic Folds</text>
-          <text x="16" y="61">Garment Patch    ▾</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">プレビュー更新</text>
-        </svg></li>
-      <li><div><h3>ログを保存する</h3><p>内容を確認し、「JSON をローカルに保存」をクリックします。デスクトップなどの保存先を選び、拡張子は .json のまま「保存」をクリックします。</p></div>
-        <svg viewBox="0 0 310 134" role="img" aria-label="JSON をローカルに保存">
-          <rect width="310" height="134" rx="8" fill="#282828"/>
-          <path d="M0 33H310" stroke="#111"/>
-          <text x="16" y="22">Dynamic Folds</text>
-          <text x="16" y="61">{   …   }</text>
-          <rect x="16" y="82" width="278" height="36" rx="5" fill="#414141" stroke="#ff459c" stroke-width="2"/>
-          <text x="155" y="105" text-anchor="middle">JSON をローカルに保存</text>
-        </svg></li>
-      <li><div><h3>メッセージを送る</h3><p>BOOTH にログインし、ショップのメッセージ画面を開きます。報告に保存したファイルを添付してください。JSON を添付できない場合は、閲覧専用の共有リンクを記載してください。レポートは自動送信されません。</p></div></li>
-    </ol>
-    <a class="compat-link" href="https://dxvd-hxvrt.booth.pm/">BOOTH でショップを開く ↗</a>
+    <div class="opening">
+      <div>
+        <p class="overline">Dynamic Folds 1.1.0 · Windows PC</p>
+        <h1>対応一覧</h1>
+        <p class="intro"><strong>アバターの素体に制限はありません。</strong>Gumroad や Jinxxy で販売されている e-girl 系の素体でも使えます。関節を曲げたときのシワには PhysBones は不要です。</p>
+        <nav class="guides" aria-label="関連ページ"><a href="../../ja/">使い方 ↗</a><a href="../../product/ja/">商品紹介 ↗</a></nav>
+      </div>
+      <figure class="comparison">
+        <div class="stage">
+          <div class="take"><img width="1600" height="900" src="../../assets/off.webp?v=9e397c791962" alt="シワを付けずに膝を曲げたときのストッキング"><img width="1600" height="900" class="with" src="../../assets/on.webp?v=8670480ea220" alt="同じポーズでシワを付けたストッキング"></div>
+          <span class="tag off">シワなし</span><span class="tag on">シワあり</span>
+          <span class="divider" aria-hidden="true"><span><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></span>
+          <input type="range" min="0" max="100" value="34" aria-label="膝のシワの有無を比較">
+        </div>
+        <figcaption>デモで使用したストッキング · <a class="textlink" href="#stockings">AdamEve桜 の 487+Style Stockings ↓</a></figcaption>
+      </figure>
+    </div>
+    <nav class="jumps" aria-label="このページの目次">
+      <a href="#avatars" aria-current="location">素体</a>
+      <a href="#shaders">シェーダー</a>
+      <a href="#modes"><span>ノーマルマップ</span><span>ノーマル</span></a>
+      <a href="#physbones">PhysBones</a>
+      <a href="#environment">動作環境</a>
+      <a href="#report">サポート</a>
+    </nav>
+    <div class="block" id="avatars">
+      <h2><span aria-hidden="true">01</span>動作確認済みの素体</h2>
+      <p class="desc">以下の<strong>11種類の素体</strong>で Unity 上の詳しいテストを行いました。ほかのアバターでも、<a class="textlink" href="#environment">アバター・衣装・シェーダーの条件</a>を満たしていればシワが付くはずです。</p>
+      <div class="bases">
+        <div>
+          <h3>衣装のシワ <small>7種類</small></h3>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h6v10l-4 6a2.1 2.1 0 0 1-3.5-2.2l2-4.3L4 3ZM4.3 6H10M14 3h6v10l-4 6a2.1 2.1 0 0 1-3.5-2.2l2-4.3L14 3ZM14.3 6H20"/></svg><strong>MANUKA</strong><span>ストッキング、シャツ、ショートパンツ</span></summary><p>ストッキングで膝を曲げたときと伸ばしたときの新しいシワのパターンを比較しました。シャツとショートパンツでは PhysBone との連動の自動設定を確認しました。アニメーションによるマテリアルの切り替えもテストしています。</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.8 3.2 4.7 5 1.8 10.1 6 12.4 7 11v9h10v-9l1 1.4 4.2-2.3L19.3 5l-4.1-1.8a3.3 3.3 0 0 1-6.4 0Z"/></svg><strong>Moe</strong><span>シャツ、スカート、ハイソックス、アウター</span></summary><p>シャツで体の PhysBone との連動、スカートで「生地の圧縮」を確認しました。ハイソックスとアウターは、動いているときと静止時のシワを比較しました。</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h2a2 2 0 1 0 4 0h2l1 4-2 3.5 4.8 9.2Q12 22 4.2 19.7L9 10.5 7 7 8 3ZM9 10.5h6"/></svg><strong>Airi</strong><span>ワンピース、半袖、下着</span></summary><p>lilToon 版と Poiyomi 版のワンピースで「生地の圧縮」を確認しました。lilToon 版では、半袖のシワ、上体を曲げたときの反応、下着の PhysBone との連動も確認しました。</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.6 3H6.5l-.1 3.5Q6 9 4.5 9.6l2 5L6 20q6 1.4 12 0l-.5-5 2-5Q18 9 17.6 6.5L17.5 3h-2.1c.1 7-6.9 7-6.8 0Z"/></svg><strong>Uruki</strong><span>トップス、タイツ</span></summary><p>C_top の両肩のシワをプレビューと生成後に確認しました。C_top と C_tights では上体を傾けたときの反応もテストしました。</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>SiuSiu</strong><span>カーディガン、ジャケット</span></summary><p>カーディガンの肩と袖を確認し、カーディガンとジャケットで上体を傾けたときのシワをテストしました。SiuSiu_Kisekae ではテスト用コピーの作成時に脚のメッシュを切り取って結合する処理も確認しました。</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12l2 17-5.7.7L12 10l-2.3 10.7L4 20 6 3Zm0 3h12M12 6v2"/></svg><strong>Sio</strong><span>トップス、パンツ、ジャケット</span></summary><p>トップスとパンツでは左右ペアの連動、ジャケットでは「生地の圧縮」を確認しました。UV 展開図の細い縁の処理と再生成もテストしました。</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>Kirsch</strong><span>袖、コート</span></summary><p>両肘の袖のシワをプレビューと生成後に確認しました。コートでは「生地の圧縮」をテストしました。</p></details>
+        </div>
+        <div>
+          <h3>PhysBones の自動設定と生成 <small>4種類</small></h3>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.8 3.2 4.7 5 1.8 10.1 6 12.4 7 11v9h10v-9l1 1.4 4.2-2.3L19.3 5l-4.1-1.8a3.3 3.3 0 0 1-6.4 0Z"/></svg><strong>Chocolat</strong><span>シャツ</span></summary><p>シャツの2か所で連動を確認しました。</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h2a2 2 0 1 0 4 0h2l1 4-2 3.5 4.8 9.2Q12 22 4.2 19.7L9 10.5 7 7 8 3ZM9 10.5h6"/></svg><strong>MAYO</strong><span>ワンピース、ショートパンツ</span></summary><p>ワンピースで「生地の圧縮」、ショートパンツの2か所で連動を確認しました。</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4h10l.5 3L22 19Q12 21 2 19L6.5 7 7 4Zm-.5 3h11M10 7 8 19.4M14 7l2 12.4"/></svg><strong>Shinano</strong><span>スカート</span></summary><p>スカートで「生地の圧縮」を確認しました。</p></details>
+          <details class="base"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3 5 5 1.9 17.6l3.6 1.1L7 12l-.6 8.5h11.2L17 12l1.5 6.7 3.6-1.1L19 5l-4-2H9Zm0 0 3 8 3-8m-3 8v9M7 16l2.4-1.5M17 16l-2.4-1.5"/></svg><strong>Galnera</strong><span>衣装一式、コート</span></summary><p>基本衣装の4か所で連動を、コートで「生地の圧縮」を確認しました。</p></details>
+          <div class="missing">
+          <h4>お使いの素体が一覧にない場合</h4>
+          <p>Unity で肘や膝を曲げてみてください。関節の内側で生地が縮む場合は、同じポーズでシワの表示を切り替えて比べます。</p>
+          <a class="textlink" href="#environment">衣装の条件 ↓</a>
+          </div>
+        </div>
+      </div>
+      <p class="smallprint">両グループを合わせて、9種類の素体、衣装とプレハブの組み合わせ17通りで自動設定と生成をテストしました。アバターをアップロードする前に、VRChat SDK の <strong>Build &amp; Test</strong> で動作を確認してください。</p>
+      <div id="stockings" role="region" aria-labelledby="stockings-title">
+        <div>
+          <p class="overline">デモで使用したストッキング</p>
+          <h3 id="stockings-title">487+Style Stockings</h3>
+          <a class="textlink" href="https://booth.pm/en/items/6407457">AdamEve桜 の商品ページ（BOOTH）↗</a>
+          <p class="credit">ストッキングは別売りです。</p>
+        </div>
+        <div class="proof">
+          <p>Dynamic Folds はストッキングのシェーダー lilToon_FresnelAlphaEx に直接対応しています。生地の質感を残すには<b>「元のノーマル＋新しいシワ」（Keep）</b>を、元のノーマルマップを使わない場合は「生成したシワのみ」（FoldsOnly）を選んでください。</p>
+          <p>1.1.0 では、<strong>17個のプレハブ</strong>を付属のマテリアルのままテストしました。どちらのモードでも、<strong>全34マテリアルスロット</strong>がシェーダーを手動で変更せずにチェックを通過しました。</p>
+          <p>この2つのモードは<b>半透明の lilToon_FresnelAlphaEx</b>でも使えます。「既存のシワを動かす」（DynamicExisting）には Opaque 版（輪郭線の有無は不問）と、シワの凹凸が入ったノーマルマップが必要です。</p>
+        </div>
+        <details>
+          <summary>ビルドを確認した素体と MANUKA での注意点</summary>
+          <p>1.0.1 では MANUKA、Airi、Chocolat で Keep による生成と Modular Avatar・NDMF を使ったビルドもテストしました。どの素体でも、両方のマテリアルスロットにシワを生成できました。</p>
+          <p>MANUKA でビルド後にストッキングがほとんど見えない場合は、衣装メニューとブレンドシェイプの <b>Shrink_stocking (default)</b> を確認してください。テストでは、値が 100 だと Dynamic Folds を使わなくてもストッキングが隠れました。</p>
+        </details>
+      </div>
+    </div>
+    <div class="block" id="shaders">
+      <h2><span aria-hidden="true">02</span>動作確認済みのシェーダー</h2>
+      <p class="desc">衣装のマテリアル設定でシェーダー名とバージョンを確認してください。種類によっては使えるノーマルマップのモードが限られます。</p>
+      <div class="shader-pick" role="group" aria-label="シェーダーの種類">
+        <button type="button" aria-pressed="true" data-family="lil" aria-controls="liltoon">lilToon</button>
+        <button type="button" aria-pressed="false" data-family="poi" aria-controls="poiyomi">Poiyomi Toon / Pro</button>
+      </div>
+      <div id="liltoon" data-panel="lil">
+      <h3 class="sr">lilToon 2.4.1</h3>
+      <table class="shaders" aria-label="テスト済みの lilToon">
+        <thead><tr><th scope="col">シェーダー</th><th scope="col">バージョン</th><th scope="col">種類とモード</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">lilToon Standard</th><td>2.4.1</td><td>Opaque、Cutout、Transparent（Normal、One Pass、Two Pass）。いずれも輪郭線あり・なしの両方を確認しました。</td></tr>
+          <tr><th scope="row">Tessellation</th><td>2.4.1</td><td>Opaque、Cutout、上記3種類の Transparent。いずれも輪郭線あり・なしの両方を確認しました。</td></tr>
+          <tr><th scope="row">Lite</th><td>2.4.1</td><td>Opaque、Cutout、3種類の Transparent（輪郭線あり・なし）、Overlay、Overlay One Pass。対応モードは <b>Keep</b> と <b>FoldsOnly</b> です。</td></tr>
+          <tr><th scope="row">Multi</th><td>2.4.1</td><td>Multi Fur と Multi Gem で生成とコンパイルを確認しました。1.0.1 では Multi、Multi Cutout、Multi Outline、Multi Outline Transparent、Multi Refraction をテストしました。</td></tr>
+          <tr><th scope="row">その他</th><td>2.4.1</td><td>Fur、Fur Cutout、Fur Two Pass、Gem、Refraction Blur、Overlay、Overlay One Pass。</td></tr>
+        </tbody>
+      </table>
+      <div class="aside-text"><p>また、<b>lilToon_FresnelAlphaEx</b> の Opaque 版では Keep と DynamicExisting でコンパイルを確認しました。半透明マテリアルには Keep または FoldsOnly をお使いください。<a class="textlink" href="#stockings">487+Style Stockings の例 ↑</a></p></div>
+      <details><summary>ID Mask に使えるチャンネルは？</summary><p>ID Mask には UV0～UV3 をお使いください。UV4 は DynamicExisting でのみ使用可能です。UV5～UV7 は使用済みです。縫い目の補正で頂点を追加する必要がない場合は VertexID も使えます。</p></details>
+      </div>
+      <div id="poiyomi" data-panel="poi">
+        <h3 class="sr">Poiyomi Toon / Pro</h3>
+        <p class="aside-text">Poiyomi の<b>56種類のシェーダー</b>について、3つのノーマルマップのモードごとにマテリアルが使えるかどうかを調べました。Toon 9.3.67、10.0.32、11.0.59 と Pro 11.0.59 では、袖の描画結果も比較しました。ほかのバージョンでの動作はシェーダーの構造によって変わります。</p>
+        <table class="shaders" aria-label="テスト済みの Poiyomi">
+          <thead><tr><th scope="col">シェーダー</th><th scope="col">バージョン</th><th scope="col">テスト済みの種類</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Poiyomi Toon</th><td>9.3.67, 10.0.32, 11.0.59</td><td>Standard、Early Outline、World、Two Pass、Grab Pass、Lil Fur、Lil Fur Two Pass。</td></tr>
+            <tr><th scope="row">Poiyomi Pro</th><td>9.3.67</td><td>Standard、Early Outline、World、Two Pass、Grab Pass、Lil Fur、Lil Fur Two Pass。</td></tr>
+            <tr><th scope="row">Poiyomi Pro</th><td>10.0.32, 11.0.59</td><td>Standard、Early Outline、World、Two Pass、Self Grab、Lil Fur、Lil Fur Two Pass、Fur、World Fur、Tessellated、ShatterWave、Geom。<br>さらに、<b>10.0.32</b> では Wireframe と Triplanar Projection、<b>11.0.59</b> では Triple Outline と Projection を確認しました。</td></tr>
+            <tr><th scope="row">Poiyomi Toon</th><td>8.1.167</td><td>1.0.1 でロックを解除した Standard のベースマテリアルをテストしました。</td></tr>
+          </tbody>
+        </table>
+        <div class="alert"><p><b>Pro 10.0.32 と 11.0.59 の Grab Pass は Dynamic Folds に対応していません。</b>Raymarching が UV6～UV8 を使用します。シェーダーを変更できる場合は Pro Self Grab、Toon Grab Pass、Standard のいずれかをお試しください。</p></div>
+        <details><summary>ほかに制限のある Pro の種類は？</summary><p>Pro 9.3.67 では Fur、World Fur、Tessellated、Tessellated Geom、ShatterWave、Wireframe、Geom が使えません。Lil Fur と Lil Fur Two Pass は個別にテストし、上の表に記載しています。</p><p>テストした Pro の各バージョンでは、Particle、Two Pass Particle、Geometric Dissolve、Tessellated Geometric Dissolve は使えません。Pro 10.0.32 と 11.0.59 の Tessellated Geom は、コードの構造のみ確認済みです。シワの生成と描画は未確認です。</p></details>
+        <details><summary>Thry でロック済みのマテリアルはどうすればいいですか？</summary><p>対応する Poiyomi マテリアルはロックしたまま Keep と FoldsOnly で使えます。DynamicExisting を使う場合はマテリアルを複製し、複製した方のロックを解除してください。</p><p>1.1.0 ではロック済みの Toon 9.1.20 と Pro 9.1.11 で Keep を確認しました。前のバージョンでは、ロック済みの Toon 9.2.80 と Pro 9.0.30、9.1.11 で両方の生成モードをテストしました。</p><p>ロック済みの Pro Fur、Pro Particle、Pro Geom ではシワを生成できません。生成後のロックについては別途テストしています。Pro 11.0.59 では、Thry でロックした後も PhysBone との連動が機能することを確認しました。</p></details>
+      </div>
+    </div>
+    <div class="block" id="modes">
+      <h2><span aria-hidden="true">03</span>ノーマルマップのモード</h2>
+      <p class="desc">Dynamic Folds はノーマルマップで表面の光の当たり方を変えます。衣装のシルエットはそのままです。布の揺れや衝突判定はアバター側の設定に従います。</p>
+      <div class="features">
+        <div><h3>元のノーマル＋新しいシワ</h3><b>Keep</b><p>縫い目や生地の質感を残しながら、新しいシワを重ねます。まずはこのモードをお試しください。</p></div>
+        <div><h3>生成したシワのみ</h3><b>FoldsOnly</b><p>元のノーマルマップを使わず、生成したシワの凹凸だけを表示します。</p></div>
+        <div><h3>既存のシワを動かす</h3><b>DynamicExisting</b><p>元のノーマルマップの凹凸を使います。シワの凹凸が入ったマップを有効にし、対応するシェーダーを使ってください。Poiyomi の場合はマテリアルを複製し、複製した方のロックを解除してください。</p></div>
+      </div>
+      <div class="alert"><p>PhysBones によるシワやマスクの描画を使う場合は、<b>Keep</b> または <b>FoldsOnly</b> を選んでください。lilToon Lite と、対応するロック済みの Poiyomi マテリアルでもこの2つのモードが使えます。</p></div>
+    </div>
+    <div class="block" id="physbones">
+      <h2><span aria-hidden="true">04</span>PhysBones と NDMF が必要な場合</h2>
+      <p class="desc">初期設定では PhysBones への反応はオフです。すでにアバターに PhysBones を設定している場合、次の2通りの方法で動きに合わせてシワを付けられます。</p>
+      <div class="features">
+        <div><h3>生地の圧縮</h3><b>NDMF 不要</b><p>PhysBone のウェイトが設定されているスカート、ワンピース、コートなどに向いています。生地が縮んだところにシワが寄ります。</p></div>
+        <div><h3>PhysBone に連動</h3><b>Animator Services 対応の NDMF 1.8 以降</b><p>体にフィットする衣装では、PhysBone の傾きに応じてシワが変わります。1メッシュにつき最大4か所を連動させられます。</p></div>
+      </div>
+      <p class="aside-text">アニメーションで衣装のマテリアルを切り替えてもシワを維持するには、同じく Animator Services 対応の NDMF 1.8 以降が必要です。Modular Avatar はアバターや衣装で必要な場合に導入してください。</p>
+      <a class="textlink" href="../../ja/#color-swaps">衣装の色を切り替える ↗</a>
+    </div>
+    <div class="block" id="environment">
+      <h2><span aria-hidden="true">05</span>動作条件とテスト環境</h2>
+      <div class="features">
+        <div><h3>アバターと衣装</h3><p>Humanoid の Animator があるアバターと、SkinnedMeshRenderer を使った衣装が必要です。メッシュにボーンウェイト、法線、UV0 があり、Unity で読み込めることを確認してください。衣装に使われているシェーダーを導入します。1本のボーンに追従するだけの部分では、シワがほとんど見えないことがあります。</p></div>
+        <div><h3>対応プラットフォーム</h3><p>Windows PC 版 VRChat と Unity の Built-in Render Pipeline に対応しています。Quest では Link または Air Link 経由で PC 版 VRChat を使えます。Quest 単体と Android 版には対応していません。</p></div>
+      </div>
+      <h3 class="subhead">1.1.0 のテスト環境</h3>
+      <p class="aside-text">Unity 2022.3.22f1 · Built-in Render Pipeline · Direct3D 11 · Windows PC<br>VRChat SDK Base・Avatars 3.10.7</p>
+      <table class="systems" aria-label="テストに使用したパッケージのバージョン">
+        <thead><tr><th scope="col">パッケージ</th><th scope="col">テスト用</th><th scope="col">開発用</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">NDMF</th><td>1.15.3</td><td>1.15.4</td></tr>
+          <tr><th scope="row">Modular Avatar</th><td>1.20.0-rc.0</td><td>1.20.2</td></tr>
+          <tr><th scope="row">ThryEditor</th><td>2.74.4</td><td>3.0.0</td></tr>
+          <tr><th scope="row">Light Volumes</th><td>3.0.1</td><td>3.0.1</td></tr>
+        </tbody>
+      </table>
+      <p class="smallprint">表の数値はテストに使用したバージョンです。お使いの衣装については、作者が指定するパッケージを導入してください。</p>
+    </div>
+    <div class="block" id="report">
+      <h2><span aria-hidden="true">06</span>サポート</h2>
+      <p class="desc">BOOTH のメッセージでご連絡ください。必要に応じてスクリーンショットやログを添付してください。</p>
+      <a class="compat-link" href="../../report/ja/index.html">不具合報告 →</a>
+    </div>
   </main>
   <footer>
     <div class="wrap colophon">
