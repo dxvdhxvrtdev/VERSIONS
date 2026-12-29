@@ -25,7 +25,7 @@
     if (!target || !target.closest('article')) return;
     if (target.matches('details')) target.open = true;
     if (focus) {
-      const entry = target.querySelector('summary') || target;
+      const entry = target.matches('.learn-step') ? target : target.querySelector('summary') || target;
       if (!entry.matches('summary')) entry.tabIndex = -1;
       entry.focus({ preventScroll: true });
     }
@@ -59,7 +59,9 @@
     const overview = [];
     let group = '';
     for (const child of section.children) {
-      if (child.matches('h3')) {
+      if (child.matches('.learn-step')) {
+        record(child, content(child.querySelector('h3')), [...child.querySelectorAll('p,figcaption')].map(content).join(' '), heading);
+      } else if (child.matches('h3')) {
         group = content(child);
         const next = child.nextElementSibling;
         record(child, group, next?.matches('p') ? content(next) : '', heading);

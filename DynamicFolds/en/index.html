@@ -3,16 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dynamic Folds · User guide</title>
-  <meta name="description" content="Bend a knee, lean forward or lift a leg. Dynamic Folds changes how light falls on the fabric as you move. The silhouette stays the same.">
+  <title>Dynamic Folds · User guide · 1.1.0</title>
+  <meta name="description" content="New to Unity? Start with one garment. Follow the steps from downloading Dynamic Folds 1.1.0 to checking your avatar in VRChat. You’ll find a reference for each setting below.">
   <link rel="icon" type="image/png" href="../assets/heart.png">
   <link rel="preload" href="../assets/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../wordmark.js?v=764998777416" defer></script>
-  <script src="../guide.js?v=5c08fb4494e1" defer></script>
+  <script src="../guide.js?v=a60eac8f6518" defer></script>
   <script src="../compare.js?v=64424fb0ae72" defer></script>
-  <script src="../find.js?v=07f31c7072a2" defer></script>
+  <script src="../find.js?v=24761f255836" defer></script>
   <link rel="stylesheet" href="../manual.css?v=d8d259ed3423">
   <link rel="stylesheet" href="../compatibility/style.css?v=9efbf01b8bc0">
+  <link rel="stylesheet" href="../learn.css?v=6f4d3deb0a59">
+  <script src="../learn.js?v=9526a440fe4c" defer></script>
 </head>
 <body id="top">
   <header class="mast">
@@ -41,9 +43,9 @@
       <div class="lead">
         <p class="overline"><span>Unity</span> / <span>VRChat</span> / <span>v1.1.0</span></p>
         <h1><img class="wordmark" src="../assets/wordmark.png?v=88b0ed17926f" width="933" height="160" alt="Dynamic Folds"></h1>
-        <p class="intro">Bend a knee, lean forward or lift a leg. Dynamic Folds changes how light falls on the fabric as you move. The silhouette stays the same.</p>
+        <p class="intro">New to Unity? Start with one garment. Follow the steps from downloading Dynamic Folds 1.1.0 to checking your avatar in VRChat. You’ll find a reference for each setting below.</p>
         <div class="actions">
-          <a class="primary" href="#start">Get started <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+          <a class="primary" href="#start">Start from scratch <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
           <a class="watch" href="#strength-preview" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h5m4 0h7M4 16h9m4 0h3M9 6v4h4V6zM13 14v4h4v-4z"/></svg> Try it</a>
         </div>
       </div>
@@ -97,17 +99,141 @@
       <article>
         <section id="start">
           <h2><span aria-hidden="true">01</span>Your first folds</h2>
-          <p><strong>Dynamic Folds 1.1.0</strong> is a Unity editor tool for VRChat avatars on Windows PC. It uses Unity’s Built-in Render Pipeline. Back up your avatar project first. <a href="../product/en/#terms"><u>Terms of use ↗</u></a></p>
-          <p>Updating from 1.0.1? Save the scene and back up your project. Import the full 1.1.0 package over your current installation. Keep the <code>Generated</code> folder and the existing Garment Patch. Reopen the scene. You only need to regenerate garments with changed settings or outdated results. <a href="../product/en/#version"><u>What’s new in 1.1.0 ↗</u></a></p>
-          <ol>
-            <li>In <a href="https://vcc.docs.vrchat.com/" rel="noreferrer"><u>VRChat Creator Companion</u></a>, open an Avatars project with <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/" rel="noreferrer"><u>Unity 2022.3.22f1</u></a>. Install the shader specified by the outfit creator. Compatible locked Poiyomi Toon or Pro materials can stay locked when generating new folds. Add <a href="https://modular-avatar.nadena.dev/docs/intro" rel="noreferrer"><u>Modular Avatar</u></a> if the avatar or outfit requires it. See the <a href="#dependencies" class="lookup">installation notes</a> for the tested versions.</li>
-            <li>Wait for the VRChat SDK to finish setup. Extract the ZIP. In Unity, choose <strong>Assets → Import Package → Custom Package…</strong> and select the included <code>.unitypackage</code>. Import all items and wait for compilation to finish. Leave <code>signature.ed25519</code> outside Unity.</li>
-            <li>Open a regular scene and exit Play Mode and Prefab Mode. In the <strong>Project</strong> window, find this prefab. <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="Copy prefab path" title="Copy prefab path" data-done="Copied" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div> Drag it into the <strong>Hierarchy</strong> as a direct child of the avatar root with the Humanoid Animator. Select the new instance.</li>
-            <li>For example, drag a stocking object with a <code>SkinnedMeshRenderer</code> from the <strong>Hierarchy</strong> into the mesh list. You can also press <strong>Pick</strong> and click the stocking in the <strong>Scene</strong> view. Press <code>Esc</code> to cancel picking.</li>
-            <li>Click the garment row and expand <strong>Advanced Fold Settings</strong>. Under <a class="lookup" href="#switch-mode"><strong>Normal Map Mode</strong></a>, choose <strong>Original + Generated Folds</strong>. If the mesh has several materials, check only the slots you want under <a class="lookup" href="#slots"><strong>Materials</strong></a>.</li>
-            <li>Return the avatar to a neutral pose. Press <strong>Generate Normals</strong>. When a check mark appears beside the row, use the ‹ › arrows in the preview to select a knee and watch it bend. Save the scene.</li>
-          </ol>
-          <p class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 11v6M12 7v.5"/></svg><span>Start with <strong>Standard 1K</strong>. Pause the animation with the knee bent to inspect the folds from the side and back.</span></p>
+          <p>We’ll set up one garment and watch folds form as a joint bends, then soften as it straightens. Start with a sleeve or stocking your avatar is already wearing. You can leave masks and PhysBones for later.</p>
+          <p class="learn-note">VRChat for Windows · Built-in Render Pipeline</p>
+          <div class="learn-routes">
+            <a href="#step-05">I have an avatar project</a>
+            <a href="../product/en/#upgrade">Update from 1.0.1</a>
+            <a href="#inspector">Open the reference</a>
+          </div>
+          <details class="entry" id="basics" data-names="New to Unity? Six useful terms|Unity を初めて使う方へ・6 つの用語|Unity를 처음 쓴다면 알아 둘 용어 6개|Впервые в Unity? Шесть полезных терминов" data-terms="prefab scene material shader renderer mesh normal map"><summary><span>New to Unity? Six useful terms</span></summary><dl><dt>Project / Scene</dt><dd>A project is the folder VCC opens. A scene is one .unity file inside it. Save As creates another scene that still shares the same materials and assets. Back up the project before importing.</dd><dt>Prefab</dt><dd>A reusable object in Project. Drag it into Hierarchy to put an instance into the scene. Select that instance to configure the avatar.</dd><dt>Avatar root</dt><dd>Find the object with Animator and VRC Avatar Descriptor. Collapsing its triangle in Hierarchy should fold away the bones, clothing and patch together.</dd><dt>Mesh / Renderer</dt><dd>The mesh is the shape of the fabric. Skinned Mesh Renderer draws that shape as the skeleton moves. A garment folder may only contain other objects. Expand it until you find the renderer.</dd><dt>Material / Shader</dt><dd>A material stores surface settings. Its shader determines how Unity draws the surface. Each entry under Materials is a slot. One garment may use separate slots for fabric and trim.</dd><dt>Normal map</dt><dd>A texture that changes how light falls on the surface. Look for changes in highlights and shadows when the knee bends. The outer edge of the garment stays in place.</dd></dl></details>
+          <div id="steps">
+            <div class="learn-route-title"><strong>Jump to a step</strong><span>01 — 12</span></div>
+            <nav class="learn-grid" aria-label="Jump to a step"><a href="#step-01"><span>01</span>Download the 1.1.0 package</a><a href="#step-02"><span>02</span>Create an avatar project</a><a href="#step-03"><span>03</span>Find the four Unity windows</a><a href="#step-04"><span>04</span>Prepare your avatar and outfit</a><a href="#step-05"><span>05</span>Import Dynamic Folds</a><a href="#step-06"><span>06</span>Add Garment Patch to the avatar</a><a href="#step-07"><span>07</span>Add one garment to the list</a><a href="#step-08"><span>08</span>Choose the material and mode</a><a href="#step-09"><span>09</span>Generate the folds</a><a href="#step-10"><span>10</span>Compare the same pose</a><a href="#step-11"><span>11</span>Test movement in Unity</a><a href="#step-12"><span>12</span>Run a local VRChat test</a></nav>
+            <p class="learn-note">At each step, check what you see against the expected result before moving on. Click a screenshot for a closer look. Click a detail in the enlarged screenshot to zoom further.</p>
+          </div>
+          <div class="learn-step" id="step-01" data-names="Download the 1.1.0 package|1.1.0 の ZIP をダウンロードする|패키지 다운로드하기|Скачайте нужный архив">
+            <span class="learn-count">Step 01 / 12</span>
+            <h3>Download the 1.1.0 package</h3>
+            <p>Sign in to <a href="https://dxvd-hxvrt.booth.pm/items/9475501">BOOTH</a> with the account you used to buy Dynamic Folds. Open the downloads for your order and save the ZIP whose name starts with <code>DynFolds_v1.1.0-</code>. In Windows File Explorer, right-click the ZIP and choose <b>Extract All</b>.</p>
+            <p>In the extracted folder, open <code>README_EN.txt</code>. Import only the <code>.unitypackage</code> file into Unity. Leave <code>signature.ed25519</code> in the folder.</p>
+            <p class="learn-check"><strong>What you should see</strong>The folder contains the package, its signature and four README files. Your package filename ends with a unique ID.</p>
+            <details><summary>If you’re stuck</summary><p>If you see version 1.0.1, go back to your downloads and choose 1.1.0. If you can’t see file extensions, turn them on from the View menu in File Explorer.</p></details>
+            <div class="learn-links"><a href="#updates">Updates</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-02" data-names="Create an avatar project|アバター用プロジェクトを作成する|아바타 프로젝트 만들기|Создайте проект для аватара">
+            <span class="learn-count">Step 02 / 12</span>
+            <h3>Create an avatar project</h3>
+            <p>Install <a href="https://vcc.docs.vrchat.com/guides/getting-started/">VRChat Creator Companion</a> (VCC). Open VCC and follow any prompts to install Unity Hub and the Unity Editor. The first time you open Unity Hub, sign in and activate the appropriate license. We tested Dynamic Folds 1.1.0 with <a href="https://creators.vrchat.com/sdk/upgrade/current-unity-version/">Unity 2022.3.22f1</a>.</p>
+            <p>In VCC, click <b>Create New Project</b>, choose the <b>Avatar</b> template, enter a project name and choose an empty folder. Click <b>Create Project</b>, then <b>Open Project</b>. The first launch can take a few minutes.</p>
+            <p class="learn-check"><strong>What you should see</strong>Unity opens the project and the VRChat SDK menu appears. Wait for the import and compilation indicators in the bottom right to finish.</p>
+            <details><summary>If you’re stuck</summary><p>For an existing project, go to Projects and click Open Project. If it’s missing from the list, open the menu next to Create New Project, choose Add Existing Project and select the folder containing Assets, Packages and ProjectSettings.</p></details>
+            <div class="learn-links"><a href="#dependencies">What to install for 1.1.0</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-03" data-names="Find the four Unity windows|Unity の4つのウィンドウを確認する|Unity 창 네 곳 알아보기|Найдите четыре окна Unity">
+            <span class="learn-count">Step 03 / 12</span>
+            <h3>Find the four Unity windows</h3>
+            <p>The <b>Project</b> window shows your project files. The <b>Hierarchy</b> lists objects in the open scene. Drag a prefab from Project into the Hierarchy to place a copy in the scene.</p>
+            <p>The <b>Scene</b> view shows your avatar. Select it in the Hierarchy, move the pointer over the Scene view and press <b>F</b> to center it. Scroll to zoom. Hold Alt and drag with the left mouse button to orbit. The <b>Inspector</b> on the right shows settings for the selected object.</p>
+            <p class="learn-note">The windows below show a project after setup. In a new project the garment will appear in step 4 and the patch in step 6.</p><div class="learn-panes"><figure class="learn-figure" style="--limit:777px"><a class="learn-photo" href="../assets/learn/find.png?v=49d40a0a968b" aria-label="Enlarge · Project" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:777/145;--offset:0.00000%;--full:777px;--fit:407.255dvh"><img loading="lazy" decoding="async" src="../assets/learn/find.png?v=49d40a0a968b" width="777" height="145" alt="Project files. The blue cube is a prefab you can reuse."></span><span class="learn-zoom"><span>Project</span><span>Enlarge ↗</span></span></a><figcaption>Project files. The blue cube is a prefab you can reuse.</figcaption></figure><figure class="learn-figure" style="--limit:552px"><a class="learn-photo" href="../assets/learn/tree.png?v=31dbccc199fc" aria-label="Enlarge · Hierarchy" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:552/103;--offset:0.00000%;--full:552px;--fit:407.301dvh"><img loading="lazy" decoding="async" src="../assets/learn/tree.png?v=31dbccc199fc" width="552" height="682" alt="Objects in the scene. Indentation indicates a child object."></span><span class="learn-zoom"><span>Hierarchy</span><span>Enlarge ↗</span></span></a><figcaption>Objects in the scene. Indentation indicates a child object.</figcaption></figure><figure class="learn-figure" style="--limit:873px"><a class="learn-photo" href="../assets/learn/scene.png?v=4ebf0b8722e0" aria-label="Enlarge · Scene" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:873/629;--offset:0.00000%;--full:873px;--fit:105.482dvh"><img loading="lazy" decoding="async" src="../assets/learn/scene.png?v=4ebf0b8722e0" width="873" height="629" alt="View the garment close up. Point here and press F to focus on your selection."></span><span class="learn-zoom"><span>Scene</span><span>Enlarge ↗</span></span></a><figcaption>View the garment close up. Point here and press F to focus on your selection.</figcaption></figure><figure class="learn-figure" style="--limit:777px"><a class="learn-photo" href="../assets/learn/renderer.png?v=835b0fe79f2f" aria-label="Enlarge · Inspector" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:777/560;--offset:0.00000%;--full:777px;--fit:105.450dvh"><img loading="lazy" decoding="async" src="../assets/learn/renderer.png?v=835b0fe79f2f" width="777" height="900" alt="Components on the selected object. Each heading opens its settings."></span><span class="learn-zoom"><span>Inspector</span><span>Enlarge ↗</span></span></a><figcaption>Components on the selected object. Each heading opens its settings.</figcaption></figure></div>
+            <p class="learn-check"><strong>What you should see</strong>Select different objects in the Hierarchy. The Inspector changes with your selection. The ▶ Play button at the top of Unity should be off.</p>
+            <details><summary>If you’re stuck</summary><p>Reopen a missing window from Window → General. If the Inspector stays on one object, click the lock in its upper right corner to unlock it. Dynamic Folds can use a different language from Unity’s windows and menus.</p></details>
+            <div class="learn-links"><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-04" data-names="Prepare your avatar and outfit|アバターと衣装を準備する|아바타와 의상 준비하기|Подготовьте аватар и одежду">
+            <span class="learn-count">Step 04 / 12</span>
+            <h3>Prepare your avatar and outfit</h3>
+            <p>A project contains your files. A scene stores the objects you’ve placed and their settings. If you have a scene with a dressed avatar, double-click it in Project. Use <b>File → Save As…</b> to save a copy such as <code>Folds_Test.unity</code> in Assets. Back up the entire project before importing anything.</p>
+            <p>For a new avatar, follow the creator’s instructions to install the shader and other dependencies first. Use <b><a href="https://creators.vrchat.com/sdk/">Manage Project</a></b> in VCC to add packages. Import .unitypackage files from Unity’s Assets menu. Import your avatar, find its blue prefab icon in Project and drag it into the Hierarchy. Start with an outfit the avatar is already wearing.</p>
+            <p class="learn-check"><strong>What you should see</strong>The dressed avatar appears in the Scene view with its usual colors. Select the top-level avatar object in the Hierarchy. Look for <b>Animator</b> and <b>VRC Avatar Descriptor</b> in the Inspector.</p>
+            <details><summary>If you’re stuck</summary><p>If the garment is bright pink, check the shader listed by its creator and read the Console errors. If you bought the avatar and outfit separately, follow the creator’s instructions to fit the outfit first. Dynamic Folds works on clothing you’ve already set up.</p></details>
+            <div class="learn-links"><a href="#requirements">Avatar, mesh and shader</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-05" data-names="Import Dynamic Folds|Dynamic Folds をインポートする|Dynamic Folds 임포트하기|Импортируйте Dynamic Folds">
+            <span class="learn-count">Step 05 / 12</span>
+            <h3>Import Dynamic Folds</h3>
+            <p>In Unity’s top menu, choose <b>Assets → Import Package → Custom Package…</b>. Select the .unitypackage file you extracted in step 1.</p>
+            <p>In the <b>Import Unity Package</b> window, leave all items checked and click <b>Import</b>. Wait for compilation to finish. If you’re updating, use the same project and keep the Generated folder in place.</p>
+            <figure class="learn-figure" style="--limit:777px"><a class="learn-photo" href="../assets/learn/find.png?v=49d40a0a968b" aria-label="Enlarge · Project" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:777/145;--offset:0.00000%;--full:777px;--fit:407.255dvh"><img loading="lazy" decoding="async" src="../assets/learn/find.png?v=49d40a0a968b" width="777" height="145" alt="In Project, search for Garment Patch t:Prefab to show only prefabs. Drag the result with the blue cube."><svg aria-hidden="true" viewBox="0 0 777 145" fill="none" stroke="#ff459c" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"><rect x="74" y="2" width="414" height="26" rx="6"/><rect x="310" y="58" width="345" height="35" rx="8"/><path d="M695 117L642 98m11.4 15.5L642 98l18.7 -4.7"/></svg></span><span class="learn-zoom"><span>Project</span><span>Enlarge ↗</span></span></a><figcaption>In Project, search for Garment Patch t:Prefab to show only prefabs. Drag the result with the blue cube.</figcaption></figure>
+            <div class="file"><code class="path">Assets/Dxvd_Hxvrt/Dynamic_Folds/Prefabs/Dynamic Folds - Garment Patch.prefab</code><button type="button" aria-label="Copy prefab path" title="Copy prefab path" data-done="Copied" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button><span class="sr" role="status"></span></div>
+            <p class="learn-check"><strong>What you should see</strong>Type <code>Garment Patch</code> in the Project search box. You should see the <b>Dynamic Folds - Garment Patch</b> prefab.</p>
+            <details><summary>If you’re stuck</summary><p>If it’s missing, clear the search filters, select the top-level Assets folder and check the path below. If Unity shows red errors, open Window → General → Console and read the first error.</p></details>
+            <div class="learn-links"><a href="#header">Toolbar and language</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-06" data-names="Add Garment Patch to the avatar|Garment Patch をアバターに追加する|아바타에 Garment Patch 추가하기|Поместите Garment Patch на аватар">
+            <span class="learn-count">Step 06 / 12</span>
+            <h3>Add Garment Patch to the avatar</h3>
+            <p>Make sure you’re in your scene. If you see only the contents of a prefab and a back arrow above the Hierarchy, click the arrow to leave Prefab Mode. Drag <b>Dynamic Folds - Garment Patch</b> from Project directly onto the name of the top-level avatar object in the Hierarchy.</p>
+            <p>Click the triangle beside the avatar name to expand it. Select the Garment Patch you just added. The Dynamic Folds panel opens in the Inspector. Its language menu is in the upper right corner.</p>
+            <figure class="learn-figure" style="--limit:465px"><a class="learn-photo" href="../assets/learn/tree.png?v=31dbccc199fc" aria-label="Enlarge · Hierarchy" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:552/682;--offset:0.00000%;--full:552px;--fit:61.513dvh"><img loading="lazy" decoding="async" src="../assets/learn/tree.png?v=31dbccc199fc" width="552" height="682" alt="Drop the prefab onto Poiyomi_Airi in this example. The patch and Airi_Stockings are both inside the avatar. Your names may differ."><svg aria-hidden="true" viewBox="0 0 552 682" fill="none" stroke="#ff459c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><rect x="65" y="2" width="167" height="25" rx="6"/><rect x="104" y="646" width="324" height="31" rx="7"/><path d="M330 52L244 20m11.3 15.6L244 20l18.7 -4.5"/><path d="M499 601L439 651m19.2 -2.0L439 651l5.4 -18.5"/></svg></span><span class="learn-zoom"><span>Hierarchy</span><span>Enlarge ↗</span></span></a><figcaption>Drop the prefab onto Poiyomi_Airi in this example. The patch and Airi_Stockings are both inside the avatar. Your names may differ.</figcaption></figure>
+            <p class="learn-check"><strong>What you should see</strong>Garment Patch sits one level below the avatar, alongside the Armature and clothing. Use one Garment Patch per avatar.</p>
+            <details><summary>If you’re stuck</summary><p>If Garment Patch is at the same level as the avatar, drag it onto the avatar’s name. If you’re updating, select the Garment Patch that’s already there.</p></details>
+            <div class="learn-links"><a href="#header">Toolbar and language</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-07" data-names="Add one garment to the list|衣装を1着だけ一覧に追加する|목록에 옷 한 벌 추가하기|Добавьте одну вещь в список">
+            <span class="learn-count">Step 07 / 12</span>
+            <h3>Add one garment to the list</h3>
+            <p>Expand the avatar in the Hierarchy and select a garment such as <b>Stockings</b>. Look in the Inspector for <b>Skinned Mesh Renderer</b>. If you can’t see it, expand the garment and check its child objects until you find the one with that component.</p>
+            <figure class="learn-figure" style="--limit:650px"><a class="learn-photo" href="../assets/learn/renderer.png?v=835b0fe79f2f" aria-label="Enlarge · Inspector · Skinned Mesh Renderer" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:777/509;--offset:0.00000%;--full:777px;--fit:116.016dvh"><img loading="lazy" decoding="async" src="../assets/learn/renderer.png?v=835b0fe79f2f" width="777" height="900" alt="Select Airi_Stockings → Stockings. Look for Skinned Mesh Renderer and check the Mesh field. Here, Materials contains two slots."><svg aria-hidden="true" viewBox="0 0 777 509" fill="none" stroke="#ff459c" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="2" width="315" height="65" rx="10"/><rect x="12" y="298" width="747" height="36" rx="9"/><path d="M425 99L334 47m8.6 17.2L334 47l19.2 -1.4"/></svg></span><span class="learn-zoom"><span>Inspector · Skinned Mesh Renderer</span><span>Enlarge ↗</span></span></a><figcaption>Select Airi_Stockings → Stockings. Look for Skinned Mesh Renderer and check the Mesh field. Here, Materials contains two slots.</figcaption></figure>
+            <p>Select Garment Patch again. In the Hierarchy, press and hold the garment’s name and drag it straight to <b>Drag&amp;Drop Here</b> in the Inspector. Alternatively, click <b>Pick</b> and select the fabric in the Scene view. Press Esc to cancel picking.</p>
+            <figure class="learn-figure" style="--limit:831px"><a class="learn-photo" href="../assets/learn/ready-en.png?v=925ed29b5453" aria-label="Enlarge · Inspector · Garment Patch" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:831/330;--offset:0.00000%;--full:831px;--fit:191.382dvh"><img loading="lazy" decoding="async" src="../assets/learn/ready-en.png?v=925ed29b5453" width="831" height="1002" alt="Drop Stockings into the large box or use Pick. This screenshot shows the result after generation. The green check appears in step 9."><svg aria-hidden="true" viewBox="0 0 831 330" fill="none" stroke="#ff459c" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"><rect x="95" y="177" width="408" height="98" rx="10"/><rect x="616" y="88" width="196" height="57" rx="10"/><path d="M561 191L514 216m19.2 2.0L514 216l9.1 -17.0"/></svg></span><span class="learn-zoom"><span>Inspector · Garment Patch</span><span>Enlarge ↗</span></span></a><figcaption>Drop Stockings into the large box or use Pick. This screenshot shows the result after generation. The green check appears in step 9.</figcaption></figure>
+            <p class="learn-check"><strong>What you should see</strong>A new row appears in the garment list. Click the row to open the settings for this garment.</p>
+            <details><summary>If you’re stuck</summary><p>If the garment’s Inspector replaces the Dynamic Folds panel, select Garment Patch again and use Pick. If the list stays empty, check that the object you chose has the renderer.</p></details>
+            <div class="learn-links"><a href="#picking">Pick</a><a href="#mesh-list">Rows, status marks and removal</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-08" data-names="Choose the material and mode|マテリアルとモードを選ぶ|머티리얼과 모드 선택하기|Выберите материал и режим">
+            <span class="learn-count">Step 08 / 12</span>
+            <h3>Choose the material and mode</h3>
+            <p>A material controls how a surface looks. Stockings may have separate slots for fabric and lace. Under <b>Materials</b>, start with Auto. If you want folds only on one part, select its fabric slot.</p>
+            <figure class="learn-figure" style="--limit:831px"><a class="learn-photo" href="../assets/learn/ready-en.png?v=925ed29b5453" aria-label="Enlarge · Stockings · 2/2" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:831/129;--offset:-259.68992%;--full:831px;--fit:489.581dvh"><img loading="lazy" decoding="async" src="../assets/learn/ready-en.png?v=925ed29b5453" width="831" height="1002" alt="Both slots are selected. Check the names before you exclude a slot."><svg aria-hidden="true" viewBox="0 0 831 129" fill="none" stroke="#ff459c" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="50" width="33" height="66" rx="10"/><rect x="712" y="11" width="96" height="39" rx="9"/><path d="M609 37L698 28m-17.0 -9.1L698 28l-14.8 12.3"/></svg></span><span class="learn-zoom"><span>Stockings · 2/2</span><span>Enlarge ↗</span></span></a><figcaption>Both slots are selected. Check the names before you exclude a slot.</figcaption></figure>
+            <p>Open <b>Advanced Fold Settings</b>. Choose <b>Original + Generated Folds</b> and <b>Standard 1K</b> quality for your first test. This keeps details such as seams while adding folds. Leave PhysBones off for now.</p>
+            <figure class="learn-figure" style="--limit:831px"><a class="learn-photo" href="../assets/learn/settings-en.png?v=304c31b50b39" aria-label="Enlarge · Inspector · 1K / 2K" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:831/590;--offset:-28.98305%;--full:831px;--fit:107.044dvh"><img loading="lazy" decoding="async" src="../assets/learn/settings-en.png?v=304c31b50b39" width="831" height="1002" alt="Open the mode menu above the quality buttons. The finished example uses 2K. Click the left button for a first test at 1K."><svg aria-hidden="true" viewBox="0 0 831 590" fill="none" stroke="#ff459c" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="4" width="451" height="40" rx="10"/><rect x="8" y="448" width="795" height="39" rx="9"/><rect x="7" y="541" width="396" height="43" rx="10"/><path d="M489 522L416 557m19.1 2.7L416 557l9.8 -16.6"/></svg></span><span class="learn-zoom"><span>Inspector · 1K / 2K</span><span>Enlarge ↗</span></span></a><figcaption>Open the mode menu above the quality buttons. The finished example uses 2K. Click the left button for a first test at 1K.</figcaption></figure>
+            <p class="learn-check"><strong>What you should see</strong>The correct garment and at least one compatible material are selected. No warning on the row blocks generation.</p>
+            <details><summary>If you’re stuck</summary><p>If you see a warning, expand the status row and hover over the material. Check the shader and variant against the compatibility table. Make changes to one material at a time.</p></details>
+            <div class="learn-links"><a href="#slots">Materials</a><a href="#switch-mode">Normal Map Mode</a><a href="#quality">Normal quality</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-09" data-names="Generate the folds|シワを生成する|주름 생성하기|Сгенерируйте складки">
+            <span class="learn-count">Step 09 / 12</span>
+            <h3>Generate the folds</h3>
+            <p>Return your avatar to its neutral pose and exit Play Mode. Scroll down in the Inspector and click <b>Generate Normals</b>. Wait for generation to finish, then save the scene with <b>Ctrl + S</b>.</p>
+            <p>This button applies pending settings across the list. Later, if you change just one garment, click <b>Generate</b> or <b>Regenerate</b> on its row. Dynamic Folds handles the files in Generated for you.</p>
+            <figure class="learn-figure" style="--limit:831px"><a class="learn-photo" href="../assets/learn/controls-en.png?v=e97d0af348d3" aria-label="Enlarge · Inspector · Dynamic Folds" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:831/199;--offset:-403.01508%;--full:831px;--fit:317.367dvh"><img loading="lazy" decoding="async" src="../assets/learn/controls-en.png?v=e97d0af348d3" width="831" height="1002" alt="Use the button on the left to generate. The status line underneath shows the result."><svg aria-hidden="true" viewBox="0 0 831 199" fill="none" stroke="#ff459c" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="100" width="399" height="54" rx="10"/><path d="M488 87L417 117m18.9 3.6L417 117l10.6 -16.1"/></svg></span><span class="learn-zoom"><span>Inspector · Dynamic Folds</span><span>Enlarge ↗</span></span></a><figcaption>Use the button on the left to generate. The status line underneath shows the result.</figcaption></figure>
+            <p class="learn-check"><strong>What you should see</strong>A check mark appears beside the garment. Folds can be hard to see on a straight leg. Check them with the knee bent.</p>
+            <details><summary>If you’re stuck</summary><p>If the button is unavailable, check that you’re out of Play Mode, check your material selection and read the row message. If generation stops, read the first Console error before trying again.</p></details>
+            <div class="learn-links"><a href="#generate">Generate Normals</a><a href="#archives">Archives window</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-10" data-names="Compare the same pose|同じポーズでシワを見比べる|같은 자세에서 전후 비교하기|Сравните одну и ту же позу">
+            <span class="learn-count">Step 10 / 12</span>
+            <h3>Compare the same pose</h3>
+            <p>Select the garment you just generated. Use the ‹ › arrows in the preview to find the knee for stockings or the elbow for a sleeve. Click the expand icon in the corner and pause the movement while the joint is bent.</p>
+            <figure class="learn-figure" style="--limit:831px"><a class="learn-photo" href="../assets/learn/ready-en.png?v=925ed29b5453" aria-label="Enlarge · Inspector · Stockings" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:831/400;--offset:-115.00000%;--full:831px;--fit:157.890dvh"><img loading="lazy" decoding="async" src="../assets/learn/ready-en.png?v=925ed29b5453" width="831" height="1002" alt="Select the knee below the preview on the right. Use the diagonal arrow in that panel to open the larger preview."><svg aria-hidden="true" viewBox="0 0 831 400" fill="none" stroke="#ff459c" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"><rect x="417" y="317" width="173" height="35" rx="8"/><rect x="770" y="316" width="41" height="43" rx="10"/><path d="M702 284L762 324m-7.4 -17.8L762 324l-19.3 0.0"/></svg></span><span class="learn-zoom"><span>Inspector · Stockings</span><span>Enlarge ↗</span></span></a><figcaption>Select the knee below the preview on the right. Use the diagonal arrow in that panel to open the larger preview.</figcaption></figure>
+            <p>Orbit the view so the light hits the fabric from the side. Use Hide and Show beside Folds (preview) to compare the same pose. Turn on <b>Compression map</b> to see where the fabric responds to the bend.</p>
+            <div class="learn-compare"><p class="learn-note">Try both views here before switching back to Unity.</p><div class="learn-switch" role="group" aria-label="Compare the same pose" hidden><button type="button" aria-pressed="false">Folds off</button><button type="button" aria-pressed="true">Folds on</button></div><figure class="learn-figure" style="--limit:1317px"><a class="learn-photo" href="../assets/learn/plain-en.png?v=d912fa0b5d32" aria-label="Enlarge · Stockings · Folds off" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:1317/925;--offset:0.00000%;--full:1317px;--fit:108.208dvh"><img loading="lazy" decoding="async" src="../assets/learn/plain-en.png?v=d912fa0b5d32" width="1317" height="925" alt="The same knee with folds hidden. Compare the highlights inside the bend."><svg aria-hidden="true" viewBox="0 0 1317 925" fill="none" stroke="#ff459c" stroke-width="6.6" stroke-linejoin="round" stroke-linecap="round"><rect x="1087" y="4" width="145" height="35" rx="8"/><rect x="12" y="834" width="42" height="38" rx="9"/><path d="M1030 106L1096 52m-26.6 2.5L1096 52l-7.8 25.5"/><path d="M146 786L68 841m26.7 -0.6L68 841l9.6 -24.9"/></svg></span><span class="learn-zoom"><span>Stockings · Folds off</span><span>Enlarge ↗</span></span></a><figcaption>The same knee with folds hidden. Compare the highlights inside the bend.</figcaption></figure><figure class="learn-figure" style="--limit:1317px"><a class="learn-photo" href="../assets/learn/preview-en.png?v=1d8830ab7720" aria-label="Enlarge · Stockings · Folds on" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:1317/925;--offset:0.00000%;--full:1317px;--fit:108.208dvh"><img loading="lazy" decoding="async" src="../assets/learn/preview-en.png?v=1d8830ab7720" width="1317" height="925" alt="Pause at the bend. Toggle folds in the upper toolbar to compare the same frame."><svg aria-hidden="true" viewBox="0 0 1317 925" fill="none" stroke="#ff459c" stroke-width="6.6" stroke-linejoin="round" stroke-linecap="round"><rect x="1087" y="4" width="145" height="35" rx="8"/><rect x="12" y="834" width="42" height="38" rx="9"/><path d="M1030 106L1096 52m-26.6 2.5L1096 52l-7.8 25.5"/><path d="M146 786L68 841m26.7 -0.6L68 841l9.6 -24.9"/></svg></span><span class="learn-zoom"><span>Stockings · Folds on</span><span>Enlarge ↗</span></span></a><figcaption>Pause at the bend. Toggle folds in the upper toolbar to compare the same frame.</figcaption></figure></div>
+            <p class="learn-check"><strong>What you should see</strong>Highlights and shadows change on the inside of the bend. Folds soften as the joint straightens. The silhouette stays the same.</p>
+            <details><summary>If you’re stuck</summary><p>If you see no difference, check that the garment covers the joint you selected. Click the gear and choose Test bending. If no vertices respond, try another joint or garment.</p></details>
+            <div class="learn-links"><a href="#camera">Camera, silhouette and bend preview</a><a href="#compression">Compression map</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-11" data-names="Test movement in Unity|Unity で動きを確認する|Unity에서 움직임 확인하기|Проверьте движение в Unity">
+            <span class="learn-count">Step 11 / 12</span>
+            <h3>Test movement in Unity</h3>
+            <p>Save your scene. In the Dynamic Folds panel, click <b>Play Test</b>. In the Scene view, select a joint marker and click <b>Rotate</b>. Slowly bend the limb, then toggle <b>Show folds</b>.</p>
+            <p>If you set up PhysBones on this garment, enable them in the test and choose <b>Move</b>. Drag the marker to move the avatar. You can skip this part for your first test of ordinary joint folds.</p>
+            <figure class="learn-figure" style="--limit:831px"><a class="learn-photo" href="../assets/learn/controls-en.png?v=e97d0af348d3" aria-label="Enlarge · Inspector · Play Mode" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:831/199;--offset:-403.01508%;--full:831px;--fit:317.367dvh"><img loading="lazy" decoding="async" src="../assets/learn/controls-en.png?v=e97d0af348d3" width="831" height="1002" alt="Click the right-hand button. The test opens a separate scene with a copy of the avatar."><svg aria-hidden="true" viewBox="0 0 831 199" fill="none" stroke="#ff459c" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"><rect x="408" y="100" width="406" height="54" rx="10"/><path d="M329 80L396 117m-8.8 -17.1L396 117l-19.2 1.6"/></svg></span><span class="learn-zoom"><span>Inspector · Play Mode</span><span>Enlarge ↗</span></span></a><figcaption>Click the right-hand button. The test opens a separate scene with a copy of the avatar.</figcaption></figure>
+            <p class="learn-check"><strong>What you should see</strong>Click <b>Reset pose</b>, then <b>Stop</b>. You can edit your regular scene again.</p>
+            <details><summary>If you’re stuck</summary><p>If the joint markers are missing, open the Scene tab instead of Game and check Gizmos. Exit Play Mode before making changes you want to keep.</p></details>
+            <div class="learn-links"><a href="#pose">Play Test</a><a href="#play-physbones">Live PhysBones in Play Test</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <div class="learn-step" id="step-12" data-names="Run a local VRChat test|VRChat でローカルテストを行う|VRChat에서 로컬 테스트하기|Запустите локальный тест VRChat">
+            <span class="learn-count">Step 12 / 12</span>
+            <h3>Run a local VRChat test</h3>
+            <p>Leave the Dynamic Folds component enabled. Make sure the intended avatar is active and save the scene. Open <b>VRChat SDK → Show Control Panel</b>. Sign in to your VRChat account on the Authentication tab, then open <b>Builder</b>.</p>
+            <p>Select your avatar and choose the local test option, <b>Build &amp; Test</b> or <b>Build &amp; Test Your Avatar</b>. Wait for the build to finish. Open VRChat on the same PC and find <b><a href="https://creators.vrchat.com/avatars/creating-your-first-avatar/">SDK Test Avatars</a></b> in the Avatars menu.</p>
+            <figure class="learn-figure" style="--limit:899px"><a class="learn-photo" href="../assets/learn/sdktabs.png?v=9a03847935d4" aria-label="Enlarge · VRChat SDK" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:899/171;--offset:0.00000%;--full:899px;--fit:399.556dvh"><img loading="lazy" decoding="async" src="../assets/learn/sdktabs.png?v=9a03847935d4" width="899" height="171" alt="Sign in under Authentication. Builder becomes available after sign-in. Choose the local test in Builder."><svg aria-hidden="true" viewBox="0 0 899 171" fill="none" stroke="#ff459c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><rect x="66" y="3" width="194" height="36" rx="9"/><rect x="260" y="3" width="194" height="36" rx="9"/><path d="M141 98L160 50m-15.9 10.9L160 50l4.1 18.8"/><path d="M473 85L431 48m4.9 18.6L431 48l19.1 2.5"/></svg></span><span class="learn-zoom"><span>VRChat SDK</span><span>Enlarge ↗</span></span></a><figcaption>Sign in under Authentication. Builder becomes available after sign-in. Choose the local test in Builder.</figcaption></figure>
+            <p class="learn-check"><strong>What you should see</strong>You can wear the test avatar and check the folds in a mirror. A local test keeps the avatar on your PC without publishing it.</p>
+            <details><summary>If you’re stuck</summary><p>If the test avatar is missing, check the Builder and Console messages. Confirm that Windows and the correct avatar are selected. Save the first error and the latest build log for your report.</p></details>
+            <div class="learn-links"><a href="#build">Before upload</a><a href="#diagnostics">Preview Report</a><a href="../report/en/">Send a problem report</a><a class="learn-back" href="#steps">Back to the steps</a></div>
+            </div>
+          <p class="learn-end">You’re ready to add another garment to the same Garment Patch. Next, try a different pattern at the elbows, protect buttons with a mask or make folds respond to PhysBones. <a href="#inspector">Open the reference ↓</a></p>
           <details class="entry" id="dependencies" data-names="What to install for 1.1.0|1.1.0 の導入に必要なもの|1.1.0 설치에 필요한 패키지|Что установить для 1.1.0" data-terms="vcc vpm install installation unitypackage dependencies vrchat avatars sdk modular avatar ndmf thryeditor poiyomi toon liltoon установка зависимости 導入 必要なもの 설치 준비">
             <summary><span>What to install for 1.1.0</span></summary>
             <p>Tested with Unity 2022.3.22f1 and VRChat SDK Base and Avatars 3.10.7.</p>
@@ -119,37 +245,38 @@
         </section>
         <section id="inspector">
           <h2><span aria-hidden="true">02</span>Inspector and preview</h2>
+          <p>Select <strong>Dynamic Folds - Garment Patch</strong> in the Hierarchy. Click a garment in its mesh list to edit just that item. For example, select the sleeve mesh before adjusting an elbow. If the preview asks you to generate normals, put the avatar in a neutral pose and click <strong>Generate</strong> on that row.</p>
           <details class="entry" id="header" data-names="Toolbar and language|上部のボタンと言語|상단 도구와 언어|Верхняя панель и язык" data-terms=" Show setting descriptions 設定の説明を表示 설정 설명 표시 Показывать описания настроек">
             <summary><span>Toolbar and language</span></summary>
             <p>Choose the language for Dynamic Folds in the language menu. The ⓘ button opens this guide in that language. The gear opens updates and diagnostics. BOOTH and X lead to the creator’s pages. Enable <strong>Show setting descriptions</strong> for hints under the controls.</p>
+            <p>Use the version number in the header to check which build you’re using. To compare it with the latest release, open the gear menu and click <a class="lookup" href="#updates">Check for Updates</a>.</p>
+          <figure class="learn-figure" style="--limit:690px"><a class="learn-photo" href="../assets/report/header-en.png?v=ecf3ecaaf330" aria-label="Enlarge · Inspector" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:690/78;--offset:0.00000%;--full:690px;--fit:672.308dvh"><img loading="lazy" decoding="async" src="../assets/report/header-en.png?v=ecf3ecaaf330" width="690" height="78" alt="Use the Inspector header to change languages or click the gear to open diagnostics."></span><span class="learn-zoom"><span>Inspector</span><span>Enlarge ↗</span></span></a><figcaption>Use the Inspector header to change languages or click the gear to open diagnostics.</figcaption></figure>
           </details>
           <details class="entry" id="picking" data-names="Pick|選択|선택|Выбрать" data-terms="eyedropper пипетка добавить одежду drag drop Pick 選択 선택 Выбрать">
             <summary><span>Pick</span></summary>
             <p>Drop a garment with a SkinnedMeshRenderer into the list or press <strong>Pick</strong>. Hover over the fabric in Scene view and click the highlighted mesh. Esc cancels. If a target is unavailable, check that it belongs to this avatar and is not already listed.</p>
+            <p>If the coat hides the shirt you want to select, drag the shirt directly from the Hierarchy. Look for its <strong>Skinned Mesh Renderer</strong> component. A parent object that only groups the outfit may have no mesh of its own.</p>
           </details>
           <details class="entry" id="mesh-list" data-names="Rows, status marks and removal|行と状態表示、リストからの削除|목록과 상태 표시, 삭제|Строки, значки и удаление" data-terms=" Clear list 一覧を消去 목록 비우기 Очистить список">
             <summary><span>Rows, status marks and removal</span></summary>
             <p>Click a row to edit it and click again to deselect. A green check mark means the result is current. An asterisk marks a pending edit. The red <strong>↻ Regenerate</strong> (or <strong>↻ Generate</strong>) button updates just that row. × removes one entry. <strong>Clear list</strong> removes all entries after confirmation. Files in <code>Generated</code> stay on disk.</p>
+            <p>If a row shows a warning, expand its status and check the affected material slot. Hover over the material to read the reason, then click it to locate the asset in the Project window. For a wrong selection, remove just that row with <strong>×</strong> and add the correct renderer.</p>
           </details>
           <details class="entry" id="camera" data-names="Camera and bend preview|カメラと曲げ動作|카메라와 굽힘 동작|Камера и анимация" data-terms="orbit pan zoom камера приближение вращение">
             <summary><span>Camera, silhouette and bend preview</span></summary>
-            <p>Drag the small silhouette 360° or use its floor arrows to inspect zones from any angle. After generation, select a mesh and use ‹ › or click the zone name dropdown in the preview to switch areas. Pause at the bend. Orbit with left or right drag, pan with middle drag or Shift + left drag, and zoom with the wheel or Alt + right drag. Use <strong>Folds (preview) → Hide / Show</strong> for instant before/after comparison. Expand the preview for a larger window with separate <strong>Joints</strong> and <strong>PhysBones</strong> tabs.</p>
-          <figure class="example ui-shot">
-            <img loading="lazy" decoding="async" src="../assets/report/header-en.png?v=ecf3ecaaf330" width="690" height="78" alt="Use the Inspector header to change languages or click the gear to open diagnostics.">
-            <figcaption><span class="cross"></span>Use the Inspector header to change languages or click the gear to open diagnostics.</figcaption>
-          </figure>
-          <figure class="example ui-shot">
-            <img loading="lazy" decoding="async" src="../assets/guide-preview-window.webp?v=2e5266af7232" width="1280" height="912" alt="Detached preview window: Joints tab, zone menu and Folds (preview) toggle">
-            <figcaption><span class="cross"></span>Detached preview window: Joints tab, zone menu and Folds (preview) toggle</figcaption>
-          </figure>
+            <p>Drag the small silhouette sideways or use the floor arrows to turn it through 360°. Select a mesh after generation. In the preview, use ‹ › or the area name menu to choose a joint. Pause at a bend and click <strong>Hide</strong> and <strong>Show</strong> beside <strong>Folds (preview)</strong>. The pose stays fixed while you compare the surface.</p>
+            <p>Drag with the left or right mouse button to orbit. Middle-drag or hold Shift and left-drag to pan. Use the wheel or Alt + right drag to zoom. Expand the preview for a larger window. Choose <strong>Joints</strong> to watch a bend or <strong>PhysBones</strong> to test a configured garment.</p>
+                    <figure class="learn-figure" style="--limit:1317px"><a class="learn-photo" href="../assets/learn/preview-en.png?v=1d8830ab7720" aria-label="Enlarge · Stockings" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:1317/925;--offset:0.00000%;--full:1317px;--fit:108.208dvh"><img loading="lazy" decoding="async" src="../assets/learn/preview-en.png?v=1d8830ab7720" width="1317" height="925" alt="Detached preview window: Joints tab, zone menu and Folds (preview) toggle"></span><span class="learn-zoom"><span>Stockings</span><span>Enlarge ↗</span></span></a><figcaption>Detached preview window: Joints tab, zone menu and Folds (preview) toggle</figcaption></figure>
           </details>
           <details class="entry" id="compression" data-names="Compression map|圧縮マップ|압축 맵|Карта сжатия" data-terms="heat map compression сжатие карта напряжения">
             <summary><span>Compression map</span></summary>
             <p>Dark areas are inactive. Cyan shows mild compression and amber shows strong compression. Bend the joint to locate the compressed side. If the target stays dark, check weights, enabled areas and masks before increasing strength. These colors only appear in the preview.</p>
+            <p>For a stocking, pause with the knee bent and rotate the preview to see the back of the knee. If you see compression there, switch off the map and compare the actual shading. If the fabric stays dark, run <a class="lookup" href="#response">Test bending</a> on that row.</p>
           </details>
         </section>
         <section id="modes">
           <h2><span aria-hidden="true">03</span>Normal map modes</h2>
+          <p>A normal map changes how light falls on the surface. It can show a seam or crease without changing the outline of the garment. Select the garment row and open <strong>Advanced Fold Settings → Normal Map Mode</strong>. Choose the mode based on the details already visible in the original material.</p>
           <dl>
             <dt id="mode-keep" data-names="Original + Generated Folds|元のノーマル＋新しいシワ|원본 노멀 + 새 주름|Исходные нормали + складки"><strong>Original + Generated Folds</strong></dt>
             <dd>Adds new folds while preserving fabric texture. Start here to keep the weave and seams visible.</dd>
@@ -162,14 +289,17 @@
             <summary><span>Normal Map Mode</span></summary>
             <p>Open <strong>Advanced Fold Settings</strong> and compare the available modes in the same pose. For a compatible locked Poiyomi material, choose <strong>Original + Generated Folds</strong> or <strong>Generated Folds Only</strong>. <strong>Animate Existing Folds</strong> is unavailable on locked materials.</p>
             <p><strong>Animate Existing Folds</strong> looks for folds on active normal maps with nonzero strength. It adjusts the detected folds while trying to preserve details such as seams and weave. If no suitable folds are detected, the original material stays in place. This mode creates no new fold atlas.</p>
+            <p>To compare two modes, pin your current result in <a class="lookup" href="#archives">Archives</a> first. Switch modes and regenerate the garment in a neutral pose. Return to the same bend and lighting. If you need mask painting or PhysBone response, use one of the first two modes. Check the <a href="../compatibility/en/#modes"><u>mode and shader requirements</u></a> for your material.</p>
           </details>
           <details class="entry" id="quality" data-names="Normal quality|ノーマルマップの品質|노멀 맵 품질|Качество нормалей" data-terms="resolution atlas normal quality детализация разрешение 1k 2k Standard 1K 標準 1K 표준 1K Стандарт 1K High 2K 高精細 2K 고화질 2K Высокое 2K">
             <summary><span>Normal quality</span></summary>
             <p>For generated folds, use <strong>Standard 1K</strong> while testing and <strong>High 2K</strong> for close-up detail. A 2K atlas contains four times as many pixels. Check the compression map if a bend does nothing. Resolution controls detail independently of the bend threshold.</p>
+            <p>Try the higher resolution only after you like the shape of the folds. Regenerate the same mesh and compare the seam edges at your intended viewing distance. If the difference is hard to see, switch back to Standard 1K and regenerate.</p>
           </details>
         </section>
         <section id="tuning">
           <h2><span aria-hidden="true">04</span>Fabric and response</h2>
+          <p>Try a sleeve first. Pause the elbow at a bend, then keep the camera and lighting fixed. As you drag a slider, the preview shows an initial result. Release it and let the map update before judging the final shape.</p>
           <ul>
             <li>In the first two modes, <a class="lookup" href="#fabric"><strong>Fabric type</strong></a> controls spacing and depth. <a class="lookup" href="#pattern"><strong>Fold pattern</strong></a> determines the shape. Try <strong>Tight Knit</strong> for close-fitting stockings.</li>
             <li>Lower <a class="lookup" href="#fold-strength"><strong>Fold strength</strong></a> if the creases look too deep. Reduce <a class="lookup" href="#coverage"><strong>Fold area size</strong></a> to keep them closer to the knee. Increase <a class="lookup" href="#sensitivity"><strong>Sensitivity</strong></a> to make them appear earlier in the bend.</li>
@@ -191,15 +321,18 @@
           <details class="entry" id="fit" data-names="Auto Fit|自動調整|자동 맞춤|Автоподбор" data-terms="autofit авто подбор автоподбор">
             <summary><span>Auto Fit</span></summary>
             <p>In either generated mode this estimates sensitivity, fold scale, density and softness from the fabric response, selected slots and mask. Compare a shallow bend with a deep bend. Fine-tune the values and save the settings or generate normals.</p>
+            <p>Select the intended material slots and finish the mask first. Click <strong>Auto Fit</strong> and compare the four values with the previous settings. If you want to go back before saving, <strong>Discard draft</strong> reverts all pending edits for this mesh. Save any unrelated changes before trying it.</p>
           </details>
           <details class="entry" id="slots" data-names="Materials|マテリアル|머티리얼|Материалы" data-terms="Only のみ 단독 Только material swaps マテリアル切替 머티리얼 교체 сменные материалы slots слоты материал">
             <summary><span>Materials</span></summary>
             <p>Select the garment row. <strong>Materials</strong> appears below the list when there are multiple materials or detected swaps. Start with <strong>Auto</strong>. Under <strong>Material swaps</strong>, uncheck variants that should keep their original appearance. Animated swaps require NDMF 1.8 or later with Animator Services at build time.</p>
             <p>Click <strong>Only</strong> beside a slot to select it alone. Check any other slots you want to include. Each garment keeps its own selection. Click <strong>Auto</strong> to restore automatic selection.</p>
+            <p>For a shirt with a separate button material, click <strong>Only</strong> next to the fabric. Regenerate the shirt and check the buttons in the preview. If the buttons share the same slot as the fabric, use <a class="lookup" href="#paint">Paint mask</a> to protect them instead.</p>
           </details>
           <details class="entry" id="replacement" data-names="Replacing a material or shader|マテリアルやシェーダーの差し替え|머티리얼 또는 셰이더 교체|Замена материала или шейдера" data-terms="material replacement material swap change shader смена материала замена материала マテリアル 変更 差し替え 머티리얼 교체 셰이더 변경 Materials マテリアル 머티리얼 Материалы Generate Normals ノーマルマップを生成 노멀 맵 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>Replacing a material or shader</span></summary>
-            <p>Exit the test. Replace the material in its original Skinned Mesh Renderer slot and save your changes. Review <strong>Materials</strong> and the mask. In a neutral pose, press <strong>Generate Normals</strong> on the same row. If only the tint changes, the preview can keep showing the folds. In <strong>Animate Existing Folds</strong> mode, reuse requires matching normal maps and UV settings. Check the result after regenerating if you changed the shader or maps. Leave <code>Generated</code> files unassigned. If you also replaced the mesh, check its bindings and add the garment again if needed.</p>
+            <p>Stop Play Test. In the original garment’s <strong>Skinned Mesh Renderer</strong>, replace the material in the same slot and save your changes. Keep the garment row in Dynamic Folds. Check <strong>Materials</strong> and the mask, return the avatar to a neutral pose and click <strong>Regenerate</strong> on that row.</p>
+            <p>If you only changed the tint, the preview may still show folds. After changing a shader or map, check the regenerated result. <strong>Animate Existing Folds</strong> can reuse a result only when the normal maps and UV settings match. Keep the source material on the renderer and leave files in <code>Generated</code> unassigned. If the mesh also changed, check its bindings and add the garment again if needed.</p>
           </details>
           <details class="entry" id="color-swaps" data-names="Switching clothing colors|衣装の色を切り替える|의상 색상 전환|Переключение цветов одежды" data-terms="NDMF FX Animator material swap color colour Poiyomi 8.1.167 смена цвета переключение материалов 色替え マテリアル切り替え 색상 변경 머티리얼 전환">
             <summary><span>Switching clothing colors</span></summary>
@@ -211,12 +344,14 @@
             <summary><span>Fabric response</span></summary>
             <p>Select the garment, click the gear icon beside ⓘ and press <strong>Test bending</strong>. The measurement report appears directly below the button inside the Updates &amp; Diagnostics window. It lists areas with saved relief, responsive vertices, protected vertices and whether the cloth bends enough for folds.</p>
             <p>If the cloth does not respond, check skin weights, selected materials, mask and enabled zones. <strong>Geometry only, render unavailable</strong> means only the mesh shape could be evaluated.</p>
+            <p>Start with a single material slot. If vertices respond before masking but the target area is protected, use <strong>Erase</strong> on a small patch, save the mask and repeat the test. If the garment only follows one bone, check how the original mesh deforms at that joint. Increasing fold strength cannot make rigid fabric compress.</p>
           </details>
         </section>
         <section id="sliders">
           <h2><span aria-hidden="true">05</span>Slider reference</h2>
           <button hidden class="expand" type="button" data-more="Expand all sliders" data-less="Collapse all sliders">Expand all sliders</button>
           <p>Select a mesh row. Open <strong>Advanced Fold Settings</strong> for additional sliders. Type exact values beside numeric sliders. Compare one change at a time in the same pose.</p>
+          <p>For a sleeve, start with <a class="lookup" href="#fold-strength">Fold strength</a> at 1.1 and <a class="lookup" href="#coverage">Fold area size</a> at 1.0. If the folds start too late, adjust <a class="lookup" href="#sensitivity">Sensitivity</a>. If the timing looks right but each crease is too wide, lower <a class="lookup" href="#scale">Fold scale</a>. Release the slider before comparing.</p>
           <p>Click the arrow above or beside an edited number. In a saved zone with no open draft, resetting sensitivity, width, density or softness restores inheritance from the mesh. For example, after resetting softness, the zone follows later changes to mesh softness. In an open draft only the selected number changes. Save edits made in the zone window.</p>
           <p>Resetting brush settings or overlay opacity preserves the painted mask. In <strong>Play Test</strong>, the strength arrow restores the value from the start of the current test.</p>
           <h3 id="sliders-group-1" data-names="">Pattern and depth</h3>
@@ -228,6 +363,7 @@
           <details class="entry" id="pattern" data-names="Fold pattern|シワのパターン|주름 패턴|Рисунок складок" data-terms="シワパターン フィットニット 패턴 складок Паттерн складок pattern tension classic tight knit kneecap гладкая чашечка наколенник рисунок узор Minimal ミニマル 미니멀 Минимальный Soft Classic ソフトクラシック 소프트 클래식 Мягкий классический Balanced バランス 밸런스 Сбалансированный Maximum マキシマム 맥시멈 Максимальный Tight Knit タイトニット 타이트 니트 Плотный трикотаж Tight Knit · Smooth Kneecap タイトニット（膝頭は滑らか） 타이트 니트 · 매끈한 무릎 앞면 Плотный трикотаж · гладкое колено">
             <summary><span>Fold pattern</span><code>10 patterns</code></summary>
             <p>Choose one of ten fold patterns. The tight-knit patterns require uniform positive scale and a skinning quality setting that allows at least two bones per vertex. Bend the knee about 55° and compare the front and back.</p><dl><dt>Soft Classic</dt><dd>A main crease with softer folds that fade at the ends.</dd><dt>Minimal</dt><dd>Fewer creases where fabric bunches. The front of the knee stays smooth.</dd><dt>Balanced</dt><dd>Adds diagonal creases and subtle detail around the kneecap.</dd><dt>Maximum</dt><dd>Layers extra creases around bends for a denser pattern.</dd><dt>Tight Knit</dt><dd>Raised, staggered folds for close-fitting fabric.</dd><dt>Tight Knit · Smooth Kneecap</dt><dd>Tight Knit with a smooth kneecap. Side and rear folds are preserved.</dd><dt>Draped</dt><dd>Broad, asymmetric folds taper toward the ends. Their length and angle vary around the elbow.</dd><dt>Layered folds</dt><dd>Short, fine creases follow the edges of larger folds.</dd><dt>Soft fan</dt><dd>A broad crease opens into two unequal folds at the elbow. The front of your knee stays smooth.</dd><dt>Loose gathers</dt><dd>Short creases gather between larger folds at uneven intervals. Try this on soft sleeves and socks.</dd></dl>
+            <p>Each of the 10 patterns works in any of the 17 main areas that your garment covers. Set one pattern on the mesh, then choose the elbow and use <a class="lookup" href="#area-settings">Save for Current Area</a> to give just that area a different pattern. Click <strong>Use mesh settings</strong> to remove the override.</p>
           </details>
           <details class="entry" id="fold-strength" data-names="Fold strength|シワの強さ|주름 강도|Сила складок" data-terms="глубина интенсивность сила складок depth">
             <summary><span>Fold strength</span><code>0.2–1.9</code></summary>
@@ -303,26 +439,31 @@
             <p>This slider adjusts the test copy temporarily and enables <strong>Show folds</strong>. Choose a value with the joint bent. After the test, enter it on the target mesh and generate again. The example on this page uses pre-rendered frames.</p>
           </details>
           <h3 id="sliders-group-phys" data-names="PhysBones"><strong>PhysBones</strong></h3>
-          <p>Shown when <strong>PhysBones</strong> uses <strong>Link to a PhysBone</strong> or in the preview window.</p>
+          <p>Height offset, Width and Intensity adjust the selected <strong>Link to a PhysBone</strong> binding. Test angle changes the pose in the preview. Select one channel and compare it at the same angle after each adjustment.</p>
           <details class="entry" id="phys-offset" data-names="Height offset|高さ調整|높이 조절|Сдвиг по высоте" data-terms="physbones offset height vertical сдвиг высота">
             <summary><span>Height offset</span><code>−0.25–0.25</code></summary>
             <p>Shifts the affected PhysBone zone vertically along the garment without moving the avatar bone.</p>
+            <p>If the response band sits above a waistband, move it down in small steps and check the highlighted vertices from both sides. Return to 0 to remove the offset.</p>
           </details>
           <details class="entry" id="phys-width" data-names="Width|幅|너비|Ширина" data-terms="physbones width ширина">
             <summary><span>Width</span><code>0.5–1.8</code></summary>
             <p>Widens or narrows the area driven by a PhysBone binding. Avoid overlapping two bindings on the same side.</p>
+            <p>Start at 1.0. Try 0.8 if a narrow band reaches a neighboring panel. Try 1.2 if the response stops too close to the center of the selected region.</p>
           </details>
           <details class="entry" id="phys-power" data-names="Intensity|強さ|강도|Сила" data-terms="physbones strength intensity power сила">
             <summary><span>Intensity</span><code>0.1–1.0</code></summary>
             <p>Controls how strongly this PhysBone binding deepens folds relative to the garment’s Fold strength.</p>
+            <p>If the left side looks too strong, lower that binding’s Intensity and compare it with the right at the same test angle. Leave the garment’s main strength unchanged.</p>
           </details>
           <details class="entry" id="phys-angle" data-names="Test angle (°)|テスト角度 (°)|테스트 각도 (°)|Угол в превью (°)" data-terms="physbones preview angle swing угол">
             <summary><span>Test angle (°)</span><code>0–35°</code></summary>
             <p>Temporarily deflects the PhysBone chain in the preview window so you can inspect fold appearance without entering Play Mode.</p>
+            <p>Turn off <strong>Swing</strong> and compare 0°, 15° and 30°. Return to 0° to inspect the resting surface. Use <a class="lookup" href="#play-physbones">Play Test</a> to see how the avatar’s actual PhysBones move.</p>
           </details>
         </section>
         <section id="areas">
           <h2><span aria-hidden="true">06</span>Areas and masks</h2>
+          <p>For the whole avatar, use <strong>Edit Fold Area</strong> to turn a joint on or off. For a different pattern on one sleeve, use <strong>Area settings</strong>. To protect a small detail such as a zipper, <a href="#mask"><u>paint a mask</u></a> on that garment.</p>
           <ul>
             <li>After generation, open <strong>Edit Fold Area</strong> or <strong>Areas</strong>. Drag horizontally to rotate. Click an area to toggle it. Green areas are selected. Red, locked areas are unavailable. Click <strong>Apply</strong>. This selection applies to the whole Garment Patch.</li>
             <li>To adjust only the knee, choose it with the preview arrows after generating folds. Change its settings and press <a class="lookup" href="#area-settings"><strong>Save for Current Area</strong></a>. Use <strong>L⇄R</strong> to save both sides together. Generate normals again.</li>
@@ -332,10 +473,7 @@
             <img loading="lazy" decoding="async" src="../assets/area.webp" width="1300" height="617" alt="Elbow area in the Unity preview">
             <figcaption><span class="cross"></span>Elbow area in the Unity preview</figcaption>
           </figure>
-          <figure class="example ui-shot">
-            <img loading="lazy" decoding="async" src="../assets/guide-areas-zones.webp?v=735e4d3fbb47" width="1280" height="884" alt="Edit Fold Area window: Zones tab, 3D-anchored badges and 360° floor rotation arrows">
-            <figcaption><span class="cross"></span>Edit Fold Area window: Zones tab, 3D-anchored badges and 360° floor rotation arrows</figcaption>
-          </figure>
+          <figure class="learn-figure" style="--limit:1317px"><a class="learn-photo" href="../assets/learn/zones-en.png?v=ffa8aff5fc68" aria-label="Enlarge · Dynamic Folds" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:1317/924;--offset:0.00000%;--full:1317px;--fit:108.325dvh"><img loading="lazy" decoding="async" src="../assets/learn/zones-en.png?v=ffa8aff5fc68" width="1317" height="924" alt="Edit Fold Area window: Zones tab, 3D-anchored badges and 360° floor rotation arrows"></span><span class="learn-zoom"><span>Dynamic Folds</span><span>Enlarge ↗</span></span></a><figcaption>Edit Fold Area window: Zones tab, 3D-anchored badges and 360° floor rotation arrows</figcaption></figure>
           <details class="entry" id="zone-list" data-names="Edit Fold Area|シワ領域を編集|주름 영역 편집|Области складок" data-terms="зоны области живот колени локти плечи лодыжки запястья бедра бока голеностоп туловище upper torso left right hips knees elbows ankles abdomen Edit Fold Area シワ領域を編集 주름 영역 편집 Области складок Knee L 左膝 왼쪽 무릎 Колено Л Knee R 右膝 오른쪽 무릎 Колено П Ankle L 左足首 왼쪽 발목 Лодыжка Л Ankle R 右足首 오른쪽 발목 Лодыжка П Elbow L 左肘 왼쪽 팔꿈치 Локоть Л Elbow R 右肘 오른쪽 팔꿈치 Локоть П Wrist L 左手首 왼쪽 손목 Запястье Л Wrist R 右手首 오른쪽 손목 Запястье П Shoulder L 左肩 왼쪽 어깨 Плечо Л Shoulder R 右肩 오른쪽 어깨 Плечо П Hip L 左股関節 왼쪽 고관절 Бедро Л Hip R 右股関節 오른쪽 고관절 Бедро П Abdomen 腹部 복부 Живот Chest 胸部 가슴 Грудь Flank L 左わき腹 왼쪽 옆구리 Бок Л Flank R 右わき腹 오른쪽 옆구리 Бок П Back 背中 등 Спина">
             <summary><span>Edit Fold Area</span></summary>
             <p>Open <strong>Edit Fold Area</strong> from the silhouette. The 17 areas cover both knees, ankles, elbows, wrists, shoulders, hips and flanks, plus the abdomen, chest and back. Availability depends on the garment and generated data.</p>
@@ -345,10 +483,12 @@
           <details class="entry" id="enable-areas" data-names="Enable areas across the patch|コンポーネント全体の部位選択|컴포넌트 전체 부위 선택|Включение зон для всего компонента" data-terms="all clear apply cancel refresh выбрать все отключить зоны All すべて 전체 선택 Все Clear 全解除 전체 해제 Снять все Apply 適用 적용 Применить Refresh 再読み込み 새로고침 Обновить Cancel キャンセル 취소 Отмена">
             <summary><span>Enable areas across the patch</span></summary>
             <p>To select all available areas in the current list, click <strong>All</strong>. To disable them, click <strong>Clear</strong>, then <strong>Apply</strong>. If the pose or component changed, <strong>Refresh</strong> reloads the avatar and discards unapplied selections. <strong>Cancel</strong> closes the window without applying this selection.</p>
+            <p>If you accidentally disable all the folds, open the same list, click <strong>All</strong> and then <strong>Apply</strong>. To keep some areas off, reselect only the ones you want. Check the preview and regenerate any row marked as outdated.</p>
           </details>
           <details class="entry" id="area-settings" data-names="Save for Current Area|現在の領域に保存|현재 영역에 저장|Сохранить для текущей зоны" data-terms="local override area settings symmetry L R зеркально симметрия слева справа настройка зоны Area settings 領域の設定 영역 설정 Настройки зон Symmetry 対称 대칭 Симметрия">
             <summary><span>Save for Current Area</span></summary>
             <p>After generation, pick an area in the preview or open <strong>Area settings</strong>, choose a mesh and click an area. Edit the fabric, pattern, relief or shading. L⇄R in the Inspector or <strong>Symmetry</strong> in the window saves both sides of a pair. Save your changes and generate again. Normal mode and resolution apply to the entire mesh.</p>
+            <p>For example, select the left elbow and turn off symmetry. Choose <strong>Soft fan</strong>, save the area and regenerate the sleeve. The right elbow should keep its own settings. If you also want the right side to match, repeat with symmetry enabled.</p>
           </details>
           <details class="entry" id="area-status" data-names="Reading area status|部位の設定状態|부위 설정 상태|Состояние настроек зоны" data-terms="inherits mesh settings saved needs generate normals custom local status индивидуальные параметры Area settings 領域の設定 영역 설정 Настройки зон Using mesh settings メッシュの設定を使用 메시 설정 사용 Как у меша Custom 個別設定 개별 설정 Свои Saved · regenerate 保存済み・要再生成 저장됨 · 다시 생성 필요 Нужна генерация Generate Normals ノーマルマップを生成 노멀 맵 생성 Сгенерировать нормали Animate Existing Folds 既存のシワを動かす 기존 주름 움직이기 Анимация исходных складок">
             <summary><span>Reading area status</span></summary>
@@ -361,57 +501,56 @@
         </section>
         <section id="physbones">
           <h2><span aria-hidden="true">07</span>PhysBones</h2>
-          <p>Dynamic Folds supports two PhysBone response modes on generated-normal garments (unavailable in <strong>Animate Existing Folds</strong>). Open the <strong>PhysBones</strong> section in the Inspector directly below Advanced Fold Settings.</p>
+          <p>For regular elbow and knee folds, leave PhysBones off. To make folds react to an existing PhysBone, select the garment, choose <strong>Original + Generated Folds</strong> or <strong>Generated Folds Only</strong> and open <strong>PhysBones</strong> below <strong>Advanced Fold Settings</strong> in the Inspector.</p>
+          <p>Start with <a class="lookup" href="#phys-autosetup">Auto Setup</a> in a neutral pose. If you use <strong>Animate Existing Folds</strong>, the PhysBone controls are unavailable. Choose a mode according to what moves on the original avatar.</p>
           <dl>
             <dt id="phys-compression" data-names="Cloth compression|生地の圧縮|원단 압축|Сжатие ткани"><strong>Cloth compression</strong></dt>
-            <dd>Best for loose skirts, coats and dresses that are weighted directly to PhysBone chains. Folds appear where the fabric shortens. Works without NDMF.</dd>
+            <dd>Use this when the skirt, coat or dress is already weighted to PhysBone chains. As the skirt swings, look for folds where the fabric bunches. This mode works without NDMF.</dd>
             <dt id="phys-link" data-names="Link to a PhysBone|PhysBone に連動|PhysBone 연결|Привязка к PhysBone"><strong>Link to a PhysBone</strong></dt>
-            <dd>Best for fitted clothing (stockings, tops, shorts). Links up to <strong>4</strong> garment regions to enabled avatar PhysBones (e.g., breast or hip/butt chains). Requires <strong>NDMF 1.8 or later</strong> with Animator Services during the avatar build.</dd>
+            <dd>For fitted clothing such as stockings, tops and shorts, link a region to an enabled PhysBone on the avatar. Its angle controls the folds in that region. Each mesh supports up to <strong>4 bindings</strong>. Builds require <strong>NDMF 1.8 or later</strong> with Animator Services.</dd>
           </dl>
-          <figure class="example ui-shot">
-            <img loading="lazy" decoding="async" src="../assets/guide-areas-physbones.webp?v=38ec7eaea0ae" width="1280" height="874" alt="PhysBones tab in Edit Fold Area: colored pins, coverage regions and fine tuning">
-            <figcaption><span class="cross"></span>PhysBones tab in Edit Fold Area: colored pins, coverage regions and fine tuning</figcaption>
-          </figure>
-          <figure class="example ui-shot">
-            <img loading="lazy" decoding="async" src="../assets/guide-preview-physbones.webp?v=2732faf18535" width="1280" height="912" alt="PhysBones tab in the preview window: live angle slider, Swing and per-channel tabs">
-            <figcaption><span class="cross"></span>PhysBones tab in the preview window: live angle slider, Swing and per-channel tabs</figcaption>
-          </figure>
+          <figure class="learn-figure" style="--limit:1317px"><a class="learn-photo" href="../assets/learn/links-en.png?v=a80f7da3a41a" aria-label="Enlarge · PhysBones" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:1317/924;--offset:0.00000%;--full:1317px;--fit:108.325dvh"><img loading="lazy" decoding="async" src="../assets/learn/links-en.png?v=a80f7da3a41a" width="1317" height="924" alt="PhysBones tab in Edit Fold Area: colored pins, coverage regions and fine tuning"></span><span class="learn-zoom"><span>PhysBones</span><span>Enlarge ↗</span></span></a><figcaption>PhysBones tab in Edit Fold Area: colored pins, coverage regions and fine tuning</figcaption></figure>
+          <figure class="learn-figure" style="--limit:1317px"><a class="learn-photo" href="../assets/learn/channel-en.png?v=e468bd811855" aria-label="Enlarge · PhysBones" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:1317/130;--offset:0.00000%;--full:1317px;--fit:769.938dvh"><img loading="lazy" decoding="async" src="../assets/learn/channel-en.png?v=e468bd811855" width="1317" height="130" alt="In PhysBones preview, choose a channel on the right. Drag the angle slider or start Swing on the left."></span><span class="learn-zoom"><span>PhysBones</span><span>Enlarge ↗</span></span></a><figcaption>In PhysBones preview, choose a channel on the right. Drag the angle slider or start Swing on the left.</figcaption></figure>
           <details class="entry" id="phys-autosetup" data-names="Auto Setup|自動設定|자동 설정|Автонастройка" data-terms="physbones auto setup reset replace bindings автонастройка">
             <summary><span>Auto Setup and Reset</span></summary>
-            <p>Click <strong>Auto Setup</strong> to detect suitable PhysBone weights or body bindings for the selected garment and generate immediately. If the garment already has PhysBone settings, click again to confirm replacement. <strong>Reset</strong> turns PhysBones off for this garment.</p>
+            <p>Click <strong>Auto Setup</strong> in the Inspector. It checks which bones influence the fabric and looks for suitable bindings on the body. If it finds a usable setup, it generates folds for that garment. Check the status for the chosen mode and regions.</p>
+            <p>If the proposed settings would replace existing bindings, the button changes to <strong>Replace bindings</strong>. Click it only if you want to replace them. If several sources fit the same region, choose the source and side in <a class="lookup" href="#phys-manual">Manual parameters</a>. If coverage is missing, check the selected material slots and mask first.</p>
+            <p>To go back to ordinary joint folds, click <strong>Reset</strong> in this garment’s PhysBones section. It switches off the response and updates the garment. The avatar’s original PhysBone components stay in place.</p>
           </details>
           <details class="entry" id="phys-model" data-names="Edit on model|モデル上で設定|모델에서 설정|Настроить на модели" data-terms="physbones edit on model pins fine tune pair show hidden apply">
             <summary><span>Edit on model (PhysBones tab)</span></summary>
-            <p>Click <strong>Edit on model</strong> in the Inspector or switch to the <strong>PhysBones</strong> tab inside <strong>Edit Fold Area</strong>. Click colored PhysBone pins directly on the avatar or use <strong>+ Pair</strong> to link left and right symmetrically.</p>
-            <p>Hidden/inactive pins are hidden by default — toggle <strong>Show hidden</strong> to reveal them. Expand <strong>Fine tune</strong> to adjust height offset, width and intensity. Press <strong>Apply</strong> to keep a draft or <strong>Apply &amp; Generate</strong> to bake immediately. Leaving with unsaved changes prompts Save / Discard / Cancel.</p>
+            <p>Click <strong>Edit on model</strong> in the Inspector, or open <strong>Edit Fold Area → PhysBones</strong>. Confirm the garment at the top. Click a colored PhysBone pin or a region on the avatar. If you can’t see a source, enable <strong>Show hidden</strong> and check that the PhysBone is enabled.</p>
+            <p>For a matching left and right pair, select a binding on one side and click <strong>+ Pair</strong> when available. Check both regions and their coverage. If an overlap warning appears, choose different sides or regions before generating.</p>
+            <p>Expand <strong>Fine tune</strong> to adjust height, width and intensity. Click <strong>Apply</strong> to send the draft to the Inspector, or <strong>Apply &amp; Generate</strong> to update the garment immediately. If that button is disabled, check for overlapping regions or a missing PhysBone source.</p>
+            <p>Click <strong>Cancel</strong> to discard changes still pending in this window. If prompted when leaving, choose Save to keep the draft, Discard to drop it or Cancel to keep editing.</p>
           </details>
           <details class="entry" id="phys-manual" data-names="Manual parameters|手動パラメータ|수동 설정|Ручные параметры" data-terms="physbones manual parameters underbust armhole seat thigh waist abdomen calf">
             <summary><span>Manual parameters</span></summary>
-            <p>Expand <strong>Manual parameters</strong> in the Inspector to pick the response mode, PhysBone component, cloth region (10 regions: Underbust, Armhole, Outer hip, Under seat, Upper thigh, Front hip, Side waist, Abdomen, Lower back, Calf), Avatar side (Both / Left / Right), height offset, width and intensity. A warning banner appears if two bindings overlap.</p>
+            <p>Expand <strong>Manual parameters</strong> and choose a <strong>Response</strong>. For <strong>Cloth compression</strong>, start with <strong>Loose fabric</strong> under <strong>Cloth region</strong>. If Auto Setup selected particular chains, <strong>Use all chains</strong> removes that restriction.</p>
+            <p>For <strong>Link to a PhysBone</strong>, choose the enabled PhysBone on this avatar. Choose <strong>Cloth region</strong> from Underbust, Armhole, Outer hip, Under seat, Upper thigh, Front hip, Side waist, Abdomen, Lower back or Calf. Set <strong>Avatar side</strong> to Both, Left or Right from the avatar’s perspective.</p>
+            <p>For example, try <strong>Upper thigh</strong> and <strong>Left</strong> for the top of a left stocking. Adjust Height offset, Width and Intensity. Use <strong>Add binding</strong> for another region or <strong>Remove</strong> to drop a binding. Resolve any overlap warning, then regenerate the garment.</p>
           </details>
           <details class="entry" id="phys-preview" data-names="Preview PhysBones|プレビューで確認|미리보기에서 확인|Проверить в превью" data-terms="physbones preview swing angle compression map">
             <summary><span>Previewing PhysBones</span></summary>
-            <p>Click <strong>Preview PhysBones</strong> or switch to the <strong>PhysBones</strong> tab in the detached preview window. Toggle <strong>Swing</strong> for automatic oscillation or drag the <strong>Angle</strong> slider (0–35°). Switch channels with the numbered pills (<code>1</code>–<code>4</code>) and toggle <strong>Compression map</strong> or <strong>Folds (preview) → Hide / Show</strong> to inspect exact coverage.</p>
+            <p>Click <strong>Preview PhysBones</strong> or open the <strong>PhysBones</strong> tab in the detached preview window. Enable <strong>Swing</strong> for repeated motion or turn it off and drag <strong>Angle</strong> from 0° to 35°. With multiple bindings, widen the window to see the numbered channels and select one at a time.</p>
+            <p>Compare <strong>Folds (preview) → Hide / Show</strong> at the same angle. Use the compression map to see the response area. If the preview asks you to generate, return to a neutral pose and update that row. Switch back to <strong>Joints</strong> to check ordinary bends. For actual motion, use <a class="lookup" href="#play-physbones">Play Test</a>.</p>
           </details>
         </section>
         <section id="mask">
           <h2><span aria-hidden="true">08</span>Painting a mask</h2>
-          <p>Select a mesh and open <strong>Paint mask</strong>. Switch between <strong>Regular</strong> and <strong>PhysBones</strong> modes at the top — both share a single saved mask per garment. Red protects fabric from folds, green allows regular folds, blue highlights active PhysBone zones, and gray shows areas with no response. The painter is unavailable in <strong>Animate Existing Folds</strong>.</p>
-          <figure class="example ui-shot">
-            <img loading="lazy" decoding="async" src="../assets/guide-mask-regular.webp?v=7ad9bf4578cc" width="1280" height="808" alt="Paint Mask in Regular mode: synchronized 3D and 2D UV views with pinned Save footer">
-            <figcaption><span class="cross"></span>Paint Mask in Regular mode: synchronized 3D and 2D UV views with pinned Save footer</figcaption>
-          </figure>
-          <figure class="example ui-shot">
-            <img loading="lazy" decoding="async" src="../assets/guide-mask-physbones.webp?v=5f32dca9259e" width="1280" height="808" alt="Paint Mask in PhysBones mode: per-channel region filter and Unmask PhysBones">
-            <figcaption><span class="cross"></span>Paint Mask in PhysBones mode: per-channel region filter and Unmask PhysBones</figcaption>
-          </figure>
+          <p>Select a mesh in either mode that generates folds and open <strong>Paint mask</strong>. Start in <strong>Regular</strong>. Green shows where joint folds can appear, red protects the fabric, and gray marks areas with no response. In <strong>PhysBones</strong> mode, blue shows the active regions together. A selected channel uses its own color.</p>
+          <p>Both views edit the same saved mask for this garment. <strong>Animate Existing Folds</strong> has no mask painter. For a first stroke, press <strong>B</strong> and paint across a buckle. Check that the buckle turns red. Press <strong>E</strong> and erase any red that spilled onto the surrounding cloth.</p>
+          <figure class="learn-figure" style="--limit:1317px"><a class="learn-photo" href="../assets/learn/mask-en.png?v=3ef620679735" aria-label="Enlarge · 3D / UV" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:1317/925;--offset:0.00000%;--full:1317px;--fit:108.208dvh"><img loading="lazy" decoding="async" src="../assets/learn/mask-en.png?v=3ef620679735" width="1317" height="925" alt="Paint Mask in Regular mode: synchronized 3D and 2D UV views with pinned Save footer"></span><span class="learn-zoom"><span>3D / UV</span><span>Enlarge ↗</span></span></a><figcaption>Paint Mask in Regular mode: synchronized 3D and 2D UV views with pinned Save footer</figcaption></figure>
+          <figure class="learn-figure" style="--limit:1317px"><a class="learn-photo" href="../assets/learn/maskphys-en.png?v=40761289e767" aria-label="Enlarge · PhysBones · 3D / UV" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:1317/925;--offset:0.00000%;--full:1317px;--fit:108.208dvh"><img loading="lazy" decoding="async" src="../assets/learn/maskphys-en.png?v=40761289e767" width="1317" height="925" alt="Paint Mask in PhysBones mode: per-channel region filter and Unmask PhysBones"></span><span class="learn-zoom"><span>PhysBones · 3D / UV</span><span>Enlarge ↗</span></span></a><figcaption>Paint Mask in PhysBones mode: per-channel region filter and Unmask PhysBones</figcaption></figure>
           <details class="entry" id="mask-view" data-names="3D and UV views|3D と UV 表示|3D와 UV 보기|Виды 3D и UV" data-terms="navigation F1 F2 F3 UV zoom">
             <summary><span>3D and UV views</span></summary>
             <p>F1 shows 3D, F2 shows both views and F3 shows the UV layout. Scroll to zoom and middle-drag to pan. In 3D orbit with right drag or Alt + left drag and zoom with Alt + right drag. In 2D Alt + left drag pans. F resets both views.</p>
+            <p>If the sleeve hides a cuff, press <strong>F2</strong> and find the cuff in the UV layout beside the model. Paint a small stroke and check its position on the 3D garment. Press <strong>Ctrl+Z</strong> to undo the test stroke.</p>
           </details>
           <details class="entry" id="paint" data-names="Brush and Erase|ブラシと消しゴム|브러시 및 지우기|Кисть и Ластик" data-terms="brush erase eraser B E X Shift кисть ластик стирать Ignore Backfacing 裏面を無視 뒷면 무시 Без обратной стороны">
             <summary><span><strong>Brush</strong> and <strong>Erase</strong></span></summary>
             <p>Press B to select the brush and drag with the left mouse button to protect an area. Press E for the eraser. X switches tools, and holding Shift temporarily swaps the brush and eraser. Enable <strong>Ignore Backfacing</strong> to skip faces pointing away from the camera.</p>
+            <p>For a narrow trim, lower <a href="#brush-size" class="lookup">Size</a> and paint a short line. For a soft transition, try 20% brush opacity and build up the protection slowly. Lowering Overlay Opacity changes only the display.</p>
           </details>
           <details class="entry" id="faces" data-names="Faces and UV islands|面と UV アイランド|면과 UV 아일랜드|Грани и UV-острова" data-terms="tri triangle quad island poly полигон треугольник остров заливка P T G Tri 三角面 삼각형 Треуг. Quad 四角面 사각형 Квад Island アイランド 아일랜드 Остров">
             <summary><span>Faces and UV islands</span></summary>
@@ -424,6 +563,7 @@
           <details class="entry" id="mask-actions" data-names="Mask Actions|マスク操作|마스크 작업|Операции с маской" data-terms="fill invert smooth clear mask инверсия сглаживание залить очистить маску Fill All 全保護 전체 채우기 Залить всё Clear mask マスクを消去 마스크 지우기 Очистить маску Invert 反転 반전 Инвертировать Smooth 平滑 부드럽게 Сглаж.">
             <summary><span>Mask Actions</span></summary>
             <p><strong>Fill All</strong> protects the entire mesh. Erase a window where folds should appear. <strong>Clear mask</strong> removes protection, <strong>Invert</strong> swaps protected and exposed areas, and <strong>Smooth</strong> softens transitions across the mask. Ctrl+Z undoes and Ctrl+Y redoes.</p>
+            <p>To allow folds only near a knee, choose <strong>Fill All</strong>, then use <strong>Erase</strong> over the back of the knee. Rotate the model to check the other side. If the result is too broad, undo the last stroke and try a smaller brush.</p>
           </details>
           <details class="entry" id="save-mask" data-names="Save &amp; Close|保存して閉じる|저장 후 닫기|Сохранить и закрыть" data-terms="ctrl s mask save сохранение маски Save 保存 저장 Сохранить Save &amp; Close 保存して閉じる 저장 후 닫기 Сохранить и закрыть">
             <summary><span>Save &amp; Close</span></summary>
@@ -431,35 +571,38 @@
           </details>
           <details class="entry" id="mask-physbones" data-names="PhysBones mask mode|PhysBones マスクモード|PhysBones 마스크 모드|Режим маски PhysBones" data-terms="mask physbones unmask filter all channels маска физбоны">
             <summary><span>PhysBones mode &amp; Unmask PhysBones</span></summary>
-            <p>Switch to <strong>PhysBones</strong> mode to highlight active PhysBone zones and filter individual channels (<code>All</code>, <code>1</code>–<code>4</code>). Use <strong>Unmask PhysBones</strong> to clear protection only inside active PhysBone regions without erasing masks on knees or elbows. Reopening the painter for the same garment preserves unsaved strokes; switching to a different garment asks to Save, Discard or Cancel.</p>
+            <p>Switch to <strong>PhysBones</strong> to see the active response regions. With several bindings, choose <strong>All</strong> or a numbered channel from 1 to 4. Click <strong>Unmask PhysBones</strong> to clear protection inside the selected coverage. The bindings stay in place. Protection outside the selected coverage stays unchanged.</p>
+            <p>Because the mask is shared, check <strong>Regular</strong> again wherever the regions overlap. Press <strong>Ctrl+Z</strong> to undo an unwanted change before saving. Reopening the same garment keeps unsaved strokes. Switching garments prompts you to Save, Discard or Cancel.</p>
           </details>
         </section>
         <section id="save">
           <h2><span aria-hidden="true">09</span>Saving, archives &amp; batch</h2>
+          <p>A draft is a change you’re still editing in the Inspector. Saving keeps the settings on the component. Generating also rebuilds the result the avatar will use. Save your Unity scene after either action so the changes persist when you reopen the project.</p>
           <dl>
             <dt>One mesh</dt>
             <dd>An asterisk marks pending edits (including PhysBones drafts). Click the red <strong>↻ Regenerate</strong> (or <strong>↻ Generate</strong>) button on that row to save and generate just that mesh. <strong>Save settings for current mesh</strong> stores settings without generating. <strong>Discard draft</strong> appears only when edits exist.</dd>
             <dt>All meshes at once</dt>
-            <dd>Pressing the bottom <strong>Generate Normals</strong> button commits <strong>all</strong> pending drafts (including PhysBones) across the list and generates every unbaked or outdated mesh in one Undo step.</dd>
+            <dd>The <strong>Generate Normals</strong> button at the bottom saves all pending drafts, including PhysBone settings. It processes new and outdated meshes together. If you generated the wrong set, use <strong>Ctrl+Z</strong> once in Unity to undo the batch.</dd>
             <dt>Archives (Generated)</dt>
             <dd>Clicking <strong>Generated</strong> opens the Archives browser so you can restore earlier generated variants, pin favorites to protect them from cleanup, or rename entries.</dd>
           </dl>
-          <figure class="example ui-shot">
-            <img loading="lazy" decoding="async" src="../assets/guide-archives.webp?v=c5c15b39d69b" width="1054" height="815" alt="Generated/ archives window: restore earlier variants, pin favorites or clean unused folders">
-            <figcaption><span class="cross"></span>Generated/ archives window: restore earlier variants, pin favorites or clean unused folders</figcaption>
-          </figure>
+          <figure class="learn-figure" style="--limit:1317px"><a class="learn-photo" href="../assets/learn/archive-en.png?v=51257017a573" aria-label="Enlarge · Generated" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:1317/925;--offset:0.00000%;--full:1317px;--fit:108.208dvh"><img loading="lazy" decoding="async" src="../assets/learn/archive-en.png?v=51257017a573" width="1317" height="925" alt="Generated/ archives window: restore earlier variants, pin favorites or clean unused folders"></span><span class="learn-zoom"><span>Generated</span><span>Enlarge ↗</span></span></a><figcaption>Generated/ archives window: restore earlier variants, pin favorites or clean unused folders</figcaption></figure>
           <details class="entry" id="archives" data-names="Archives|アーカイブ|아카이브|Архивы" data-terms="archives generated pin apply rename delete restore ctrl z архив">
             <summary><span>Archives window</span></summary>
-            <p>Filter between <strong>This garment</strong>, <strong>All</strong> and <strong>Pinned</strong>. Status badges show <strong>Active</strong> (currently applied), <strong>In use</strong> (referenced by a scene/prefab), <strong>Pinned</strong> (protected from Clean) and <strong>Legacy</strong> (created before snapshots).</p>
-            <p>Click <strong>Apply</strong> to restore a previous variant (supports <code>Ctrl+Z</code>), <strong>Pin / Unpin</strong> to keep a favorite, <strong>Rename</strong> to label it, or <strong>Delete</strong> to move a single unused folder to Trash.</p>
+            <p>Select the garment, click <strong>Generated</strong> and start with <strong>This garment</strong>. Use <strong>All</strong> to see the other results in the project or <strong>Pinned</strong> to see favorites. <strong>Active</strong> marks the current result. <strong>In use</strong> marks a reference from a scene or prefab. <strong>Pinned</strong> protects a folder from Clean. <strong>Legacy</strong> means there is no snapshot.</p>
+            <p>To compare two sleeve patterns, use <strong>Rename</strong> to label the first result and <strong>Pin</strong> to keep it. Generate the second pattern, return to the same garment in Archives and click <strong>Apply</strong> on the first result. Compare the same elbow bend. Press <strong>Ctrl+Z</strong> to undo the restore.</p>
+            <p>If <strong>Apply</strong> is unavailable, exit Play Mode and check that you have selected the matching source mesh and a different result with a snapshot. The saved files must still exist. If <strong>Save current</strong> appears for your current result, use it to capture the missing snapshot.</p>
+            <p>Use <strong>Unpin</strong> to release a favorite from cleanup protection. <strong>Delete</strong> moves a single unused folder to the trash. Check the garment and timestamp first.</p>
           </details>
           <details class="entry" id="drafts" data-names="Drafts, reset and discard|下書き、リセット、破棄|임시 변경, 초기화 및 취소|Черновик, сброс и отмена" data-terms="draft save mesh reset garment discard черновик сбросить отменить">
             <summary><span>Drafts, reset and discard</span></summary>
             <p><strong>Reset garment</strong> puts defaults into the draft and keeps the material selection, areas and mask. Use <strong>Discard draft</strong> (shown only when a draft exists) to return to the last saved values. Choose <strong>Save settings for current mesh</strong> to keep changes without generating.</p>
+            <p>For a trial change, adjust the pattern on one row and look for the asterisk. If you want the old pattern back, click <strong>Discard draft</strong> before saving. This drops the entire draft for that garment. To reset a single number instead, use the arrow beside it.</p>
           </details>
           <details class="entry" id="batch" data-names="Apply for all meshes|全メッシュに適用|모든 메시에 적용|Применить ко всем мешам" data-terms="batch copy profile пакетно скопировать">
             <summary><span>Apply for all meshes</span></summary>
             <p>Copies the selected profile and relief to all meshes while keeping each mesh’s own per-area settings, masks, material slots and PhysBone bindings. Then press <strong>Generate Normals</strong> to bake all pending rows together.</p>
+            <p>For example, select the jacket whose fabric settings you want to reuse. Before copying them across the list, check that you also want them on the remaining garments. If you only need one item, use the button on its row instead.</p>
           </details>
           <details class="entry" id="generate" data-names="Generate Normals|ノーマルマップを生成|노멀 맵 생성|Сгенерировать нормали" data-terms="regenerate bake blend shapes blendshapes повторить генерацию">
             <summary><span>Generate Normals</span></summary>
@@ -468,6 +611,7 @@
         </section>
         <section id="test">
           <h2><span aria-hidden="true">10</span>Testing in motion</h2>
+          <p>Start with a saved scene and a current result on the garment. Use <strong>Play Test</strong> to compare the effect in Unity. Then run <strong>Build &amp; Test</strong> to check the result in VRChat.</p>
           <figure class="example" id="demo">
             <video width="1280" height="720" controls playsinline muted loop preload="none" poster="../assets/elbow.jpg" aria-label="Folds on a sleeve as the elbow bends" src="../assets/elbow.mp4"></video>
             <figcaption><span class="cross"></span>Folds on a sleeve as the elbow bends</figcaption>
@@ -480,32 +624,40 @@
           <details class="entry" id="pose" data-names="Play Test|プレイテスト|플레이 테스트|Тест в Play Mode|Show folds|シワを表示|주름 표시|Показать складки|Reset pose|ポーズをリセット|포즈 초기화|Сбросить позу|Rotate|回転|회전|Вращение|Move|移動|이동|Перемещение|Stop|停止|중지|Стоп" data-terms="rotate move reset pose show folds scene view поза стоп Play Test プレイテスト 플레이 테스트 Тест в Play Mode Rotate 回転 회전 Вращение Move 移動 이동 Перемещение Show folds シワを表示 주름 표시 Показать складки Reset pose ポーズをリセット 포즈 초기화 Сбросить позу Stop 停止 중지 Стоп Stop Test テスト停止 테스트 중지 Остановить тест">
             <summary><span>Play Test</span></summary>
             <p><strong>Play Test</strong> opens a separate scene containing a visual copy of the avatar. Select a joint dot in the Scene view. Use <strong>Rotate</strong> to turn the joint or <strong>Move</strong> to move it. Hold the pose and toggle <strong>Show folds</strong>. <strong>Reset pose</strong> restores all joints. <strong>Stop</strong> or <strong>Stop Test</strong> ends the session.</p>
+            <p>Try a small elbow bend, then a deeper one. Check that the sleeve creases form on the inside and soften as the arm straightens. If you like a temporary <strong>Fold strength</strong> value, note it down. Stop the test, enter that value on the garment row and regenerate in a neutral pose.</p>
           </details>
           <details class="entry" id="build" data-names="Before upload|アップロード前の確認|업로드 전 확인|Проверка перед загрузкой" data-terms="vrchat sdk ndmf upload сборка загрузка">
             <summary><span>Before upload</span></summary>
             <p>The preview can run with the component disabled. Builds skip disabled components. Enable the object and component, save your scene and use VRChat SDK → Build &amp; Test. Leave compatible locked Poiyomi materials locked. For unlocked Poiyomi Toon materials, keep automatic shader locking enabled in ThryEditor. Direct asset bundle builds can strip unlocked shaders. If validation stops the build, check the ThryEditor installation and the Console.</p>
+            <p>Check the same joint and every color variant you use. If a color switch removes the folds, review <a class="lookup" href="#color-swaps">Switching clothing colors</a>. If only the built avatar is affected, compare the timestamps in <a href="../report/en/#logs"><u>the build logs</u></a> with your last test.</p>
           </details>
           <details class="entry" id="play-physbones" data-names="Live PhysBones in Play Test|プレイテストの PhysBones|플레이 테스트 PhysBones|Живые PhysBones в Play Test" data-terms="play test physbones move rotate hips colliders reset pose">
             <summary><span>Live PhysBones in Play Test</span></summary>
-            <p>In <strong>Play Test</strong>, enable the <strong>PhysBones</strong> toggle in the HUD to test real PhysBone physics and nested colliders on the staged copy. Switch to <strong>Move</strong> (automatically selects <strong>Hips</strong>) or <strong>Rotate</strong> to move the avatar and watch both body and clothing folds react together. <strong>Reset pose</strong> clears PhysBone momentum and restores the rest pose cleanly.</p>
+            <p>If the test copy includes PhysBones, enable <strong>PhysBones</strong> in the Scene view controls. Choose <strong>Move</strong>. If no joint was selected, the tool selects the hips when available. Otherwise, select the hips yourself. Move the avatar a short distance sideways and stop. Watch the skirt swing and check which side gathers.</p>
+            <p>Use <strong>Rotate</strong> for a joint bend. Check the motion with <strong>Show folds</strong> on and off to separate the movement of the bones and colliders from the change in shading. <strong>Reset pose</strong> restores the joints and clears the remaining PhysBone motion.</p>
           </details>
         </section>
         <section id="maintenance">
           <h2><span aria-hidden="true">11</span>Compatibility and tools</h2>
+          <p>Start with the <a href="../compatibility/en/"><u>compatibility page</u></a> to check your garment, shader and normal map mode. The 11 avatar bases listed there are the ones we tested in depth. Other bases should work when the same requirements are met, including e-girl bases from Gumroad and Jinxxy.</p>
           <details class="entry" id="requirements" data-names="Avatar, mesh and shader|アバター、メッシュ、シェーダー|아바타, 메시 및 셰이더|Аватар, меш и шейдер" data-terms="unity 2022.3.22f1 vrchat sdk pc poiyomi liltoon humanoid skinned mesh renderer bindposes shader требования шейдер lilToonMulti lilToonMultiOutline Multi Outline Multi Refraction lilToonMultiRefraction OnePass TwoPass One Pass Two Pass Opaque Cutout Transparent">
             <summary><span>Avatar, mesh and shader</span></summary>
-            <p>For a PC VRChat project, check the avatar’s Humanoid Animator, SkinnedMeshRenderer bones, weights, bind poses, normals and UV0. Check that the mesh is readable. Support for lilToon and Poiyomi depends on the shader variant. Check the slot named in the error message.</p>
+            <p>For PC VRChat, check that the avatar root has a Humanoid Animator and a VRC Avatar Descriptor. The garment needs a <strong>Skinned Mesh Renderer</strong> with bones, weights, bind poses, normals and UV0. Check <strong>Read/Write</strong> on the source mesh. If a row shows a warning, check the material slot it identifies.</p>
+            <p>Open that material in the Project window and compare its shader with the <a href="../compatibility/en/#shaders"><u>tested variants</u></a>. Poiyomi requires ThryEditor. Compatible locked Poiyomi materials can generate new folds. Use an unlocked copy to animate existing folds.</p>
             <p>If your material uses <strong>lilToon Multi</strong> in Opaque, Cutout or Transparent mode, you can leave the shader and Outline setting as they are. This also applies to <code>Hidden/lilToonMultiOutline</code>. Multi Refraction is also supported. In 1.1.0, we tested generation and compilation with Multi Fur and Multi Gem. See <a href="../compatibility/en/#liltoon"><u>tested lilToon variants</u></a>.</p>
             <p>For standard lilToon in Transparent mode, you can use Normal, One Pass or Two Pass with Outline on or off.</p>
+            <p>For the <a href="../compatibility/en/#stockings"><u>487+Style Stockings in the preview</u></a>, keep the transparent lilToon_FresnelAlphaEx material and choose <strong>Original + Generated Folds</strong> to retain the weave. To compare just the new detail, try <strong>Generated Folds Only</strong>.</p>
           </details>
           <h3 id="maintenance-group-1" data-names="Compatibility &amp; Mesh Options|互換性・メッシュ設定|호환성 및 메시 옵션|Совместимость и настройки меша"><strong>Compatibility &amp; Mesh Options</strong></h3>
           <details class="entry" id="overlap" data-names="Auto-fix overlapping layout|UV重なりを自動修正|겹치는 UV 자동 수정|Авто-исправление наложения UV" data-terms="overlapping UV unwrap развёртка наложение юви Auto-fix &amp; Generate 自動修正して生成 자동 수정 후 생성 Исправить и сгенерировать">
             <summary><span>Auto-fix overlapping layout</span></summary>
             <p>Overlapping UVs can repeat the same folds on different pieces of fabric. Enable this option and generate, or use <strong>Auto-fix &amp; Generate</strong> in the warning. A new layout is built on the copy. The source model and textures stay intact.</p>
+            <p>After generation, bend one joint and check the matching fabric on the opposite side. If folds still appear in the wrong place, check that you selected the intended material slot and compare the mask in 3D and UV views.</p>
           </details>
           <details class="entry" id="channels" data-names="Replace unused mesh data|未使用メッシュデータを再利用|미사용 메시 데이터 교체|Заменять неиспользуемые данные меша" data-terms="UV5 UV6 UV7 UV8 каналы channels Allow &amp; Generate 許可して生成 허용 후 생성 Разрешить и сгенерировать">
             <summary><span>Replace unused mesh data</span></summary>
             <p>If there is no room for fold data, check whether your shader relies on extra channels UV5–UV8. Use <strong>Allow &amp; Generate</strong> to allow reuse of unused channels on the copy. Inspect material details afterward, especially with a custom shader.</p>
+            <p>For example, Grab Pass in Poiyomi Pro 10.0.32 and 11.0.59 uses channels needed for the effect. Leave those channels intact. If your outfit allows it, try a compatible shader variant on a copy of the material. <a href="../compatibility/en/#poiyomi"><u>Check Poiyomi variants</u></a></p>
           </details>
           <details class="entry" id="android" data-names="Compact textures for Android / Quest|Android / Quest 用にテクスチャを軽量化|Android / Quest용 텍스처 경량화|Компактные текстуры для Android / Quest" data-terms="quest mobile android сжатие">
             <summary><span>Compact textures for Android / Quest</span></summary>
@@ -519,6 +671,7 @@
           <details class="entry" id="clean" data-names="Clean|整理|정리|Очистить" data-terms="cleanup clean unused generated shaders мусор корзина очистка удалить папки Clean 整理 정리 Очистить Clear list 一覧を消去 목록 비우기 Очистить список">
             <summary><span>Clean</span></summary>
             <p>Save scenes and prefabs first. Click <strong>Clean</strong>, review the counts and size, then confirm moving unused outputs to the trash. Referenced results, folders with unrecognized content and unrelated shaders are skipped. Back up the project before cleaning. Use the trash to recover removed files. <strong>Clear list</strong> only clears the mesh list.</p>
+            <p>Before cleaning, open <strong>Generated</strong> and pin any alternative you may want later. Check the Pinned list, then return to the Inspector. If you aren’t sure which results are safe to remove, cancel the cleanup and inspect the folders first.</p>
           </details>
           <details class="entry" id="shader-cleanup" data-names="Cleaning only Poiyomi shaders|Poiyomi シェーダーだけを整理|Poiyomi 셰이더만 정리하기|Очистка только шейдеров Poiyomi" data-terms="tools menu poiyomi shaders шейдеры меню Clean 整理 정리 Очистить">
             <summary><span>Cleaning only Poiyomi shaders</span></summary>
@@ -531,35 +684,39 @@
           <h3 id="maintenance-group-3" data-names="Dynamic Folds — Updates &amp; Diagnostics|Dynamic Folds — 更新と診断|Dynamic Folds — 업데이트 및 진단|Dynamic Folds — Обновления и логи"><strong>Dynamic Folds — Updates &amp; Diagnostics</strong></h3>
           <details class="entry" id="updates" data-names="Updates|アップデート|업데이트|Обновления" data-terms="booth update settings gear скачать обновить шестеренка Check for Updates アップデートを確認 업데이트 확인 Проверить обновления Check for updates on project launch プロジェクト起動時に自動で更新を確認 프로젝트 실행 시 자동으로 업데이트 확인 Проверять обновления при открытии проекта Open Booth Page Boothページを開く Booth 페이지 열기 Открыть страницу Booth">
             <summary><span>Updates</span></summary>
-            <p>Open the gear menu and click <strong>Check for Updates</strong> to read the version file on GitHub. <strong>Check for updates on project launch</strong> is off by default. When an update is available, save your project and use <strong>Open Booth Page</strong> to download it from BOOTH. Import the whole package into the same project and keep the <code>Generated</code> folder.</p>
+            <p>Open the gear menu, find <strong>Installed version</strong> and click <strong>Check for Updates</strong>. This checks the published version. You choose when to download and install it. <strong>Check for updates on project launch</strong> is off by default.</p>
+            <p>If a newer version is available, click <strong>Open BOOTH Page</strong>. Save the scene and back up your project. Import the whole package over the existing installation in a copy of the project. Keep the <code>Generated</code> folder, original clothing materials and existing Garment Patch. <a href="../product/en/#upgrade"><u>Updating from 1.0.1</u></a></p>
           </details>
           <details class="entry" id="diagnostics" data-names="Preview Report|レポートを表示|보고서 미리보기|Предпросмотр отчёта" data-terms="support lastFailureSequence masks slots report logs support JSON диагностика отчёт логи Preview Report レポートを表示 보고서 미리보기 Предпросмотр отчёта Environment only 環境情報のみ 환경 정보만 Только окружение Refresh preview プレビュー更新 미리보기 새로고침 Обновить отчёт Save JSON locally JSON をローカルに保存 JSON 로컬 저장 Сохранить JSON">
             <summary><span>Preview Report</span></summary>
-            <p>Open the gear menu and select <strong>Preview Report</strong>. Choose <strong>Environment only</strong> for project details or select the affected Garment Patch for a clothing issue. Reproduce the problem, click <strong>Refresh preview</strong>, review the text and choose <strong>Save JSON locally</strong>. The JSON file stays local. Review it before sharing with support. <a href="../report/en/index.html"><u>How to report a problem ↗</u></a></p>
-            <p>The <strong>support</strong> summary identifies the last failed attempt and shows mesh, mask and material states. A failed draft can leave the saved result working. <strong>Environment only</strong> omits garment data. If details were omitted to stay within 48 KiB, select the affected mesh and refresh the preview.</p>
+            <p>Reproduce the problem, then select the affected garment row. Click the gear beside ⓘ and find <strong>Support &amp; Debug Logs</strong>. Click <strong>Preview Report</strong>. If a generation report is available, click <strong>Preview</strong> beside <strong>Copy log</strong>.</p>
+            <p>Choose the affected Garment Patch, or choose <strong>Environment only</strong> to omit garment data. Click <strong>Refresh preview</strong> after changing your selection or repeating the problem. Check <strong>Snapshot time</strong> and review the contents before clicking <strong>Save JSON locally</strong>. The file stays on your computer until you share it. <a href="../report/en/#steps"><u>Follow the illustrated steps ↗</u></a></p>
+            <p>The support summary identifies the latest recorded failure and shows mesh, mask and material states. A failed draft can leave the last saved result active. If details were omitted to stay within 48 KiB, select the problem mesh and reopen the report to give that row priority.</p>
+            <p><strong>Copy log</strong> copies the most recent generation report for the current component. If saved logs exist, <strong>Logs</strong> opens the project’s <code>Logs/DynamicFolds</code> folder. Check the timestamps before sharing a file, especially after a successful retry. <a href="../report/en/#logs"><u>Which log should I send?</u></a></p>
           </details>
-          <figure class="example ui-shot">
-            <img loading="lazy" decoding="async" src="../assets/report/utility-en.png?v=55345c09d916" width="690" height="588" alt="The diagnostics window lets you test bending, preview a report and find your logs.">
-            <figcaption><span class="cross"></span>The diagnostics window lets you test bending, preview a report and find your logs.</figcaption>
-          </figure>
+          <figure class="learn-figure" style="--limit:690px"><a class="learn-photo" href="../assets/report/utility-en.png?v=55345c09d916" aria-label="Enlarge · Dynamic Folds" aria-haspopup="dialog"><span class="learn-frame" style="--ratio:690/588;--offset:0.00000%;--full:690px;--fit:89.184dvh"><img loading="lazy" decoding="async" src="../assets/report/utility-en.png?v=55345c09d916" width="690" height="588" alt="The diagnostics window lets you test bending, preview a report and find your logs."></span><span class="learn-zoom"><span>Dynamic Folds</span><span>Enlarge ↗</span></span></a><figcaption>The diagnostics window lets you test bending, preview a report and find your logs.</figcaption></figure>
         </section>
         <section id="help">
           <h2><span aria-hidden="true">12</span>Troubleshooting</h2>
+          <p>Start with the symptom closest to yours. If you need help, <a href="../report/en/"><u>message me on BOOTH</u></a> with the steps you took, the result you expected and what actually happened. A screenshot or a diagnostic report can help. You can also send just the error text if the tool won’t open.</p>
           <details id="faq-1">
             <summary>Missing controls</summary>
             <p>Select the Garment Patch instance in your scene. Check that it sits under an avatar with a valid Humanoid Animator. For a preview, select a mesh row and generate normals.</p>
+            <p>Exit Play Mode and Prefab Mode. Select the instance in the Hierarchy and check its garment list. If the list is empty, drag in the object with the Skinned Mesh Renderer. Select the garment row to reveal its controls. <a href="#inspector"><u>Find your way around the Inspector</u></a></p>
           </details>
           <details id="faq-2">
             <summary>Locked area or no visible folds</summary>
             <p>Check the material slot, mask and bone weights. The fabric needs to deform at the joint. A section that follows a single bone rigidly may show no folds. Animating existing folds requires an active normal map with visible relief.</p>
+            <p>Pause at a bend and enable <a class="lookup" href="#compression">Compression map</a>. If the area stays dark, run <a class="lookup" href="#response">Test bending</a>. If the map shows compression but no creases, check the selected material and turn <strong>Folds (preview)</strong> back on.</p>
           </details>
           <details id="faq-3">
             <summary>Generation error</summary>
             <p>Read the row message and open <strong>Compatibility &amp; Mesh Options</strong>. Check the shader, mesh readability and UV0. If you see a UV overlap warning, enable <a class="lookup" href="#overlap"><strong>Auto-fix overlapping layout</strong></a> for the generated copy and try again.</p>
+            <p>Retry only the affected row with <strong>Generate</strong> or <strong>Regenerate</strong>. If the same error returns, save the first Console message and check <code>LastFailure.json</code>. For an avatar build failure, look for <code>LastBuildFailure.json</code> instead. <a href="../report/en/#logs"><u>Find your logs</u></a></p>
           </details>
           <details id="faq-4">
             <summary>Diagnostic report</summary>
-            <p>Click the gear beside ⓘ and select <a class="lookup" href="#diagnostics"><strong>Preview Report</strong></a>. Check the contents, then press <strong>Save JSON locally</strong>. The report stays on your computer until you choose to share it. <a href="../report/en/index.html"><u>How to report a problem ↗</u></a></p>
+            <p>Select the affected row and open the gear beside ⓘ. Click <a class="lookup" href="#diagnostics"><strong>Preview Report</strong></a> or <strong>Preview</strong> next to <strong>Copy log</strong>. Choose the correct Garment Patch, click <strong>Refresh preview</strong> and check the snapshot. Click <strong>Save JSON locally</strong>. You decide whether to share the file. <a href="../report/en/"><u>How to report a problem ↗</u></a></p>
           </details>
           <details id="faq-5">
             <summary>Folds disappeared after I replaced a material</summary>
@@ -573,10 +730,12 @@
           <details id="faq-7" data-names="Generate to preview PhysBones|No PhysBone weights on cloth|PhysBones not moving">
             <summary>PhysBones preview says “Generate to preview PhysBones” or shows no folds</summary>
             <p>After enabling or editing PhysBones, press <strong>Generate Normals</strong> (or <strong>Apply &amp; Generate</strong> inside the PhysBones tab). For <strong>Cloth compression</strong>, if the clothing has no PhysBone weights, switch to <strong>Link to a PhysBone</strong>. Make sure two bindings do not overlap on the same side. PhysBone links require <strong>NDMF 1.8+</strong> with Animator Services at build time.</p>
+            <p>If the bindings look correct in Unity but disappear in VRChat, check the NDMF version and Animator Services in the project used for the build. Regenerate the garment, save the scene and run <strong>Build &amp; Test</strong> again. <a href="../report/en/#physbones"><u>PhysBones troubleshooting</u></a></p>
           </details>
           <details id="faq-8" data-names="Archive Legacy or missing assets">
             <summary>Archive shows “Legacy” or missing assets</summary>
             <p><strong>Legacy</strong> means the folder has no snapshot, so <strong>Apply</strong> is unavailable. You can still inspect, pin or delete the archive. If a mesh or material is missing, check the source garment and regenerate normals to create a fresh snapshot.</p>
+            <p>If the files exist but <strong>Apply</strong> is disabled, leave Play Mode and select the garment the snapshot came from. Check that it is not already the active result. <a class="lookup" href="#archives">Restoring an earlier variant</a></p>
           </details>
         </section>
       </article>
@@ -613,6 +772,10 @@
     </div>
     <div class="find-status" role="status"></div>
     <div id="hits"></div>
+  </dialog>
+  <dialog class="learn-viewer" aria-labelledby="learn-caption">
+    <div class="learn-bar"><strong id="learn-caption"></strong><button class="learn-scale" type="button" aria-pressed="false" aria-label="Enlarge">− / +</button><button type="button" class="learn-close" autofocus>Close ×</button></div>
+    <div class="learn-stage" tabindex="0"></div>
   </dialog>
 </body>
 </html>
