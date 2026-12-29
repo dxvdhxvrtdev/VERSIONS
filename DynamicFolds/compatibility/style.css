@@ -133,3 +133,70 @@
   .toolbar:has(.report-link) .languages a { padding-inline: .32rem; }
   .toolbar .df-links:has(.report-link) .compat-link { font-size: .81rem; }
 }
+
+/* Group the Compatibility links and keep their widths stable as the current section changes. */
+.support nav.jumps {
+  --tab-gap: clamp(.1rem, 1vw - .4rem, .45rem);
+  --tab-inset: clamp(.42rem, 5vw - 2.15rem, 1.35rem);
+  --help-color: #bf005f;
+  justify-content: center;
+  align-items: center;
+  gap: var(--tab-gap);
+  padding: .48rem .6rem;
+  border-color: var(--hair);
+}
+[data-theme=dark] .support nav.jumps { --help-color: #ff65ae; }
+.support nav.jumps a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  min-height: 2.68rem;
+  padding: .5rem var(--tab-inset);
+  color: var(--text);
+  font-weight: 625;
+  line-height: 1.28;
+  border-radius: .55rem;
+  outline-offset: -2px;
+}
+.support nav.jumps a[aria-current]:focus-visible { outline-color: #101010; }
+.support nav.jumps a:hover { background: var(--raised); box-shadow: none; }
+.support nav.jumps a[aria-current] {
+  font-weight: 625;
+  background: #ff459c;
+  box-shadow: none;
+  color: #101010;
+}
+.support nav.jumps a[href="#report"] {
+  margin-left: calc(var(--tab-gap) + .4rem);
+  position: relative;
+}
+.support nav.jumps a[href="#report"]::before {
+  content: "";
+  flex: none;
+  width: 1.12em;
+  height: 1.12em;
+  background: var(--help-color);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'%3E%3Cpath d='M7 18.5H6a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-5l-6 3.5zM9.8 8.5a2.25 2.25 0 1 1 3.3 2.1Q12 11 12 12M12 14.8h.01'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.support nav.jumps a[href="#report"][aria-current]::before { background: currentColor; }
+@media (min-width: 48.01rem) {
+  .support nav.jumps a[href="#report"]::after {
+    content: "";
+    position: absolute;
+    left: calc(-1 * var(--tab-gap) - .2rem);
+    height: 1.4rem;
+    width: 1px;
+    background: var(--line);
+  }
+}
+@media (max-width: 48rem) {
+  .support nav.jumps {
+    grid-template-columns: repeat(3, minmax(0, 11rem));
+    gap: .18rem;
+    padding: .35rem calc(var(--edge) * .6);
+  }
+  .support nav.jumps a { padding: .37rem .08rem; min-height: 2.45rem; gap: .25rem; }
+  .support nav.jumps a[href="#report"] { margin-left: 0; }
+  .support nav.jumps ~ .block { scroll-margin-top: 6rem; }
+}
