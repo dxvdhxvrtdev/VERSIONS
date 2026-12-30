@@ -1,5 +1,5 @@
 .platform { margin-top: .9rem; font-weight: 680; }
-.pricing { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); padding-block: 1.5rem; }
+.pricing { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--line); padding-block: 1.5rem; }
 .pricing div { display: flex; flex-direction: column; justify-content: space-between; gap: .45rem; }
 .pricing div + div { border-left: 1px solid var(--line); padding-left: 2rem; }
 .pricing dt { font-size: 1rem; font-weight: 550; color: var(--text); }
